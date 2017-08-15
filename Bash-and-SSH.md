@@ -129,7 +129,7 @@ If not already existing you create a text file in `~/.ssh/config`. In this file 
 		Compression = yes
 		User = <user>
 		ForwardX11 = yes
-              ForwardX11Trusted yes
+		ForwardX11Trusted yes
 		ProxyCommand = ssh -l <user> portal.physik.rwth-aachen.de "nc %h 22"
 
 	Host rwthportal
