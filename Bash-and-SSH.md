@@ -122,15 +122,6 @@ If not already existing you create a text file in `~/.ssh/config`. In this file 
 	```
 
 - ## RWTH Aachen
-You might get this error message:
-
-"Warning: untrusted X11 forwarding setup failed: xauth key data not generated"
-
-To fix this you need to add:
-
-"ForwardX11Trusted yes"
-
-to the "lx3b*" Host. You can read a bit more about trusted connections here https://serverfault.com/a/757896
 
 	```
 	Host lx3b*
@@ -138,6 +129,7 @@ to the "lx3b*" Host. You can read a bit more about trusted connections here http
 		Compression = yes
 		User = <user>
 		ForwardX11 = yes
+              ForwardX11Trusted yes
 		ProxyCommand = ssh -l <user> portal.physik.rwth-aachen.de "nc %h 22"
 
 	Host rwthportal
