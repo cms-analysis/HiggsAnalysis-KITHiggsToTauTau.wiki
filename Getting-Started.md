@@ -110,9 +110,10 @@ Thunderbird is a useful mail client, that also supports filtering/moving mails i
 
 ## Chat
 
-Your EKP account comes along with a jabber account (`<username>@ekpjabber.physik.uni-karlsruhe.de`). Connect to it with existing jabber clients (e.g. Pidgin). The EKP jabber provides a contact list of all EKP members and therefore makes communication between colleagues very easy.
+Your CERN account comes along with a Mattermost account, which you can activate by using the following link:
+[(Mattermost chat: CMS experiment)](https://mattermost.web.cern.ch/signup_user_complete/?id=fn1a3zu6uibmtyitsxrou9oh4e)
 
-Since the CERN jabber is discontinued, the main communication channel is a Skype chat. Although we agreed on sending information that nobody should miss via mail, it is recommended to be always connected to this chat during working hours to simplify discussions within the group. Join it [here](https://join.skype.com/fbOnnrfclrRe).
+Since also the Skype chat is widely used at CERN, it is suggested to have a Skype account, too. Join it [here](https://join.skype.com/fbOnnrfclrRe).
 
 
 # Commit Rights
