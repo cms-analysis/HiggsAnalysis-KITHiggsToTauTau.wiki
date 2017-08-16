@@ -113,6 +113,16 @@ Thunderbird is a useful mail client, that also supports filtering/moving mails i
 Your CERN account comes along with a Mattermost account, which you can activate by using the following link:
 [(Mattermost chat: CMS experiment)](https://mattermost.web.cern.ch/signup_user_complete/?id=fn1a3zu6uibmtyitsxrou9oh4e)
 
+There are several channels our group maintains:
+- [Aachen3B](https://mattermost.web.cern.ch/cms-experiment/channels/aachen3b): general purpose chat
+- [Technical questions](https://mattermost.web.cern.ch/cms-experiment/channels/technical-questions#): questions related to ROOT/Python/c++/etc.
+- [Artus/Htt](https://mattermost.web.cern.ch/cms-experiment/channels/artushtt)
+- [Kappa](https://mattermost.web.cern.ch/cms-experiment/channels/kappa)
+- [HarryPlotter](https://mattermost.web.cern.ch/cms-experiment/channels/harryplotter)
+- [MSSM](https://mattermost.web.cern.ch/cms-experiment/channels/mssm): organisation related topics
+
+Be sure to ask senior students/postdocs to subscribe you to those you are interested in after a successful registration.
+
 Since also the Skype chat is widely used at CERN, it is suggested to have a Skype account, too. Join it [here](https://join.skype.com/fbOnnrfclrRe).
 
 
