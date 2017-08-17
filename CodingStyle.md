@@ -46,6 +46,7 @@ The aims of code reviews are the following:
 * in C++ use only camel case (CC): Class names with capital letters in the beginning and otherwise with small letter
 * in python use only underscores for everything except class names (CC)
 * use tabs, not spaces
+   * but in case you want to align things over multiple lines, you need to use spaces starting from the last tab in the first of these lines
 * use spaces between operators and operands
 * align your code
 
