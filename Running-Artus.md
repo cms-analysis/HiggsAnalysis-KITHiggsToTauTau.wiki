@@ -165,6 +165,13 @@ Single test files can be retrived by `tail -n 1 $CMSSW_BASE/src/HiggsAnalysis/KI
 - ```bash
   tBrowser.sh `tail -n 1 $CMSSW_BASE/src/HiggsAnalysis/KITHiggsToTauTau/data/Samples/<protocol>_sample_<nick>.txt`
   ```
+- ```bash
+  higgsplot.py -i `tail -n 1 $CMSSW_BASE/src/HiggsAnalysis/KITHiggsToTauTau/data/Samples/<protocol>_sample_<nick>.txt` ...
+  ```
+- ```bash
+  gfal-copy `tail -n 1 $CMSSW_BASE/src/HiggsAnalysis/KITHiggsToTauTau/data/Samples/<protocol>_sample_<nick>.txt` ./
+  ```
+Especially the last case can safe some time for interactive Artus tests by first copying the input file to a local directory and using this file than as input for Artus (with the `-i` option).
 
 ## Interactive mode
 
