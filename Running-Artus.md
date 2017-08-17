@@ -159,6 +159,13 @@ It is recommended, that everybody uses the same directory structure in order to 
 
 Access to files via xrootd does not work as reliable as via dcap, although dcap access is no longer available for the DESY dCache from outside the NAF. It might help to download remote files first locally and access them from there, which is done with the option `--copy-remote-files`. This is the default for batch jobs anyways.
 
+### Test files
+
+Single test files can be retrived by `tail -n 1 $CMSSW_BASE/src/HiggsAnalysis/KITHiggsToTauTau/data/Samples/<protocol>_sample_<nick>.txt`. The output of this can be used in various applications, e.g.
+- ```bash
+  tBrowser.sh `tail -n 1 $CMSSW_BASE/src/HiggsAnalysis/KITHiggsToTauTau/data/Samples/<protocol>_sample_<nick>.txt`
+  ```
+
 ## Interactive mode
 
 - ### Artus is wrongly configured
