@@ -115,9 +115,10 @@ Your CERN account comes along with a Mattermost account, which you can activate 
 
 There are several channels our group maintains:
 - [Aachen3B](https://mattermost.web.cern.ch/cms-experiment/channels/aachen3b): general purpose chat
-- [Technical questions](https://mattermost.web.cern.ch/cms-experiment/channels/technical-questions#): questions related to ROOT/Python/c++/etc.
+- [Technical questions](https://mattermost.web.cern.ch/cms-experiment/channels/technical-questions): questions related to ROOT/Python/c++/etc.
 - [Artus/Htt](https://mattermost.web.cern.ch/cms-experiment/channels/artushtt)
 - [Kappa](https://mattermost.web.cern.ch/cms-experiment/channels/kappa)
+- [Full Skimming](https://mattermost.web.cern.ch/cms-experiment/channels/full-skimming): chat for full skimming work
 - [HarryPlotter](https://mattermost.web.cern.ch/cms-experiment/channels/harryplotter)
 - [MSSM](https://mattermost.web.cern.ch/cms-experiment/channels/mssm): organisation related topics
 
