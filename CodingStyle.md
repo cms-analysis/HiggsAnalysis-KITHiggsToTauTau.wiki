@@ -68,7 +68,33 @@ ClassName::ClassName() :
 
 void ClassName::FunctionName(ComplexType const& parameterName2, int parameterName1)
 {
-	// code
+	std::vector<int> vectorWithName = {0, 1, 2, 3};
+	
+	// space after for
+	// no variables with just one letter as name (bad for searching)
+	// comparison of variables with the same type (here vectorWithName.size() is an unsigned int or size_t)
+	for (unsigned int index = 0; index < vectorWithName.size(); ++index)
+	{ // new line
+	
+		// prefer LOG(...) over std::cout, because it is managed by the global logger (and is shorter)
+		LOG(INFO) << vectorWithName.at(index);
+		// use at(...) instead of [...] to access elements of a collection, because this throws a well defined exception if element does not exist
+	}
+	
+	// space after if
+	// always use the brackets {...} for the scope to avoid mistakes when switching between C++ and Python
+	if (parameterName1 == vectorWithName.at(0))
+	{
+		// code
+	}
+	else if (parameterName1 == vectorWithName.at(1))
+	{
+		// code
+	}
+	else
+	{
+		// code
+	}
 }
 ```
 
