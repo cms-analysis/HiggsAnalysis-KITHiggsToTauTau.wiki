@@ -30,17 +30,58 @@ This page is written to summarize the coding style that the developers of the an
 
 ### Style
 
-* in C++ use only camel case (CC): Class names with capital letters in the beginning and otherwise with small letter
-* in python use only underscores for everything except class names (CC)
-* use tabs, not spaces
-   * but in case you want to align things over multiple lines, you need to use spaces starting from the last tab in the first of these lines
-* use spaces between operators and operands
-* align your code
+#### General
 
-If still confused use [google](https://google.github.io/styleguide/cppguide.html)
+* Indentation with tabs (everybody can display them as he likes)
 
-Interesting links on the topic:
-* [Linus opinion](https://medium.com/@bartobri/applying-the-linus-tarvolds-good-taste-coding-requirement-99749f37684a)
+#### C++
+
+* Split code in header and source file whereever possible to speed up the compiling process. The only exception are templated classes or functions.
+
+* Example header file `ClassName.h`
+```c++
+#pragma once
+
+// include as few headers here as possible. Move as many of them as possible to the source file
+
+class ClassName : public BaseClass
+{
+public:
+	ClassName();
+	void FunctionName(ComplexType const& parameterName2, int parameterName1=0);
+
+private:
+	int m_classMember = 0; // always initialise variables
+};
+```
+
+* Example source file `ClassName.cc`
+```c++
+#include "HiggsAnalysis/KITHiggsToTauTau/interface/ClassName.h" // use full paths
+
+ClassName::ClassName() : 
+	BaseClass(0)
+	m_classMember(0)
+{
+	// some more code
+}
+
+void ClassName::FunctionName(ComplexType const& parameterName2, int parameterName1)
+{
+	// code
+}
+```
+
+#### Python
+
+```python
+```
+
+#### Bash
+
+
+```bash
+```
 
 ## Additional tools
 
