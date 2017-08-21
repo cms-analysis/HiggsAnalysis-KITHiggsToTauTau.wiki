@@ -100,7 +100,7 @@ void ClassName::FunctionName(ComplexType const& parameterName2, int parameterNam
 
 #### Python
 
-* Example Python package `packagename.py`
+* Example Python package `packagename.py` in a `python` directory
 ```python
 # -*- coding: utf-8 -*-
 
@@ -121,12 +121,36 @@ class ClassName(BaseClass):
 		for element in list_with_name: // always start a new line for a new block
 			log.info(str(element))
 		
-		if (parameter1 == list_with_name[0])
+		if (parameter1 == list_with_name[0]):
 			# code
-		elif (parameter1 == list_with_name[1])
+		elif (parameter1 == list_with_name[1]):
 			# code
 		else
 			# code
+```
+
+* Example Python script `script.py` in a `scripts` directory (file should have execution rights)
+```python
+#!/usr/bin/env python
+# -*- coding: utf-8 -*-
+
+# initialise logger
+import logging
+import Artus.Utility.logger as logger
+log = logging.getLogger(__name__)
+
+# every script has an ArgumentParser and a logger
+import argparse
+
+parser = argparse.ArgumentParser(description="Description.", parents=[logger.loggingParser])
+parser.add_argument("-s", "--single-argument", default=..., help="... [Default: %(default)s]")
+parser.add_argument("-l", "--list-argument", nargs="+", default=..., help="... [Default: %(default)s]")
+parser.add_argument("-b", "--bool-argument", default=False, action="store_true", help="... [Default: %(default)s]")
+
+args = parser.parse_args()
+logger.initLogger(args)
+
+# code
 ```
 
 #### Bash
