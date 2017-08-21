@@ -60,8 +60,8 @@ private:
 #include "HiggsAnalysis/KITHiggsToTauTau/interface/ClassName.h" // use full paths
 
 ClassName::ClassName() : 
-	BaseClass(0)
-	m_classMember(0)
+	BaseClass(0),
+	m_classMember(0) // initialise class members here instead of in the body
 {
 	// some more code
 }
@@ -100,13 +100,39 @@ void ClassName::FunctionName(ComplexType const& parameterName2, int parameterNam
 
 #### Python
 
+* Example Python package `packagename.py`
 ```python
+# -*- coding: utf-8 -*-
+
+# initialise logger
+import logging
+import Artus.Utility.logger as logger
+log = logging.getLogger(__name__)
+
+class ClassName(BaseClass):
+	
+	def __init__(self):
+		super(ClassName, self).__init__() # call upper class constructor
+		self.class_member = 0
+	
+	def function_name(parameter_name1, parameter_name2):
+		list_with_name = [0, 1, 2, 3]
+		
+		for element in list_with_name: // always start a new line for a new block
+			log.info(str(element))
+		
+		if (parameter1 == list_with_name[0])
+			# code
+		elif (parameter1 == list_with_name[1])
+			# code
+		else
+			# code
 ```
 
 #### Bash
 
-
 ```bash
+export VARIABLE_NAME="test"
 ```
 
 ## Additional tools
