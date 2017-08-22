@@ -23,6 +23,6 @@ source checkoutCmssw80xPackagesForSkimming.sh
 
 ## CMSSW_9_X_Y
 ```bash
-https://raw.githubusercontent.com/KappaAnalysis/Kappa/master/Skimming/scripts/checkoutCmssw92xPackagesForSkimming.sh
+wget https://raw.githubusercontent.com/KappaAnalysis/Kappa/master/Skimming/scripts/checkoutCmssw92xPackagesForSkimming.sh
 source checkoutCmssw92xPackagesForSkimming.sh
 ```
