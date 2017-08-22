@@ -52,6 +52,7 @@ higgsplot.py -f "demo/kaon_tree" \
 * properly use getValidVertexIndex in KVertexSummary producer
 
 # KappaTools
+* remove not-used blocks from the checkout scripts
 
 # Tests
 * Add the Artus test to travis. Requires discussion on how we want it. Seems like Raphael already is doing some steps towards this
