@@ -33,7 +33,7 @@ cmsRun kSkimming_run2_cfg.py [<argument1>=<value1> <argument2>=<value2> ...]
 > nickname=DYJetsToLLM50_RunIIFall15MiniAODv2_PU25nsData2015v1_13TeV_MINIAOD_madgraph-pythia8 \
 > globalTag=76X_mcRun2_asymptotic_RunIIFall15DR76_v1
 > ```
-> 
+
 > ### miniAOD, Spring16:
 > ```bash
 > cd $CMSSW_BASE/src/Kappa/Skimming/higgsTauTau/ ;\
@@ -71,8 +71,7 @@ cmsRun kSkimming_run2_cfg.py [<argument1>=<value1> <argument2>=<value2> ...]
 > nickname=SingleMuon_Run2016H_03Feb2017ver3v1_13TeV_MINIAOD \
 > globalTag=80X_dataRun2_Prompt_v16
 > ```
-> ```
-> 
+>
 > ## Example: skimming of one file of a DoubleMuon Data sample
 > ### miniAOD, 2017:
 > ```bash
@@ -82,6 +81,17 @@ cmsRun kSkimming_run2_cfg.py [<argument1>=<value1> <argument2>=<value2> ...]
 > nickname=DoubleEG_Run2017C_PromptRecov3_13TeV_MINIAOD \
 > globalTag=92X_dataRun2_Prompt_v8
 > ```
+
+> ## Example: skimming of one file of a DoubleMuon Data sample
+> ### miniAOD, 2017:
+> ```bash
+> cd $CMSSW_BASE/src/Kappa/Skimming/higgsTauTau/ ;\
+> cmsRun kSkimming_run2_cfg.py \
+> testfile=root://cms-xrd-global.cern.ch//store/mc/PhaseISpring17MiniAOD/DYJetsToLL_M-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8/MINIAODSIM/FlatPU28to62_902_90X_upgrade2017_realistic_v20_ext1-v1/00000/0837196E-D728-E711-89CD-A4BF0102A5BD.root \
+> nickname=DYJetsToLLM50_PhaseISpring17MiniAOD_FlatPU28to62_13TeV_MINIAOD_madgraph-pythia8_ext1 \
+> globalTag=90X_upgrade2017_realistic_v20
+> ```
+
 
 In most cases, the output of this step is a file named `kappaTuple.root` in the current directory. It can be used as an input for the Artus step, e.g.
 ```bash
