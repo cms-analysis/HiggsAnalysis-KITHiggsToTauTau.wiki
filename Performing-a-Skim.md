@@ -71,6 +71,17 @@ cmsRun kSkimming_run2_cfg.py [<argument1>=<value1> <argument2>=<value2> ...]
 > nickname=SingleMuon_Run2016H_03Feb2017ver3v1_13TeV_MINIAOD \
 > globalTag=80X_dataRun2_Prompt_v16
 > ```
+> ```
+> 
+> ## Example: skimming of one file of a DoubleMuon Data sample
+> ### miniAOD, 2017:
+> ```bash
+> cd $CMSSW_BASE/src/Kappa/Skimming/higgsTauTau/ ;\
+> cmsRun kSkimming_run2_cfg.py \
+> testfile=root://cms-xrd-global.cern.ch//store/data/Run2017C/DoubleEG/MINIAOD/PromptReco-v3/000/300/742/00000/00970603-987E-E711-A3BE-02163E01A5C6.root \
+> nickname=DoubleEG_Run2017C_PromptRecov3_13TeV_MINIAOD \
+> globalTag=92X_dataRun2_Prompt_v8
+> ```
 
 In most cases, the output of this step is a file named `kappaTuple.root` in the current directory. It can be used as an input for the Artus step, e.g.
 ```bash
