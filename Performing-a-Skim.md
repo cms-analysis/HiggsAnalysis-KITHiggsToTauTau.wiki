@@ -71,7 +71,7 @@ cmsRun kSkimming_run2_cfg.py [<argument1>=<value1> <argument2>=<value2> ...]
 > nickname=SingleMuon_Run2016H_03Feb2017ver3v1_13TeV_MINIAOD \
 > globalTag=80X_dataRun2_Prompt_v16
 > ```
->
+
 > ## Example: skimming of one file of a DoubleMuon Data sample
 > ### miniAOD, 2017:
 > ```bash
@@ -81,8 +81,8 @@ cmsRun kSkimming_run2_cfg.py [<argument1>=<value1> <argument2>=<value2> ...]
 > nickname=DoubleEG_Run2017C_PromptRecov3_13TeV_MINIAOD \
 > globalTag=92X_dataRun2_Prompt_v8
 > ```
-
-> ## Example: skimming of one file of a DoubleMuon Data sample
+>
+> ## Example: skimming of one file of a DYJetsToLL_M-50_TuneCUETP8M1_13TeV-madgraphMLM-pythia8 MC sample
 > ### miniAOD, 2017:
 > ```bash
 > cd $CMSSW_BASE/src/Kappa/Skimming/higgsTauTau/ ;\
