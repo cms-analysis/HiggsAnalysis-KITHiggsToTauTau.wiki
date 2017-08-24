@@ -26,3 +26,8 @@ source checkoutCmssw80xPackagesForSkimming.sh
 wget https://raw.githubusercontent.com/KappaAnalysis/Kappa/master/Skimming/scripts/checkoutCmssw92xPackagesForSkimming.sh
 source checkoutCmssw92xPackagesForSkimming.sh
 ```
+
+# ATTENTION!
+if one would like to checkout not the master but any other branch of Kappa one has to add the -b option. Plain replacement of master->\<branchname\> in the link will not work.
+### Example
+`source checkoutCmssw80xPackagesForSkimming.sh -b dictchanges`
