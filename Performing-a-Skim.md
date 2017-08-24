@@ -14,7 +14,7 @@
   * [Requested Walltime Exceeded](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/wiki/Performing-a-Skim#requested-walltime-exceeded)
   * [Bad Sites](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/wiki/Performing-a-Skim#bad-sites)
   * [Resubmission with grid-control](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/wiki/Performing-a-Skim#resubmission-with-grid-control)
-  *[Trouble-shooting](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/wiki/Performing-a-Skim#Trouble-shooting)  
+  * [Trouble-shooting](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/wiki/Performing-a-Skim#Trouble-shooting)  
 * [Creation of File-lists](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/wiki/Performing-a-Skim#creation-of-file-lists)
 * [Summary for the Skim Manager](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/wiki/Performing-a-Skim#summary-for-the-skim-manager)
   * [Trouble-shooting](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/wiki/Performing-a-Skim#trouble-shooting-1)
