@@ -22,6 +22,7 @@ The production of the (2016 MSSM) datacards is done by running `MorphingMSSMFull
  * "real_data": If this is set to "false" (which is the default), the data is replaced with an Asimov dataset.
  * "mass": This isn't what you think it is. If this value is nothing (which is default), the datacards will be created containing contribution from each neutral MSSM boson h, H and A. If the mass is set to "MH", the contribution is combined into one single signal H. This is used for model IN-dependent limits.
  * "SM125": Whether this parameter is set to "bkg_SM125", "signal_SM125" or "" (default) determines, if the contribution from the SM Higgs is added to the background, to the signal, or not at all.
+
 The output you will get from running `MorphingMSSMFull2016` will be datacards for each channel and each category within that channel. These are divided in folders. For example: The "mt" folder contains all datacards for the mt channel, while the "htt_cmb_btag_13TeV" folder contains the datacards of all channels, but only from the btag category. This means you will find the same copies of datacards in different folders, along with other datacards.
 
 ## Combining the datacards
