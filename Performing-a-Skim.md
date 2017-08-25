@@ -537,7 +537,22 @@ Also, next time, if the number of tasks is not huge, you may want to update the 
 
 
 # Creation of File-lists
-If a complete task on a dataset is completed, you may start with the creation of a file-list for this dataset, which contains the paths to the outputs of the jobs which are written to a storage element which you have configured for your tasks. The default storage element is the dCache of `T2_DE_DESY` and the output files are accessed for this site via the dcap protocol. The way a storage element of a certain site should be accessed can be configured [here](https://github.com/KappaAnalysis/Kappa/blob/master/Skimming/scripts/SkimManager.py#L30-L33).
+If a complete task on a dataset is completed, you may start with the creation of a file-list for this dataset, which contains the paths to the outputs of the jobs which are written to a storage element which you have configured for your tasks. The default storage element is the dCache of `T2_DE_DESY` and the output files are accessed for this site via the dcap protocol. The way a storage element of a certain site should be accessed can be configured [here](https://github.com/KappaAnalysis/Kappa/blob/master/Skimming/scripts/SkimManager.py#L35-L46):
+```
+self.voms_proxy = None
+self.site_storage_access_dict = {
+	"T2_DE_DESY" : {
+		"dcap" : "dcap://dcache-cms-dcap.desy.de//pnfs/desy.de/cms/tier2/",
+		"srm" : "srm://dcache-se-cms.desy.de:8443/srm/managerv2?SFN=/pnfs/desy.de/cms/tier2/",
+		"xrootd" : "root://dcache-cms-xrootd.desy.de:1094/",
+	},
+	"T2_DE_RWTH" : {
+		"dcap" : "dcap://grid-dcap-extern.physik.rwth-aachen.de/pnfs/physik.rwth-aachen.de/cms/",
+		"srm" : "srm://grid-srm.physik.rwth-aachen.de:8443/srm/managerv2\?SFN=/pnfs/physik.rwth-aachen.de/cms/",
+		"xrootd" : "root://grid-vo-cms.physik.rwth-aachen.de:1094/",
+	}
+}
+```
 
 For crab tasks, the paths are obtained from the output of the `crab getoutput` tool. The main advantage is that the retrieval of the file-list is independent of the storage element site and you are not limited to have a working directory on the NAF and to a certain folder structure to create file-lists. The main disadvantage: it lasts quite long for one task to retrieve the information depending how overloaded the crab server is. But since you usually create a file-list for a task only once, this is not a major problem. 
 
