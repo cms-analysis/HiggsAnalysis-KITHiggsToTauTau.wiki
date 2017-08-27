@@ -660,6 +660,7 @@ checkOnCrabJobs.py --dir <path-to-dir> --resubmit --resubmit-args "--maxmemory 4
 
 If after N resubmissions, your jobs continue anyway to fail, try to check one of the following cases (see sections belows), before restart the task completely from scratch (i.e. submit all the jobs, failed and finished).
 
+Memory limits offered by each site are accessible in the GlideinWMS VO Factory Monitor page, http://glidein.grid.iu.edu/factory/monitor/ (choose "Current Status of the Factory" and click on a site CE listed under "Entry Name" in the table)[ref](https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3FAQ#What_is_the_maximum_memory_per_j).
 
 ### Jobs keep failing: number of jobs greater than number of files on DAS
 
