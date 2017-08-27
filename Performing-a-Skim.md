@@ -655,7 +655,7 @@ One of the reasons can be due to Error 50660: 'Not retrying job due to excessive
 
 If this is the case, try to resubmit your jobs with the option `--maxmemory 4500` if you use crab command, or
 ```bash
-checkOnCrabJob.py --dir <path-to-dir> --resubmit --resubmit-args "--maxmemory 4500"
+checkOnCrabJobs.py --dir <path-to-dir> --resubmit --resubmit-args "--maxmemory 4500"
 ```
 
 If after N resubmissions, your jobs continue anyway to fail, try to check one of the following cases (see sections belows), before restart the task completely from scratch (i.e. submit all the jobs, failed and finished).
