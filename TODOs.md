@@ -1,4 +1,5 @@
 # Artus
+* `GenParticleDecayTree` class: methods `DetermineDecayTree` needs to be corrected, because rho and a1 decays are identified as pi decays (To keep in mind: use of `status` and not only `pdgId` variable. Look also at the `BuildDecayTree` in `GenTauDecayProducer`).
 
 # HP
 * make the creation of [these](https://indico.cern.ch/event/651842/contributions/2680702/attachments/1502368/2340212/mssm_unblinding_step3_010817.pdf) plots possible
