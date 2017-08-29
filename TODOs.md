@@ -1,5 +1,5 @@
 # Artus
-* `GenParticleDecayTree` class: methods `DetermineDecayTree` needs to be corrected, because rho and a1 decays are identified as pi decays (To keep in mind: use of `status` and not only `pdgId` variable. Look also at the `BuildDecayTree` in `GenTauDecayProducer`).
+
 
 # HP
 * make the creation of [these](https://indico.cern.ch/event/651842/contributions/2680702/attachments/1502368/2340212/mssm_unblinding_step3_010817.pdf) plots possible
@@ -44,7 +44,7 @@ higgsplot.py -f "demo/kaon_tree" \
 # Htt
 * Remove duplicated quantities from Artus output ntuples
     * Prefer LV quantities over float components
-* Gen/RecoTauCPProducer: some refactoring is needed (e.g. if statements, naming convention, remove not needed functions)
+
 
 # Kappa
 
@@ -62,3 +62,7 @@ higgsplot.py -f "demo/kaon_tree" \
 
 # Additional tools
 * compareRootFiles.py in Htt with option -a creates an error message if the number of leafs is different. It should be possible to compare the branches that match
+
+# Code related to CP in the final state
+* `GenParticleDecayTree` class: methods `DetermineDecayTree` needs to be corrected, because rho and a1 decays are identified as pi decays (To keep in mind: use of `status` and not only `pdgId` variable. Look also at the `BuildDecayTree` in `GenTauDecayProducer`).
+* Gen/RecoTauCPProducer: some refactoring is needed (e.g. if statements, naming convention, remove not needed functions)
