@@ -52,6 +52,14 @@ git stash drop
 ```
 after resolving them. Use `gitk --all` to make sure that you do not loose uncommitted code.
 
+## Merging Master into development branch
+```bash
+git checkout <branch>
+git merge origin/master
+git commit
+git push
+```
+
 # Forked Repositories
 
 - [Pull/push changes from a forked repository](https://help.github.com/articles/fork-a-repo/):
