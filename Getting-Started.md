@@ -121,6 +121,7 @@ There are several channels our group maintains:
 - [Full Skimming](https://mattermost.web.cern.ch/cms-experiment/channels/full-skimming): chat for full skimming work
 - [HarryPlotter](https://mattermost.web.cern.ch/cms-experiment/channels/harryplotter)
 - [MSSM](https://mattermost.web.cern.ch/cms-experiment/channels/mssm): organisation related topics
+- [Higgs CP](https://mattermost.web.cern.ch/cms-experiment/channels/higgs-cp): initial and final state analyses
 
 Be sure to ask senior students/postdocs to subscribe you to those you are interested in after a successful registration.
 
