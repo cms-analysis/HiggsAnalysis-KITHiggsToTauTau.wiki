@@ -21,7 +21,7 @@ higgsplot.py -f "demo/once_tree" \
 --function-display-result \
 --function-fit-parameter-names "a" "b" "c" "d" "e"
 ``` 
-* Find an alternative or a fix for `web_plotting_no_passwd` such that it also works for using webplotting for EOS-sites (see also [this commit made on the corresponding branch](https://github.com/artus-analysis/Artus/commit/dc3afd3b5db4f32eb996ea67c04ad8ace5b1446d)).
+
 * Fix the ignoring of bin susing log-scale for 3D histograms. Example:
 ```
 higgsplot.py -f "demo/kaon_tree" \
@@ -40,6 +40,8 @@ higgsplot.py -f "demo/kaon_tree" \
 --projection-fit-range 0.4,0.6 \
 --projection-fit-slices-z
 ```
+
+* I experienced some rare cases when the copy-tool for webplotting would time out. Perhaps add a small script which just copies everything from ones websync-folder into the eos-folder.
 
 # Htt
 * Remove duplicated quantities from Artus output ntuples
