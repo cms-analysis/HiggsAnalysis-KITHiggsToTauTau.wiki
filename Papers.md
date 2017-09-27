@@ -22,8 +22,23 @@
 
 ## MSSM H->tautau
 
+- [(Analysis Note) Search for MSSM H/A to tautau using the full 2016 dataset](cms.cern.ch/iCMS/jsp/openfile.jsp?tp=draft&files=AN2017_071_v6.pdf)
+
 ## SM H->WW
 
-## MSSM H->WW
+- [First results on Higgs to WW at √s=13 TeV](https://cds.cern.ch/record/2161793/files/HIG-15-003-pas.pdf)
+- [Higgs to WW measurements with 15.2 fb−1 of 13 TeV proton-proton collisions](https://cds.cern.ch/record/2273908/files/HIG-16-021-pas.pdf)
+- [(Analysis Note) Higgs Boson decaying to WW in the leptonic final state at 13 TeV](cms.cern.ch/iCMS/jsp/openfile.jsp?tp=draft&files=AN2016_182_v16.pdf)
+
+## High mass H->WW
+
+- [Search for a Higgs boson in the mass range from 145 to 1000 GeV decaying to a pair of W or Z bosons](https://arxiv.org/pdf/1504.00936.pdf)
+- [Search for high mass Higgs to WW with fully leptonic decays using 2015 data](https://cds.cern.ch/record/2205151/files/HIG-16-023-pas.pdf)
+- [(Analysis Note) Search for high mass resonances using WW with fully leptonic decays at 13 TeV](http://cms.cern.ch/iCMS/jsp/openfile.jsp?tp=draft&files=AN2016_171_v6.pdf)
 
 ## Lepton Flavour Violation
+
+## General MSSM
+
+- [Summary results of high mass BSM Higgs searches using
+CMS run-I data](https://cds.cern.ch/record/2142432/files/HIG-16-007-pas.pdf)
