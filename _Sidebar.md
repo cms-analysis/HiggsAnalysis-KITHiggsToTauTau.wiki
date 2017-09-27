@@ -29,6 +29,7 @@
 
 # Analyses
 
+- [Papers](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/wiki/Papers)
 - [Tau ES measurement](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/wiki/Tau-ES-measurement)
 - [SM Higgs to Tau Tau Analysis](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/wiki/SM-Higgs-to-Tau-Tau-Analysis)
 - [SM Higgs to Tau Tau Analysis (Management)](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/wiki/SMTasks)
