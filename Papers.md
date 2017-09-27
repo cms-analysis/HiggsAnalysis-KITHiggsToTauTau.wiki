@@ -2,7 +2,7 @@
 
 ## Higgs Spin and CP (general)
 
-- https://arxiv.org/pdf/1312.5353.pdf
+- [Measurement of the properties of a Higgs boson in the four-lepton final state](https://arxiv.org/pdf/1312.5353.pdf)
 
 ## Higgs CP (initial state)
 
