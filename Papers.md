@@ -1,3 +1,13 @@
+## Theses
+
+- [Internal PhD theses](http://www.institut3b.physik.rwth-aachen.de/go/id/hbtg?#aaaaaaaaaaagvsf)
+- [Internal master theses](http://www.institut3b.physik.rwth-aachen.de/go/id/hbtg?#aaaaaaaaaaagrpi)
+- [Internal bachelor theses](http://www.institut3b.physik.rwth-aachen.de/go/id/hbtg?#aaaaaaaaaaagrph)
+
+- [Sebastian Wozniewski (KIT)](https://ekp-invenio.physik.uni-karlsruhe.de/record/48913/files/EKP-2017-00040.pdf)
+- [Stefan Wunsch (KIT)](https://ekp-invenio.physik.uni-karlsruhe.de/record/48924/files/EKP-2017-00051.pdf)
+- [Martin Brenzke (RWTH)](http://www.institut3b.physik.rwth-aachen.de/global/show_document.asp?id=aaaaaaaaaaxbcor)
+
 ## Tau trigger, reconstruction and identification
 
 - [Tau ID Performance at CMS in Run II with the 2016 pp Dataset](http://cms.cern.ch/iCMS/analysisadmin/cadilines?line=TAU-16-003)
