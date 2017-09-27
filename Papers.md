@@ -1,8 +1,6 @@
 ## Theses
 
-- [Internal PhD theses](http://www.institut3b.physik.rwth-aachen.de/go/id/hbtg?#aaaaaaaaaaagvsf)
-- [Internal master theses](http://www.institut3b.physik.rwth-aachen.de/go/id/hbtg?#aaaaaaaaaaagrpi)
-- [Internal bachelor theses](http://www.institut3b.physik.rwth-aachen.de/go/id/hbtg?#aaaaaaaaaaagrph)
+- Internal [PhD](http://www.institut3b.physik.rwth-aachen.de/go/id/hbtg?#aaaaaaaaaaagvsf), [master](http://www.institut3b.physik.rwth-aachen.de/go/id/hbtg?#aaaaaaaaaaagrpi) and [bachelor](http://www.institut3b.physik.rwth-aachen.de/go/id/hbtg?#aaaaaaaaaaagrph) theses
 
 - [Sebastian Wozniewski (KIT)](https://ekp-invenio.physik.uni-karlsruhe.de/record/48913/files/EKP-2017-00040.pdf)
 - [Stefan Wunsch (KIT)](https://ekp-invenio.physik.uni-karlsruhe.de/record/48924/files/EKP-2017-00051.pdf)
