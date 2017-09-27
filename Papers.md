@@ -16,7 +16,7 @@
 
 ## Z->tautau polarisation
 
-- [Tau-Id performance to separate tau leptons with helicity +1 and -1 using τ → a_1 ν → 3π^± ν and τ → ρν → π^± π^0 ν decays](https://cds.cern.ch/record/2216986/files/DP2016_060.pdf)
+- [Tau-Id performance to separate tau leptons with helicity +1 and -1 using τ → a1 ν → 3π± ν and τ → ρ ν → π± π0 ν decays](https://cds.cern.ch/record/2216986/files/DP2016_060.pdf)
 
 ## MadGraph (matrix elements, reweighting)
 
