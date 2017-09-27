@@ -1,4 +1,10 @@
+## Tau trigger, reconstruction and identification
+
+- 
+
 ## SM H->tautau
+
+- [Observation of the Higgs boson decay to a pair of ττ leptons](http://cms-results.web.cern.ch/cms-results/public-results/publications/HIG-16-043/)
 
 ## Higgs Spin and CP (general)
 
@@ -7,6 +13,10 @@
 ## Higgs CP (initial state)
 
 ## Higgs CP (final state)
+
+## Z->tautau polarisation
+
+- [Tau-Id performance to separate tau leptons with helicity +1 and -1 using τ → a_1 ν → 3π^± ν and τ → ρν → π^± π^0 ν decays](https://cds.cern.ch/record/2216986/files/DP2016_060.pdf)
 
 ## MadGraph (matrix elements, reweighting)
 
