@@ -14,6 +14,10 @@ LO: madgraph, NLO: amcatnlo. Currently only NLO samples exist.
 - [`dataset=/*HToTauTau*125*13TeV*madgraph*/*/MINIAODSIM`](https://cms-pdmv.cern.ch/mcm/requests?produce=%2F*HToTauTau*125*13TeV*madgraph*%2F*%2FMINIAODSIM&page=0&shown=127)
 - [`dataset=/*HToTauTau*125*13TeV*amcatnlo*/*/MINIAODSIM`](https://cms-pdmv.cern.ch/mcm/requests?produce=%2F*HToTauTau*125*13TeV*amcatnlo*%2F*%2FMINIAODSIM&page=0&shown=127)
 
+#### New Samples
+
+- https://cms-pdmv.cern.ch/mcm/requests?page=0&dataset_name=*HToTauTau_M125_13TeV_amcatnloFXFX_pythia8&prepid=HIG-RunIISummer16MiniAODv2*
+
 ### DAS
 
 - [`dataset=/*HToTauTau*125*13TeV*madgraph*/*/LHE`](https://cmsweb.cern.ch/das/request?view=list&limit=50&instance=prod%2Fglobal&input=dataset%3D%2F*HToTauTau*125*13TeV*madgraph*%2F*%2FLHE)
