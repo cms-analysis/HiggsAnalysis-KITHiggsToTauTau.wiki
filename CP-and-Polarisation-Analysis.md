@@ -15,10 +15,10 @@ LO: madgraph, NLO: amcatnlo. Currently only NLO samples exist.
 - [`dataset=/*HToTauTau*125*13TeV*madgraph*/*/MINIAODSIM`](https://cmsweb.cern.ch/das/request?view=list&limit=50&instance=prod%2Fglobal&input=dataset%3D%2F*HToTauTau*125*13TeV*madgraph*%2F*%2FMINIAODSIM)
 - [`dataset=/*HToTauTau*125*13TeV*amcatnlo*/*/MINIAODSIM`](https://cmsweb.cern.ch/das/request?view=list&limit=50&instance=prod%2Fglobal&input=dataset%3D%2F*HToTauTau*125*13TeV*amcatnlo*%2F*%2FMINIAODSIM)
 
-### das_client
+### dasgoclient
 
-- `das_client --query "dataset=/*HToTauTau*125*13TeV*madgraph*/*/MINIAODSIM"`
-- `das_client --query "dataset=/*HToTauTau*125*13TeV*amcatnlo*/*/MINIAODSIM"`
+- `dasgoclient -query "dataset=/*HToTauTau*125*13TeV*madgraph*/*/MINIAODSIM"`
+- `dasgoclient -query "dataset=/*HToTauTau*125*13TeV*amcatnlo*/*/MINIAODSIM"`
 
 ### DatasetManager.py
 
