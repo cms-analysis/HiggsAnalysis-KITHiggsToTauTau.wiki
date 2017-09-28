@@ -27,6 +27,9 @@ LO: madgraph, NLO: amcatnlo. Currently only NLO samples exist.
 - `dasgoclient -query "dataset=/*HToTauTau*125*13TeV*madgraph*/*/MINIAODSIM"`
 - `dasgoclient -query "dataset=/*HToTauTau*125*13TeV*amcatnlo*/*/MINIAODSIM"`
 
+- `dasgoclient -query "dataset=/*HToTauTau*125*13TeV*madgraph*/*/LHE"`
+- `dasgoclient -query "dataset=/*HToTauTau*125*13TeV*amcatnlo*/*/LHE"`
+
 ### DatasetManager.py
 
 - `DatasetManager.py --nicks ".*HToTauTau.*125.*13TeV.*madgraph.*" --print --printkeys all`
