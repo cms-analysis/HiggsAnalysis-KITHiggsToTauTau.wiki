@@ -7,6 +7,9 @@
 - DAS: [`dataset=/*HToTauTau*125*13TeV*madgraph*/*/MINIAODSIM`](https://cmsweb.cern.ch/das/request?view=list&limit=50&instance=prod%2Fglobal&input=dataset%3D%2F*HToTauTau*125*13TeV*madgraph*%2F*%2FMINIAODSIM)
 - DAS: [`dataset=/*HToTauTau*125*13TeV*amcatnlo*/*/MINIAODSIM`](https://cmsweb.cern.ch/das/request?view=list&limit=50&instance=prod%2Fglobal&input=dataset%3D%2F*HToTauTau*125*13TeV*amcatnlo*%2F*%2FMINIAODSIM)
 
+- McM: [`dataset=/*HToTauTau*125*13TeV*madgraph*/*/MINIAODSIM`](https://cms-pdmv.cern.ch/mcm/requests?produce=%2F*HToTauTau*125*13TeV*madgraph*%2F*%2FMINIAODSIM&page=0&shown=127)
+- McM: [`dataset=/*HToTauTau*125*13TeV*amcatnlo*/*/MINIAODSIM`](https://cms-pdmv.cern.ch/mcm/requests?produce=%2F*HToTauTau*125*13TeV*amcatnlo*%2F*%2FMINIAODSIM&page=0&shown=127)
+
 ## JHU
 
 # Running Artus
