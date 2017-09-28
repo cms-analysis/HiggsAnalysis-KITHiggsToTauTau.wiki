@@ -48,5 +48,5 @@
 
 ## General MSSM
 
-- [Summary results of high mass BSM Higgs searches using
-CMS run-I data](https://cds.cern.ch/record/2142432/files/HIG-16-007-pas.pdf)
+- [Summary results of high mass BSM Higgs searches using CMS run-I data](https://cds.cern.ch/record/2142432/files/HIG-16-007-pas.pdf)
+- [MSSM Higgs Boson Searches at the LHC: Benchmark Scenarios after the Discovery of a Higgs-like Particle](https://arxiv.org/pdf/1302.7033.pdf)
