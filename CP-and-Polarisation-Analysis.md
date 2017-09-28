@@ -4,11 +4,26 @@
 
 ## MadGraph
 
-- DAS: [`dataset=/*HToTauTau*125*13TeV*madgraph*/*/MINIAODSIM`](https://cmsweb.cern.ch/das/request?view=list&limit=50&instance=prod%2Fglobal&input=dataset%3D%2F*HToTauTau*125*13TeV*madgraph*%2F*%2FMINIAODSIM)
-- DAS: [`dataset=/*HToTauTau*125*13TeV*amcatnlo*/*/MINIAODSIM`](https://cmsweb.cern.ch/das/request?view=list&limit=50&instance=prod%2Fglobal&input=dataset%3D%2F*HToTauTau*125*13TeV*amcatnlo*%2F*%2FMINIAODSIM)
+LO: madgraph, NLO: amcatnlo. Currently only NLO samples exist.
 
-- McM: [`dataset=/*HToTauTau*125*13TeV*madgraph*/*/MINIAODSIM`](https://cms-pdmv.cern.ch/mcm/requests?produce=%2F*HToTauTau*125*13TeV*madgraph*%2F*%2FMINIAODSIM&page=0&shown=127)
-- McM: [`dataset=/*HToTauTau*125*13TeV*amcatnlo*/*/MINIAODSIM`](https://cms-pdmv.cern.ch/mcm/requests?produce=%2F*HToTauTau*125*13TeV*amcatnlo*%2F*%2FMINIAODSIM&page=0&shown=127)
+### McM
+
+- [`dataset=/*HToTauTau*125*13TeV*madgraph*/*/MINIAODSIM`](https://cms-pdmv.cern.ch/mcm/requests?produce=%2F*HToTauTau*125*13TeV*madgraph*%2F*%2FMINIAODSIM&page=0&shown=127)
+- [`dataset=/*HToTauTau*125*13TeV*amcatnlo*/*/MINIAODSIM`](https://cms-pdmv.cern.ch/mcm/requests?produce=%2F*HToTauTau*125*13TeV*amcatnlo*%2F*%2FMINIAODSIM&page=0&shown=127)
+
+### DAS
+- [`dataset=/*HToTauTau*125*13TeV*madgraph*/*/MINIAODSIM`](https://cmsweb.cern.ch/das/request?view=list&limit=50&instance=prod%2Fglobal&input=dataset%3D%2F*HToTauTau*125*13TeV*madgraph*%2F*%2FMINIAODSIM)
+- [`dataset=/*HToTauTau*125*13TeV*amcatnlo*/*/MINIAODSIM`](https://cmsweb.cern.ch/das/request?view=list&limit=50&instance=prod%2Fglobal&input=dataset%3D%2F*HToTauTau*125*13TeV*amcatnlo*%2F*%2FMINIAODSIM)
+
+### 
+
+- `das_client --query "/*HToTauTau*125*13TeV*madgraph*/*/MINIAODSIM"`
+- `das_client --query "/*HToTauTau*125*13TeV*amcatnlo*/*/MINIAODSIM"`
+
+### `DatasetManager.py`
+
+- `DatasetManager.py --nicks ".*HToTauTau.*125.*13TeV.*madgraph.*" --print --printkeys all`
+- `DatasetManager.py --nicks ".*HToTauTau.*125.*13TeV.*amcatnlo.*" --print --printkeys all`
 
 ## JHU
 
