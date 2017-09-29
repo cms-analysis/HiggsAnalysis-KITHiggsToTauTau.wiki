@@ -1,29 +1,5 @@
 # Signal Samples
 
-## Powheg
-
-### McM
-
-- [`dataset=/*HToTauTau*125*13TeV*powheg_pythia8/RunIIWinter15wmLHE*/LHE`](https://cms-pdmv.cern.ch/mcm/requests?produce=%2F*HToTauTau*125*13TeV*powheg_pythia8%2FRunIIWinter15wmLHE*%2FLHE&page=0&shown=127)
-
-- [`dataset=/*HToTauTau*125*13TeV*powheg_pythia8/RunIISummer16MiniAODv2*/MINIAODSIM`](https://cms-pdmv.cern.ch/mcm/requests?produce=%2F*HToTauTau*125*13TeV*powheg_pythia8%2FRunIISummer16MiniAODv2*%2FMINIAODSIM&page=0&shown=127)
-
-### DAS
-
-- [dataset=/*HToTauTau*125*13TeV*powheg_pythia8/RunIIWinter15wmLHE*/LHE](https://cmsweb.cern.ch/das/request?view=list&limit=50&instance=prod%2Fglobal&input=dataset%3D%2F*HToTauTau*125*13TeV*powheg_pythia8%2FRunIIWinter15wmLHE*%2FLHE)
-
-- [`dataset=/*HToTauTau*125*13TeV*powheg_pythia8/RunIISummer16MiniAODv2*/MINIAODSIM`](https://cmsweb.cern.ch/das/request?view=list&limit=50&instance=prod%2Fglobal&input=dataset%3D%2F*HToTauTau*125*13TeV*powheg_pythia8%2FRunIISummer16MiniAODv2*%2FMINIAODSIM)
-
-### dasgoclient
-
-- `dasgoclient -query "dataset=/*HToTauTau*125*13TeV*powheg_pythia8/RunIIWinter15wmLHE*/LHE"`
-
-- `dasgoclient -query "dataset=/*HToTauTau*125*13TeV*powheg_pythia8/RunIISummer16MiniAODv2*/MINIAODSIM"`
-
-### DatasetManager.py
-
-- `DatasetManager.py --nicks ".*HToTauTau.*125.*RunIISummer16MiniAODv2.*13TeV.*powheg-pythia" --print --printkeys all`
-
 ## MadGraph
 
 LO: madgraph, NLO: amcatnlo. Currently only NLO samples exist.
@@ -60,6 +36,30 @@ LO: madgraph, NLO: amcatnlo. Currently only NLO samples exist.
 
 - `DatasetManager.py --nicks ".*HToTauTau.*125.*13TeV.*madgraph.*" --print --printkeys all`
 - `DatasetManager.py --nicks ".*HToTauTau.*125.*13TeV.*amcatnlo.*" --print --printkeys all`
+
+## Powheg
+
+### McM
+
+- [`dataset=/*HToTauTau*125*13TeV*powheg_pythia8/RunIIWinter15wmLHE*/LHE`](https://cms-pdmv.cern.ch/mcm/requests?produce=%2F*HToTauTau*125*13TeV*powheg_pythia8%2FRunIIWinter15wmLHE*%2FLHE&page=0&shown=127)
+
+- [`dataset=/*HToTauTau*125*13TeV*powheg_pythia8/RunIISummer16MiniAODv2*/MINIAODSIM`](https://cms-pdmv.cern.ch/mcm/requests?produce=%2F*HToTauTau*125*13TeV*powheg_pythia8%2FRunIISummer16MiniAODv2*%2FMINIAODSIM&page=0&shown=127)
+
+### DAS
+
+- [dataset=/*HToTauTau*125*13TeV*powheg_pythia8/RunIIWinter15wmLHE*/LHE](https://cmsweb.cern.ch/das/request?view=list&limit=50&instance=prod%2Fglobal&input=dataset%3D%2F*HToTauTau*125*13TeV*powheg_pythia8%2FRunIIWinter15wmLHE*%2FLHE)
+
+- [`dataset=/*HToTauTau*125*13TeV*powheg_pythia8/RunIISummer16MiniAODv2*/MINIAODSIM`](https://cmsweb.cern.ch/das/request?view=list&limit=50&instance=prod%2Fglobal&input=dataset%3D%2F*HToTauTau*125*13TeV*powheg_pythia8%2FRunIISummer16MiniAODv2*%2FMINIAODSIM)
+
+### dasgoclient
+
+- `dasgoclient -query "dataset=/*HToTauTau*125*13TeV*powheg_pythia8/RunIIWinter15wmLHE*/LHE"`
+
+- `dasgoclient -query "dataset=/*HToTauTau*125*13TeV*powheg_pythia8/RunIISummer16MiniAODv2*/MINIAODSIM"`
+
+### DatasetManager.py
+
+- `DatasetManager.py --nicks ".*HToTauTau.*125.*RunIISummer16MiniAODv2.*13TeV.*powheg-pythia" --print --printkeys all`
 
 ## JHU
 
