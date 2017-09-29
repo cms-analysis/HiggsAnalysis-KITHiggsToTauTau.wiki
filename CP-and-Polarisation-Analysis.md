@@ -2,6 +2,13 @@
 
 ## Powheg
 
+### McM
+### DAS
+### dasgoclient
+### DatasetManager.py
+
+- `DatasetManager.py --nicks ".*HToTauTau.*125.*RunIISummer16MiniAODv2.*13TeV.*powheg-pythia" --print --printkeys all`
+
 ## MadGraph
 
 LO: madgraph, NLO: amcatnlo. Currently only NLO samples exist.
@@ -40,6 +47,11 @@ LO: madgraph, NLO: amcatnlo. Currently only NLO samples exist.
 - `DatasetManager.py --nicks ".*HToTauTau.*125.*13TeV.*amcatnlo.*" --print --printkeys all`
 
 ## JHU
+
+### McM
+### DAS
+### dasgoclient
+### DatasetManager.py
 
 # Running Artus
 
