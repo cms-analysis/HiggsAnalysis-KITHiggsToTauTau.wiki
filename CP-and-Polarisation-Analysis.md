@@ -3,8 +3,17 @@
 ## Powheg
 
 ### McM
+
+- [`dataset=/*HToTauTau*125*13TeV*powheg_pythia8/RunIISummer16MiniAODv2*/MINIAODSIM`](https://cms-pdmv.cern.ch/mcm/requests?produce=%2F*HToTauTau*125*13TeV*powheg_pythia8%2FRunIISummer16MiniAODv2*%2FMINIAODSIM&page=0&shown=127)
+
 ### DAS
+
+- [`dataset=/*HToTauTau*125*13TeV*powheg_pythia8/RunIISummer16MiniAODv2*/MINIAODSIM`](https://cmsweb.cern.ch/das/request?view=list&limit=50&instance=prod%2Fglobal&input=dataset%3D%2F*HToTauTau*125*13TeV*powheg_pythia8%2FRunIISummer16MiniAODv2*%2FMINIAODSIM)
+
 ### dasgoclient
+
+- `dasgoclient -query "dataset=/*HToTauTau*125*13TeV*powheg_pythia8/RunIISummer16MiniAODv2*/MINIAODSIM"`
+
 ### DatasetManager.py
 
 - `DatasetManager.py --nicks ".*HToTauTau.*125.*RunIISummer16MiniAODv2.*13TeV.*powheg-pythia" --print --printkeys all`
