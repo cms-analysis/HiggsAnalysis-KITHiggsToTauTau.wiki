@@ -14,7 +14,7 @@ LO: madgraph, NLO: amcatnlo. Currently only NLO samples exist.
 
 #### New Samples
 
-- https://cms-pdmv.cern.ch/mcm/requests?page=0&dataset_name=*HToTauTau_M125_13TeV_amcatnloFXFX_pythia8&prepid=HIG-RunIISummer16MiniAODv2*&shown=127
+- https://cms-pdmv.cern.ch/mcm/requests?page=0&dataset_name=*HToTauTau_M125_13TeV_amcatnloFXFX_pythia8&prepid=HIG-RunIISummer15wmLHEGS*&shown=127
 
 ### DAS
 
