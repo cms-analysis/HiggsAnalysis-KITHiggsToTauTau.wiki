@@ -4,7 +4,7 @@
 
 ### McM
 
-- [dataset=/*HToTauTau*125*13TeV*powheg_pythia8/RunIIWinter15wmLHE*/LHE](https://cms-pdmv.cern.ch/mcm/requests?produce=%2F*HToTauTau*125*13TeV*powheg_pythia8%2FRunIIWinter15wmLHE*%2FLHE&page=0&shown=127)
+- [`dataset=/*HToTauTau*125*13TeV*powheg_pythia8/RunIIWinter15wmLHE*/LHE`](https://cms-pdmv.cern.ch/mcm/requests?produce=%2F*HToTauTau*125*13TeV*powheg_pythia8%2FRunIIWinter15wmLHE*%2FLHE&page=0&shown=127)
 
 - [`dataset=/*HToTauTau*125*13TeV*powheg_pythia8/RunIISummer16MiniAODv2*/MINIAODSIM`](https://cms-pdmv.cern.ch/mcm/requests?produce=%2F*HToTauTau*125*13TeV*powheg_pythia8%2FRunIISummer16MiniAODv2*%2FMINIAODSIM&page=0&shown=127)
 
