@@ -14,7 +14,7 @@ LO: madgraph, NLO: amcatnlo. Currently only NLO samples exist.
 
 #### New Samples
 
-- [CMSAachen3B/GeneratorTools/wiki](https://github.com/CMSAachen3B/GeneratorTools/wiki/Private-MC-Production-Guide#madgraph--gridpack)
+- [CMSAachen3B/GeneratorTools/wiki/Private-MC-Production-Guide#madgraph--gridpack](https://github.com/CMSAachen3B/GeneratorTools/wiki/Private-MC-Production-Guide#madgraph--gridpack)
 - https://cms-pdmv.cern.ch/mcm/requests?page=0&dataset_name=*HToTauTau_M125_13TeV_amcatnloFXFX_pythia8&prepid=HIG-RunIISummer15wmLHEGS*&shown=127
 
 ### DAS
