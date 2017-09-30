@@ -47,7 +47,7 @@ LO: madgraph, NLO: amcatnlo. Currently only NLO samples exist.
 
 ### DAS
 
-- [dataset=/*HToTauTau*125*13TeV*powheg_pythia8/RunIIWinter15wmLHE*/LHE](https://cmsweb.cern.ch/das/request?view=list&limit=50&instance=prod%2Fglobal&input=dataset%3D%2F*HToTauTau*125*13TeV*powheg_pythia8%2FRunIIWinter15wmLHE*%2FLHE)
+- [`dataset=/*HToTauTau*125*13TeV*powheg_pythia8/RunIIWinter15wmLHE*/LHE`](https://cmsweb.cern.ch/das/request?view=list&limit=50&instance=prod%2Fglobal&input=dataset%3D%2F*HToTauTau*125*13TeV*powheg_pythia8%2FRunIIWinter15wmLHE*%2FLHE)
 
 - [`dataset=/*HToTauTau*125*13TeV*powheg_pythia8/RunIISummer16MiniAODv2*/MINIAODSIM`](https://cmsweb.cern.ch/das/request?view=list&limit=50&instance=prod%2Fglobal&input=dataset%3D%2F*HToTauTau*125*13TeV*powheg_pythia8%2FRunIISummer16MiniAODv2*%2FMINIAODSIM)
 
