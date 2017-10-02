@@ -36,6 +36,8 @@
 
 ## Z->tautau polarisation
 
+- [Measurement of the τ leptons polarization produced in Z^0 decay at CMS and determination of the effective weak mixing angle sin^2 θ^lep_eff](http://cms.cern.ch/iCMS/user/noteinfo?cmsnoteid=CMS%20AN-2016/121)
+- [Measurement of the tau polarisation in Z decays at the LHC](http://cms.cern.ch/iCMS/user/noteinfo?cmsnoteid=CMS%20AN-2016/142)
 - [Tau-Id performance to separate tau leptons with helicity +1 and -1 using τ → a1 ν → 3π± ν and τ → ρ ν → π± π0 ν decays](https://cds.cern.ch/record/2216986/files/DP2016_060.pdf)
 
 ## MadGraph (matrix elements, reweighting)
