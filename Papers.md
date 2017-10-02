@@ -12,7 +12,7 @@
 
 ## SM H->tautau
 
-- [Reconstruction of the Higgs mass in H→ττ Events by Dynamical Likelihood techniques](http://iopscience.iop.org/article/10.1088/1742-6596/513/2/022035/pdf)
+- [Reconstruction of the Higgs mass in H→ττ Events by Dynamical Likelihood techniques](http://iopscience.iop.org/article/10.1088/1742-6596/513/2/022035/pdf) (Svfit)
 - [Observation of the Higgs boson decay to a pair of ττ leptons](http://cms-results.web.cern.ch/cms-results/public-results/publications/HIG-16-043/)
 
 ## Higgs Spin and CP (general)
