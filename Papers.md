@@ -30,6 +30,9 @@
 
 ## MadGraph (matrix elements, reweighting)
 
+- [The Higgs Characterisation model](http://feynrules.irmp.ucl.ac.be/wiki/HiggsCharacterisation)
+- [MadGraph Reweighting](https://cp3.irmp.ucl.ac.be/projects/madgraph/wiki/Reweight), [FAQ](https://cp3.irmp.ucl.ac.be/projects/madgraph/wiki/FAQ-General-4)
+
 ## Lepton Flavour Violation
 
 ## MSSM H->tautau
