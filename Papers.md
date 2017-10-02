@@ -17,6 +17,7 @@
 
 ## Higgs Spin and CP (general)
 
+- Higgs Spin and Parity: [CMS publications](http://cms-results.web.cern.ch/cms-results/public-results/publications/HIG/SPIN.html), [ATLAS publications](https://twiki.cern.ch/twiki/bin/view/AtlasPublic/HiggsPublicResults#Higgs_Group_Publications)
 - [Measurement of the properties of a Higgs boson in the four-lepton final state](https://arxiv.org/pdf/1312.5353.pdf)
 
 ## Higgs CP (initial state)
