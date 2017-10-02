@@ -1,72 +1,72 @@
 ## Theses
 
-- Internal [PhD](http://www.institut3b.physik.rwth-aachen.de/go/id/hbtg?#aaaaaaaaaaagvsf), [master](http://www.institut3b.physik.rwth-aachen.de/go/id/hbtg?#aaaaaaaaaaagrpi) and [bachelor](http://www.institut3b.physik.rwth-aachen.de/go/id/hbtg?#aaaaaaaaaaagrph) theses
+1. Internal [PhD](http://www.institut3b.physik.rwth-aachen.de/go/id/hbtg?#aaaaaaaaaaagvsf), [master](http://www.institut3b.physik.rwth-aachen.de/go/id/hbtg?#aaaaaaaaaaagrpi) and [bachelor](http://www.institut3b.physik.rwth-aachen.de/go/id/hbtg?#aaaaaaaaaaagrph) theses
 
-- [Sebastian Wozniewski (KIT, CMS)](https://ekp-invenio.physik.uni-karlsruhe.de/record/48913/files/EKP-2017-00040.pdf)
-- [Stefan Wunsch (KIT, CMS)](https://ekp-invenio.physik.uni-karlsruhe.de/record/48924/files/EKP-2017-00051.pdf)
-- [Martin Brenzke (RWTH, IceCube)](http://www.institut3b.physik.rwth-aachen.de/global/show_document.asp?id=aaaaaaaaaaxbcor)
+1. [Sebastian Wozniewski (KIT, CMS)](https://ekp-invenio.physik.uni-karlsruhe.de/record/48913/files/EKP-2017-00040.pdf)
+1. [Stefan Wunsch (KIT, CMS)](https://ekp-invenio.physik.uni-karlsruhe.de/record/48924/files/EKP-2017-00051.pdf)
+1. [Martin Brenzke (RWTH, IceCube)](http://www.institut3b.physik.rwth-aachen.de/global/show_document.asp?id=aaaaaaaaaaxbcor)
 
 ## Tau trigger, reconstruction and identification
 
-- [Tau ID Performance at CMS in Run II with the 2016 pp Dataset](http://cms.cern.ch/iCMS/analysisadmin/cadilines?line=TAU-16-003)
+1. [Tau ID Performance at CMS in Run II with the 2016 pp Dataset](http://cms.cern.ch/iCMS/analysisadmin/cadilines?line=TAU-16-003)
 
 ## SM H->tautau
 
-- [Reconstruction of the Higgs mass in H→ττ Events by Dynamical Likelihood techniques](http://iopscience.iop.org/article/10.1088/1742-6596/513/2/022035/pdf) (Svfit)
-- [Observation of the Higgs boson decay to a pair of ττ leptons](http://cms-results.web.cern.ch/cms-results/public-results/publications/HIG-16-043/)
+1. [Reconstruction of the Higgs mass in H→ττ Events by Dynamical Likelihood techniques](http://iopscience.iop.org/article/10.1088/1742-6596/513/2/022035/pdf) (Svfit)
+1. [Observation of the Higgs boson decay to a pair of ττ leptons](http://cms-results.web.cern.ch/cms-results/public-results/publications/HIG-16-043/)
 
 ## Higgs Spin and CP (general)
 
-- Higgs Spin and Parity: [CMS publications](http://cms-results.web.cern.ch/cms-results/public-results/publications/HIG/SPIN.html), [ATLAS publications](https://twiki.cern.ch/twiki/bin/view/AtlasPublic/HiggsPublicResults#Higgs_Group_Publications)
-- [Measurement of the properties of a Higgs boson in the four-lepton final state](https://arxiv.org/pdf/1312.5353.pdf)
+1. Higgs Spin and Parity: [CMS publications](http://cms-results.web.cern.ch/cms-results/public-results/publications/HIG/SPIN.html), [ATLAS publications](https://twiki.cern.ch/twiki/bin/view/AtlasPublic/HiggsPublicResults#Higgs_Group_Publications)
+1. [Measurement of the properties of a Higgs boson in the four-lepton final state](https://arxiv.org/pdf/1312.5353.pdf)
 
 ## Higgs CP (initial state)
 
-- [Constraining CP-violating Higgs sectors at the LHC using gluon fusion](https://journals.aps.org/prd/pdf/10.1103/PhysRevD.90.073008)
+1. [Constraining CP-violating Higgs sectors at the LHC using gluon fusion](https://journals.aps.org/prd/pdf/10.1103/PhysRevD.90.073008)
 
-- [Test of CP Invariance in vector-boson fusion production of the Higgs boson using the Optimal Observable method in the ditau decay channel with the ATLAS detector](https://arxiv.org/pdf/1602.04516.pdf)
+1. [Test of CP Invariance in vector-boson fusion production of the Higgs boson using the Optimal Observable method in the ditau decay channel with the ATLAS detector](https://arxiv.org/pdf/1602.04516.pdf)
 
 ## Higgs CP (final state)
 
-- [Prospects of constraining the Higgs CP nature in the tau decay channel at the LHC](http://arxiv.org/pdf/1510.03850.pdf)
-- [Determination of the Higgs CP-mixing angle in the tau decay channels](http://arxiv.org/pdf/1410.6362.pdf)
-- [Determination of the Higgs CP mixing angle in the tau decay channels at the LHC including the Drell-Yan background](http://arxiv.org/pdf/1408.0798.pdf)
-- [Higgs CP properties using the tau decay modes at the ILC](http://arxiv.org/pdf/1308.2674.pdf)
-- [Determination of the CP parity of Higgs bosons in their tau decay channels at the ILC](http://arxiv.org/pdf/1208.1507.pdf)
+1. [Prospects of constraining the Higgs CP nature in the tau decay channel at the LHC](http://arxiv.org/pdf/1510.03850.pdf)
+1. [Determination of the Higgs CP-mixing angle in the tau decay channels](http://arxiv.org/pdf/1410.6362.pdf)
+1. [Determination of the Higgs CP mixing angle in the tau decay channels at the LHC including the Drell-Yan background](http://arxiv.org/pdf/1408.0798.pdf)
+1. [Higgs CP properties using the tau decay modes at the ILC](http://arxiv.org/pdf/1308.2674.pdf)
+1. [Determination of the CP parity of Higgs bosons in their tau decay channels at the ILC](http://arxiv.org/pdf/1208.1507.pdf)
 
 ## Z->tautau polarisation
 
-- [Measurement of the τ leptons polarization produced in Z^0 decay at CMS and determination of the effective weak mixing angle sin^2 θ^lep_eff](http://cms.cern.ch/iCMS/user/noteinfo?cmsnoteid=CMS%20AN-2016/121)
-- [Measurement of the tau polarisation in Z decays at the LHC](http://cms.cern.ch/iCMS/user/noteinfo?cmsnoteid=CMS%20AN-2016/142)
-- [Tau-Id performance to separate tau leptons with helicity +1 and -1 using τ → a1 ν → 3π± ν and τ → ρ ν → π± π0 ν decays](https://cds.cern.ch/record/2216986/files/DP2016_060.pdf)
+1. [Measurement of the τ leptons polarization produced in Z^0 decay at CMS and determination of the effective weak mixing angle sin^2 θ^lep_eff](http://cms.cern.ch/iCMS/user/noteinfo?cmsnoteid=CMS%20AN-2016/121)
+1. [Measurement of the tau polarisation in Z decays at the LHC](http://cms.cern.ch/iCMS/user/noteinfo?cmsnoteid=CMS%20AN-2016/142)
+1. [Tau-Id performance to separate tau leptons with helicity +1 and -1 using τ → a1 ν → 3π± ν and τ → ρ ν → π± π0 ν decays](https://cds.cern.ch/record/2216986/files/DP2016_060.pdf)
 
 ## MadGraph (matrix elements, reweighting)
 
-- [The Higgs Characterisation model](http://feynrules.irmp.ucl.ac.be/wiki/HiggsCharacterisation)
-- [MadGraph Reweighting](https://cp3.irmp.ucl.ac.be/projects/madgraph/wiki/Reweight) ([FAQ](https://cp3.irmp.ucl.ac.be/projects/madgraph/wiki/FAQ-General-4))
+1. [The Higgs Characterisation model](http://feynrules.irmp.ucl.ac.be/wiki/HiggsCharacterisation)
+1. [MadGraph Reweighting](https://cp3.irmp.ucl.ac.be/projects/madgraph/wiki/Reweight) ([FAQ](https://cp3.irmp.ucl.ac.be/projects/madgraph/wiki/FAQ-General-4))
 
 ## Lepton Flavour Violation
 
-- [Search for Lepton Flavor Violation in Z decays in pp collisions at sqrt(s)=8 TeV](http://cds.cern.ch/record/2019863?ln=en)
-- Higgs Lepton Flavour Violating [CMS publications](http://cms-results.web.cern.ch/cms-results/public-results/publications/HIG/LFV.html)
+1. [Search for Lepton Flavor Violation in Z decays in pp collisions at sqrt(s)=8 TeV](http://cds.cern.ch/record/2019863?ln=en)
+1. Higgs Lepton Flavour Violating [CMS publications](http://cms-results.web.cern.ch/cms-results/public-results/publications/HIG/LFV.html)
 
 ## MSSM H->tautau
 
-- [(Analysis Note) Search for MSSM H/A to tautau using the full 2016 dataset](http://cms.cern.ch/iCMS/jsp/openfile.jsp?tp=draft&files=AN2017_071_v6.pdf)
+1. [(Analysis Note) Search for MSSM H/A to tautau using the full 2016 dataset](http://cms.cern.ch/iCMS/jsp/openfile.jsp?tp=draft&files=AN2017_071_v6.pdf)
 
 ## SM H->WW
 
-- [First results on Higgs to WW at √s=13 TeV](https://cds.cern.ch/record/2161793/files/HIG-15-003-pas.pdf)
-- [Higgs to WW measurements with 15.2 fb−1 of 13 TeV proton-proton collisions](https://cds.cern.ch/record/2273908/files/HIG-16-021-pas.pdf)
-- [(Analysis Note) Higgs Boson decaying to WW in the leptonic final state at 13 TeV](http://cms.cern.ch/iCMS/jsp/openfile.jsp?tp=draft&files=AN2016_182_v16.pdf)
+1. [First results on Higgs to WW at √s=13 TeV](https://cds.cern.ch/record/2161793/files/HIG-15-003-pas.pdf)
+1. [Higgs to WW measurements with 15.2 fb−1 of 13 TeV proton-proton collisions](https://cds.cern.ch/record/2273908/files/HIG-16-021-pas.pdf)
+1. [(Analysis Note) Higgs Boson decaying to WW in the leptonic final state at 13 TeV](http://cms.cern.ch/iCMS/jsp/openfile.jsp?tp=draft&files=AN2016_182_v16.pdf)
 
 ## High mass H->WW
 
-- [Search for a Higgs boson in the mass range from 145 to 1000 GeV decaying to a pair of W or Z bosons](https://arxiv.org/pdf/1504.00936.pdf)
-- [Search for high mass Higgs to WW with fully leptonic decays using 2015 data](https://cds.cern.ch/record/2205151/files/HIG-16-023-pas.pdf)
-- [(Analysis Note) Search for high mass resonances using WW with fully leptonic decays at 13 TeV](http://cms.cern.ch/iCMS/jsp/openfile.jsp?tp=draft&files=AN2016_171_v6.pdf)
+1. [Search for a Higgs boson in the mass range from 145 to 1000 GeV decaying to a pair of W or Z bosons](https://arxiv.org/pdf/1504.00936.pdf)
+1. [Search for high mass Higgs to WW with fully leptonic decays using 2015 data](https://cds.cern.ch/record/2205151/files/HIG-16-023-pas.pdf)
+1. [(Analysis Note) Search for high mass resonances using WW with fully leptonic decays at 13 TeV](http://cms.cern.ch/iCMS/jsp/openfile.jsp?tp=draft&files=AN2016_171_v6.pdf)
 
 ## General MSSM
 
-- [Summary results of high mass BSM Higgs searches using CMS run-I data](https://cds.cern.ch/record/2142432/files/HIG-16-007-pas.pdf)
-- [MSSM Higgs Boson Searches at the LHC: Benchmark Scenarios after the Discovery of a Higgs-like Particle](https://arxiv.org/pdf/1302.7033.pdf)
+1. [Summary results of high mass BSM Higgs searches using CMS run-I data](https://cds.cern.ch/record/2142432/files/HIG-16-007-pas.pdf)
+1. [MSSM Higgs Boson Searches at the LHC: Benchmark Scenarios after the Discovery of a Higgs-like Particle](https://arxiv.org/pdf/1302.7033.pdf)
