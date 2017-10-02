@@ -47,6 +47,9 @@
 
 ## Lepton Flavour Violation
 
+- [Search for Lepton Flavor Violation in Z decays in pp collisions at sqrt(s)=8 TeV](http://cds.cern.ch/record/2019863?ln=en)
+- Higgs Lepton Flavour Violating [CMS publications](http://cms-results.web.cern.ch/cms-results/public-results/publications/HIG/LFV.html)
+
 ## MSSM H->tautau
 
 - [(Analysis Note) Search for MSSM H/A to tautau using the full 2016 dataset](http://cms.cern.ch/iCMS/jsp/openfile.jsp?tp=draft&files=AN2017_071_v6.pdf)
