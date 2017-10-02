@@ -22,7 +22,17 @@
 
 ## Higgs CP (initial state)
 
+- [Constraining CP-violating Higgs sectors at the LHC using gluon fusion](https://journals.aps.org/prd/pdf/10.1103/PhysRevD.90.073008)
+
+- [Test of CP Invariance in vector-boson fusion production of the Higgs boson using the Optimal Observable method in the ditau decay channel with the ATLAS detector](https://arxiv.org/pdf/1602.04516.pdf)
+
 ## Higgs CP (final state)
+
+- [Prospects of constraining the Higgs CP nature in the tau decay channel at the LHC](http://arxiv.org/pdf/1510.03850.pdf)
+- [Determination of the Higgs CP-mixing angle in the tau decay channels](http://arxiv.org/pdf/1410.6362.pdf)
+- [Determination of the Higgs CP mixing angle in the tau decay channels at the LHC including the Drell-Yan background](http://arxiv.org/pdf/1408.0798.pdf)
+- [Higgs CP properties using the tau decay modes at the ILC](http://arxiv.org/pdf/1308.2674.pdf)
+- [Determination of the CP parity of Higgs bosons in their tau decay channels at the ILC](http://arxiv.org/pdf/1208.1507.pdf)
 
 ## Z->tautau polarisation
 
