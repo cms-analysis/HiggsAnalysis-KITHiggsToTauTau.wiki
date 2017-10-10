@@ -502,7 +502,10 @@ To modify only a subset of these configs, change the shell wildcard expression `
 
 ### Impossible to retrieve proxy from myproxy.cern.ch
 Sometimes CRAB does magic. If you encount this error, try to play around with your proxy until it works (you may want to use only one dataset from the datasets you want to skim, in order to quickly check if CRAB is working properly). One try that worked is:
-* Change L132 in `SkimManager.py` to `submit_dict = {"config": config}
+* Change L149 in `SkimManager.py` to `submit_dict = {"config": config}` (so just remove the part `, "proxy" : self.voms_proxy`)
+
+Sometimes this step is enough to make it work. If it still doesn't:
+
 * Change the path of the var `$X509_USER_PROXY`: `export X509_USER_PROXY=path-to-anywhere`. 'anywhere' means everywhere you want, but not your `.globus/` folder. In this way, CRAB should not be able to find a valid proxy, and it should ask you to set it.
 * If it works, discard the changes in `SkimManager.py` and go back to the default instructions.
 
