@@ -29,7 +29,7 @@ Follow the instructions at [EKP Trac server](https://ekptrac.physik.uni-karlsruh
 * Contact the IT-Service Desk via e-mail (it.servicedesk@cern.ch) and ask for a login-name and a temporary password (you might have to send a copy of your passport or personal ID again).
 * Change password immediately and pass the [Computer Security Course](http://www.cern.ch/account).
 * Contact CMS Computing via e-mail (cms.computing@cern.ch) and ask them to add your account to the _zh_ group as well as the egroup _cms-web-access_ to be able to access certain TWiki/Indico pages.
-* For Bachelor/Master students, who are no authors in CMS: In order to subscribe to necessary egroups (e.g. `cms-physics-access`) contact your team leader and set the flag `Physics Exception` for you! This enables egroup subscription and therefore grants access to certain indico events/meetings.  
+* For Bachelor/Master students, who are no authors in CMS: In order to access all indico events, contact your team leader and set the flag `Physics Exception` for you! This grants access to certain indico events/meetings (e.g. Higgs to Tau Tau end of the year meeting).  
 
 #### CMS registration
 
