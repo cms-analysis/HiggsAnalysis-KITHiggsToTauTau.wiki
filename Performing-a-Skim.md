@@ -351,6 +351,7 @@ Make sure, that your VOMS proxy is valid (check with `voms-proxy-info`) and init
 ```bash
 alias set_voms='export X509_USER_PROXY=~/k5-ca-proxy.pem'
 ```
+Furthermore, also check whether your grid certificate is mapped in SiteDB. You can check this by searching for your name in https://cmsweb.cern.ch/sitedb/prod/people. For instructions on how to map a certificate in SiteDB, see https://twiki.cern.ch/twiki/bin/viewauth/CMS/SiteDBForCRAB. 
 
 The path to the basic working directory for all your different skims can be stored in the environment variable `SKIM_WORK_BASE`. If it is not set, the path is chosen depending on the machine you are using. For the ekpbms1 machine at KIT, it's for example `/portal/ekpbms1/home/<your-user-name>/kappa_skim_workdir/`. If you wish to have a different basic working directory, specify `SKIM_WORK_BASE` in your `~/.bashrc`. 
 
