@@ -72,8 +72,7 @@ chmod 644 usercert.pem
 
 In order to be able to submit jobs to the grid, you need to become a member of the CMS Virtual Organisation (VO). Following the [TWiki page](https://twiki.cern.ch/twiki/bin/viewauth/CMS/GermanUsersComputingSupportGerman), this should be no problem. For simplicity, you might want to use the same e-mail address you were using for getting your gridka-ca.
 
-If you completed all the steps for converting your certificate, the command `voms-proxy-
-init -voms cms -debug -verify` should work and you are now able to use the grid.
+If you completed all the steps for converting your certificate, the command `voms-proxy-init -voms cms -debug -verify` should work and you are now able to use the grid.
 
 #### NAF@DESY account
 
