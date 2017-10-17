@@ -66,6 +66,14 @@
 	-b rwthtier2 @Artus/Configuration/data/ArtusWrapperConfigs/rwth_dcache.cfg --files-per-job 10 --copy-remote-files
 	
 	```
+# MadGraph reweighting
+Necessary to produce madGraphWeights needed for Initial state CP studies:
+
+- Clone the GeneratorTools in a folder called "CMSAachen3B" in the "$CMSSW_BASE/src" folder.
+"https://github.com/CMSAachen3B/GeneratorTools"
+
+- Uncomment the necessary producers in "data/ArtusConfigs/Run2CPStudies/<channel>.json"
+
 
 # Signal Samples
 
