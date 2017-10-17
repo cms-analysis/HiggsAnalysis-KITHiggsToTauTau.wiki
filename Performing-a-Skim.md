@@ -503,7 +503,7 @@ To modify only a subset of these configs, change the shell wildcard expression `
 
 ### Impossible to retrieve proxy from myproxy.cern.ch
 Sometimes CRAB does magic. If you encount this error, try to play around with your proxy until it works (you may want to use only one dataset from the datasets you want to skim, in order to quickly check if CRAB is working properly). One try that worked is:
-* Change L149 in `SkimManager.py` to `submit_dict = {"config": config}` (so just remove the part `, "proxy" : self.voms_proxy`)
+* Change [L137](https://github.com/KappaAnalysis/Kappa/blob/master/Skimming/scripts/SkimManager.py#L137) in `SkimManager.py` to `submit_dict = {"config": config}` (so just remove the part `, "proxy" : self.voms_proxy`)
 
 Sometimes this step is enough to make it work. If it still doesn't:
 
