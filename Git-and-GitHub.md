@@ -109,6 +109,7 @@ Taken from [stackoverflow](http://stackoverflow.com/a/5669428).
 
 * Avoid GUI asking for username and password for commits/pulls: `git config --global core.askpass ""`
 * It can be convenient to let git cache the passwords for you. You can enable this feature via `git config --global credential.helper cache""`
+* The timeout for caching the passwords can be adjusted with ``git config --global credential.helper 'cache --timeout=3600'. In this example the timeout is set to 3600s=1h.
 * If you have a local commit and pushing it fails because there have been developments on the remote, pull with the rebase option to avoid unnecessary merge commits:
 
 ```bash
