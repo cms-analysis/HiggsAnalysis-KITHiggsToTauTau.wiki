@@ -74,6 +74,8 @@ Necessary to produce madGraphWeights needed for Initial state CP studies:
 
 - Uncomment the necessary producers in "data/ArtusConfigs/Run2CPStudies/<channel>.json"
 
+- Uncomment "$CMSSW_BASE/src/HiggsAnalysis/KITHiggsToTauTau/data/ArtusConfigs/Run2CPStudies/Includes/weightQuantitiesHiggs.json" in "data/ArtusConfigs/Run2CPStudies/<channel>.json" to fill the madGraphWeights.
+
 
 # Signal Samples
 
