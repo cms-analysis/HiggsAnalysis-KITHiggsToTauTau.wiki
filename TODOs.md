@@ -41,8 +41,6 @@ higgsplot.py -f "demo/kaon_tree" \
 --projection-fit-slices-z
 ```
 
-* I experienced some rare cases when the copy-tool for webplotting would time out. Perhaps add a small script which just copies everything from ones websync-folder into the eos-folder.
-
 # Htt
 * Remove duplicated quantities from Artus output ntuples
     * Prefer LV quantities over float components
