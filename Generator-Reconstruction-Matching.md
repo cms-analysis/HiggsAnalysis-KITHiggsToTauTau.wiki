@@ -1,3 +1,3 @@
-|Generator|Reconstruction|
-|-|-|
+|Generator Level|Reconstruction Level|
+|=|=|
 |x|y|
