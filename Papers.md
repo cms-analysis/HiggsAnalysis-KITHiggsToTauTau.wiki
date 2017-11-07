@@ -20,6 +20,7 @@
 
 1. Higgs Spin and Parity: [CMS publications](http://cms-results.web.cern.ch/cms-results/public-results/publications/HIG/SPIN.html), [ATLAS publications](https://twiki.cern.ch/twiki/bin/view/AtlasPublic/HiggsPublicResults#Higgs_Group_Publications)
 1. [Measurement of the properties of a Higgs boson in the four-lepton final state](https://arxiv.org/pdf/1312.5353.pdf)
+1. [Handbook of LHC Higgs cross sections: 3. Higgs Properties](https://cds.cern.ch/record/1559921/files/CERN-2013-004.pdf)
 
 ## Higgs CP (initial state)
 
