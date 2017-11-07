@@ -2,6 +2,7 @@
 
 - [HiggsTauTau Working TWiki for 2015](https://twiki.cern.ch/twiki/bin/viewauth/CMS/HiggsToTauTauWorking2015)
 - [Higgs2Tau Working TWiki for 2016](https://twiki.cern.ch/twiki/bin/view/CMS/HiggsToTauTauWorking2016)
+- [Higgs2Tau Working TWiki for 2017](https://twiki.cern.ch/twiki/bin/viewauth/CMS/HiggsToTauTauWorking2017)
 
 # Step 1: Skimming
 
