@@ -76,6 +76,14 @@ Necessary to produce madGraphWeights needed for Initial state CP studies:
 
 - Uncomment "$CMSSW_BASE/src/HiggsAnalysis/KITHiggsToTauTau/data/ArtusConfigs/Run2CPStudies/Includes/weightQuantitiesHiggs.json" in "data/ArtusConfigs/Run2CPStudies/<channel>.json" to fill the madGraphWeights.
 
+# Include SV Fit
+
+Necessary to generate m_sv used as discriminating variable in the categorisation for Initial state CP Studies:
+
+- Include the svfit Quantities in each channel in the ArtusConfigs in the section for the samples you want to use:
+"$CMSSW_BASE/src/HiggsAnalysis/KITHiggsToTauTau/data/ArtusConfigs/Run2Analysis/Includes/svfitSyncQuantities.json".
+
+- Activate "SvfitProducer".
 
 # Signal Samples
 
