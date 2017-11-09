@@ -54,13 +54,15 @@
 
 ## MSSM H->tautau
 
-1. [(Analysis Note) Search for MSSM H/A to tautau using the full 2016 dataset](http://cms.cern.ch/iCMS/jsp/openfile.jsp?tp=draft&files=AN2017_071_v6.pdf)
+1. [Search for additional neutral MSSM Higgs bosons in the di-tau final state in pp collisions at sqrt(s) = 13 TeV](http://cms.cern.ch/iCMS/analysisadmin/cadilines?line=HIG-17-020)
+1. [(Analysis Note) Search for MSSM H/A to tautau using the full 2016 dataset](http://cms.cern.ch/iCMS/jsp/openfile.jsp?tp=draft&files=AN2017_071_v7.pdf)
 
 ## SM H->WW
 
 1. [First results on Higgs to WW at √s=13 TeV](https://cds.cern.ch/record/2161793/files/HIG-15-003-pas.pdf)
 1. [Higgs to WW measurements with 15.2 fb−1 of 13 TeV proton-proton collisions](https://cds.cern.ch/record/2273908/files/HIG-16-021-pas.pdf)
 1. [(Analysis Note) Higgs Boson decaying to WW in the leptonic final state at 13 TeV](http://cms.cern.ch/iCMS/jsp/openfile.jsp?tp=draft&files=AN2016_182_v16.pdf)
+1. [(Analysis Note) Higgs to WW measurement at 13 TeV using full 2016 dataset](http://cms.cern.ch/iCMS/jsp/openfile.jsp?tp=draft&files=AN2017_260_v3.pdf)
 
 ## High mass H->WW
 
