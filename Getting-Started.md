@@ -122,6 +122,7 @@ There are several channels our group maintains:
 - [HarryPlotter](https://mattermost.web.cern.ch/cms-experiment/channels/harryplotter)
 - [MSSM](https://mattermost.web.cern.ch/cms-experiment/channels/mssm): organisation related topics
 - [Higgs CP](https://mattermost.web.cern.ch/cms-experiment/channels/higgs-cp): initial and final state analyses
+- [New Ideas/Developments](https://mattermost.web.cern.ch/cms-experiment/channels/new-ideasdevelopments): discussion of new ideas and developments for our software
 
 Be sure to ask senior students/postdocs to subscribe you to those you are interested in after a successful registration.
 
