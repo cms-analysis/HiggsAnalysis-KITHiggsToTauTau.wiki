@@ -69,6 +69,7 @@
 1. [Search for a Higgs boson in the mass range from 145 to 1000 GeV decaying to a pair of W or Z bosons](https://arxiv.org/pdf/1504.00936.pdf)
 1. [Search for high mass Higgs to WW with fully leptonic decays using 2015 data](https://cds.cern.ch/record/2205151/files/HIG-16-023-pas.pdf)
 1. [(Analysis Note) Search for high mass resonances using WW with fully leptonic decays at 13 TeV](http://cms.cern.ch/iCMS/jsp/openfile.jsp?tp=draft&files=AN2016_171_v6.pdf)
+1. [(Analysis Note) Search for high mass resonances using WW with fully leptonic decays with 2016 data](http://cms.cern.ch/iCMS/jsp/openfile.jsp?tp=draft&files=AN2017_243_v2.pdf)
 
 ## General MSSM
 
