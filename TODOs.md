@@ -67,3 +67,9 @@ higgsplot.py -f "demo/kaon_tree" \
 # Code related to CP in the final state
 * `GenParticleDecayTree` class: methods `DetermineDecayTree` needs to be corrected, because rho and a1 decays are identified as pi decays (To keep in mind: use of `status` and not only `pdgId` variable. Look also at the `BuildDecayTree` in `GenTauDecayProducer`).
 * Gen/RecoTauCPProducer: some refactoring is needed (e.g. if statements, naming convention, remove not needed functions)
+
+# General
+
+# Documentation
+* Add more documentation to important scripts in our framework.
+* Fill the tutorial page about the combine tool with links and a small tutorial how combine is used in general.
