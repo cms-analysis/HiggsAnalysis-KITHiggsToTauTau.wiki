@@ -2,11 +2,25 @@
 
 These are issues, problems and ideas, that require discussions in the group to converge on a solution, that the complete group supports. The implementation of a solution should be done with care an will take a bit longer.
 
+### General
+
+### Kappa
+
+* can we remove datasetHelper? Only datasetHelperTwopz is used. I also don’t see it in Artus and Htt where in the later datasetsHelper2015 is used (only isData). datasetsHelper2015 can be probably removed too. 
+  * fix the oppended [issue](https://github.com/KappaAnalysis/Kappa/issues/46) on dublicating functionality
+
+### Artus
+
+* Artus configurations via Python code instead of JSON files. Inspiration: https://github.com/KIT-CMS/KITHiggsToTauTau/tree/master/python/data/ArtusConfigs
+
+### KITHiggsToTauTau
+
+* Remove duplicated quantities from Artus output ntuples. Prefer LV quantities over float components
 
 
 # Minor issues
 
-This is a list of known issues in our framework, things that could be improved at some time, but that are not crucial. It also contains points that should be fixed during the usual analysis work.
+This is a list of known issues in our framework, things that could be improved at some time, but that are not crucial. It also contains points that should be fixed during the usual analysis work as kind of personal issues.
 
 
 ### General
@@ -18,10 +32,8 @@ This is a list of known issues in our framework, things that could be improved a
 
 ### Kappa
 
-* can we remove datasetHelper? Only datasetHelperTwopz is used. I also don’t see it in Artus and Htt where in the later datasetsHelper2015 is used (only isData). datasetsHelper2015 can be probably removed too. 
-  * fix the oppended [issue](https://github.com/KappaAnalysis/Kappa/issues/46) on dublicating functionality
 * properly use getValidVertexIndex in KVertexSummary producer
-* a filelist creation could use a call of a script that checks that the created file-list (haha) is not empty
+* a filelist creation could use a call of a script that checks that the created file-list is not empty
 
 #### Travis
 * add the correct files to the cernbox and handles to define which of them to use in the tests. Especially the 2017 files.
@@ -35,7 +47,6 @@ This is a list of known issues in our framework, things that could be improved a
 * compareRootFiles.py in Htt with option -a creates an error message if the number of leafs is different. It should be possible to compare the branches that match
 
 ### KITHiggsToTauTau
-* Remove duplicated quantities from Artus output ntuples. Prefer LV quantities over float components
 
 #### Code related to CP in the final state
 * `GenParticleDecayTree` class: methods `DetermineDecayTree` needs to be corrected, because rho and a1 decays are identified as pi decays (To keep in mind: use of `status` and not only `pdgId` variable. Look also at the `BuildDecayTree` in `GenTauDecayProducer`).
