@@ -53,9 +53,6 @@ higgsplot.py -f "demo/kaon_tree" \
 * properly use getValidVertexIndex in KVertexSummary producer
 * a filelist creation could use a call of a script that checks that the created file-list (haha) is not empty
 
-# KappaTools
-* remove not-used blocks from the checkout scripts
-
 # Tests
 * Add the Artus test to travis. Requires discussion on how we want it. Seems like Raphael already is doing some steps towards this
 * Fix the travis tests in Kappa on different branches. I suspect that this has to do with a wrong checked branches for scripts/repositories
