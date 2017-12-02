@@ -1,6 +1,6 @@
 # Important and larger issues
 
-These are issues, problems and ideas, that require discussions in the group to converge on a solution, that the complete group supports. The implementation of a solution should be done with care an will take a bit longer.
+These are issues, problems and ideas, that concern the complete group (as they this not just appear an a very special use-case) and thus require discussions in the group to converge on a solution, that the complete group supports. The implementation of a solution should be done with care an will take a bit longer.
 
 ### General
 
