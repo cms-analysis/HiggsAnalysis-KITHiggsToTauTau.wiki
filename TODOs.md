@@ -55,7 +55,6 @@ higgsplot.py -f "demo/kaon_tree" \
 
 # Tests
 * Add the Artus test to travis. Requires discussion on how we want it. Seems like Raphael already is doing some steps towards this
-* Fix the travis tests in Kappa on different branches. I suspect that this has to do with a wrong checked branches for scripts/repositories
 * add the correct files to the cernbox and handles to define which of them to use in the tests. Especially the 2017 files.
 
 # Additional tools
