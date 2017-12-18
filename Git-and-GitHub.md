@@ -3,6 +3,7 @@
 - [an introduction to git](http://www.ekp.kit.edu/~zeise/git/git.pdf) by Manuel Zeise
 - [octocat introduction](https://try.github.io/)
 - https://egghead.io/courses/how-to-contribute-to-an-open-source-project-on-github
+- http://cms-sw.github.io/faq.html
 
 # Useful GitHub documentation
 
