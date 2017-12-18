@@ -80,7 +80,7 @@ git push origin <tag>
 # Get back a dropped stash
 
 In case you dropped a stash (or a commit?) by mistake and want to get it back, first do
-```bash```
+```bash
 git fsck --no-reflog | awk '/dangling commit/ {print $3}'
 ```
 This will print you some hashes most probably including the hash of your stash. Look at them with
