@@ -174,18 +174,23 @@ at first. Both programmes can be downloaded here:
 ```
 https://osxfuse.github.io/
 ```
-Create a small script
+Create a small script in your ~/bin/ directory on your Mac
 ```
-vim ~/bin/mount_remote_drive
+vim ~/bin/mount_lx3b
 ```
-in your ~/bin/ directory on your Mac.
+And write there something similar to the example below, changing the pathes accordingly
 ```
-# give your drive a nice name and location
-mkdir /Volumes/SomeNiceName
-
+#mount my shared_folder at portal.physik.rwth-aachen.de
+sudo umount -f /Volumes/lx3b
+sudo mkdir /Volumes/lx3b
 #mount it
-sshfs -o volname=SomeNiceName -o follow_symlinks -o allow_other,defer_permissions,IdentityFile=/full/path/to/your/local/home_directory/.ssh/id_rsa <user>@remotehost.com:/full/path/to/your/home_directory/ /Volumes/SomeNiceName
+sudo sshfs -o volname=lx3b -o IdentityFile=/Users/greyxray/.ssh/id_rsa -o follow_symlinks -o allow_other,defer_permissions hlushchenko@portal.physik.rwth-aachen.de:/home/home2/institut_3b/hlushchenko/ /Volumes/lx3b/
 ```
+In order to mount the remote drive you now simply have to type:
+```
+sudo ~/bin/mount_remote_drive
+```
+### Explanations
 sshfs will find your ssh-keys only if you specify the full path to your homedirectory where your /.ssh folder is located. The usual "~" is not working here! 
 
 After that you need to chmod +x the file to make it executable.
@@ -193,15 +198,10 @@ After that you need to chmod +x the file to make it executable.
 - -o follow_symlinks: Enables you to use symlinks created on the remote machine.
 - -o IdentityFile identifies you with your public rsa key.  
 
-In order to mount the remote drive you now simply have to type
-```
-sudo ~/bin/mount_remote_drive
-```
-in your terminal.
 Find your remote drive in the Finder and add it to the sidebar. 
  - Please note: When you reboot your Mac, you need to mount the folder again.
  - Sometimes it is necessary to unmount the folder to be able to mount it again. For this you can add 
 ```
-sudo umount /Volumes/SomeNiceName
+sudo umount /Volumes/lx3b
 ```
 in your script at the beginning. This will unmount and mount your drive each time you call the script.
