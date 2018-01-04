@@ -7,7 +7,7 @@
 	@HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfigs/Run2CPStudies_Nominal.cfg \
 	-i HiggsAnalysis/KITHiggsToTauTau/data/Samples/XROOTD_collection_SM_Run2Analysis_Summer16_plusHToTauTauM110-140.txt \
 	-n Run2CPStudies_Nominal_Summer16_plusHToTauTauM110-140 \
-	-b rwthtier2 @Artus/Configuration/data/ArtusWrapperConfigs/rwth_dcache.cfg --files-per-job 10 --copy-remote-files
+	-b rwthtier2 @Artus/Configuration/data/ArtusWrapperConfigs/rwth_dcache.cfg --files-per-job 2 --copy-remote-files
 	
 	```
 
@@ -18,7 +18,7 @@
 	@HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfigs/Run2CPStudies_EleES_TauES.cfg \
 	-i HiggsAnalysis/KITHiggsToTauTau/data/Samples/XROOTD_collection_SM_Run2Analysis_Summer16_MConly_plusHToTauTauM110-140.txt \
 	-n Run2CPStudies_EleES_TauES_Summer16_MConly_plusHToTauTauM110-140 \
-	-b rwthtier2 @Artus/Configuration/data/ArtusWrapperConfigs/rwth_dcache.cfg --files-per-job 10 --copy-remote-files
+	-b rwthtier2 @Artus/Configuration/data/ArtusWrapperConfigs/rwth_dcache.cfg --files-per-job 2 --copy-remote-files
 	
 	```
 
@@ -29,7 +29,7 @@
 	@HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfigs/Run2CPStudies_JECunc.cfg \
 	-i HiggsAnalysis/KITHiggsToTauTau/data/Samples/XROOTD_collection_SM_Run2Analysis_Summer16_MConly_plusHToTauTauM110-140.txt \
 	-n Run2CPStudies_JECunc_Summer16_MConly_plusHToTauTauM110-140 \
-	-b rwthtier2 @Artus/Configuration/data/ArtusWrapperConfigs/rwth_dcache.cfg --files-per-job 10 --copy-remote-files
+	-b rwthtier2 @Artus/Configuration/data/ArtusWrapperConfigs/rwth_dcache.cfg --files-per-job 2 --copy-remote-files
 	
 	```
 
@@ -40,7 +40,7 @@
 	@HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfigs/Run2CPStudies_METunc.cfg \
 	-i HiggsAnalysis/KITHiggsToTauTau/data/Samples/XROOTD_collection_SM_Run2Analysis_Summer16_MConly_plusHToTauTauM110-140.txt \
 	-n Run2CPStudies_METunc_Summer16_MConly_plusHToTauTauM110-140 \
-	-b rwthtier2 @Artus/Configuration/data/ArtusWrapperConfigs/rwth_dcache.cfg --files-per-job 10 --copy-remote-files
+	-b rwthtier2 @Artus/Configuration/data/ArtusWrapperConfigs/rwth_dcache.cfg --files-per-job 2 --copy-remote-files
 	
 	```
 
@@ -51,7 +51,7 @@
 	@HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfigs/Run2CPStudies_tauJetFakeES.cfg \
 	-i HiggsAnalysis/KITHiggsToTauTau/data/Samples/XROOTD_collection_SM_Run2Analysis_Summer16_MConly_plusHToTauTauM110-140.txt \
 	-n Run2CPStudies_tauJetFakeES_Summer16_MConly_plusHToTauTauM110-140 \
-	-b rwthtier2 @Artus/Configuration/data/ArtusWrapperConfigs/rwth_dcache.cfg --files-per-job 10 --copy-remote-files
+	-b rwthtier2 @Artus/Configuration/data/ArtusWrapperConfigs/rwth_dcache.cfg --files-per-job 2 --copy-remote-files
 	
 	```
 
@@ -63,9 +63,22 @@
 	@HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfigs/Run2CPStudies_tauEleFakeES_tauMuFakeES.cfg \
 	-i HiggsAnalysis/KITHiggsToTauTau/data/Samples/XROOTD_collection_SM_Run2Analysis_Summer16_DYandEWKZonly.txt \
 	-n Run2CPStudies_tauEleFakeES_tauMuFakeES_Summer16_DYandEWKZonly \
-	-b rwthtier2 @Artus/Configuration/data/ArtusWrapperConfigs/rwth_dcache.cfg --files-per-job 10 --copy-remote-files
+	-b rwthtier2 @Artus/Configuration/data/ArtusWrapperConfigs/rwth_dcache.cfg --files-per-job 2 --copy-remote-files
 	
 	```
+# Testing the CP initial state analysis
+
+## Producing control plots
+``` 
+makePlots_controlPlots.py -i /net/scratch_cms3b/tmuller/artus//2017-12-08_23-24_Run2CPStudies_Nominal_Summer16_plusHToTauTauM110-140/merged/ -c tt -x "jdphi" -s ztt zll ttj vv wj qcd qqh gghjhusm gghjhups --categories Vbf3D_CP -a " --filename CP_initialstate_controlplot"
+```
+
+## Running the datacards script
+
+```
+makePlots_datacardsCPInitialState.py -i /net/scratch_cms3b/tmuller/artus/2017-12-08_23-24_Run2CPStudies_Nominal_Summer16_plusHToTauTauM110-140/merged/ -n 3 -c tt --categories Vbf3D_CP -x "jdphi" --no-shape-uncs --use-asimov-dataset --use-shape-only --cp-study ggh -o "plots/htt_datacards/testing_CP_initialstate_datacardsscript/" --steps inputs likelihoodScan prefitpostfitplots
+```
+
 # MadGraph reweighting
 Necessary to produce madGraphWeights needed for Initial state CP studies:
 
