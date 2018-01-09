@@ -44,4 +44,4 @@ TODO
 
 ## Statistical Analysis
 
-- https://github.com/cms-analysis/CombineHarvester/tree/SM2016-dev/HTTSM2016
+- https://github.com/cms-analysis/CombineHarvester/blob/SM2016-dev/HTTSM2016/Protocol_SM_Htt_2016.md
