@@ -66,6 +66,11 @@
 	-b rwthtier2 @Artus/Configuration/data/ArtusWrapperConfigs/rwth_dcache.cfg --files-per-job 2 --copy-remote-files
 	
 	```
+
+# Statistical Analysis
+
+- https://github.com/cms-analysis/CombineHarvester/tree/SMCP2016-dev/HTTSMCP2016
+
 # Testing the CP initial state analysis
 
 ## Producing control plots
