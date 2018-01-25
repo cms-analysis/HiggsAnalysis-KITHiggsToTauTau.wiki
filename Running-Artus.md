@@ -154,6 +154,10 @@ or
 ```
 chmod -R a+rx $ARTUS_WORK_BASE/
 ```
+If someone cant access the files do
+```
+setfacl -m g:inst3b:rx /net/scratch_cms3b/<your user name>
+```
 
 Do not forget to set access rights also in the folder above your $ARTUS_WORK_BASE if it is a personal folder, too.
 It is recommended, that everybody uses the same directory structure in order to ease sharing of Artus outputs.
