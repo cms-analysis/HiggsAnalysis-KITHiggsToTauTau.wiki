@@ -8,7 +8,7 @@
 # Analysis Setup
 
 1. [Skimming checkout recipes](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/wiki/Skimming)
-1. [Analysis checkout scripts](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/wiki/Analysis-checkout-scripts-)
+1. [Analysis checkout scripts](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/wiki/Analysis-checkout-scripts)
 1. [Post-processing](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/wiki/Post-processing)
 
 # Tutorials
