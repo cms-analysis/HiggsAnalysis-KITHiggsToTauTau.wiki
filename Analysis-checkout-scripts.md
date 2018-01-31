@@ -4,6 +4,7 @@ Checkout the recommended version of CMSSW and all packages that are needed for c
 
 It is recommended to first create a suitable directory and change to this directory before you checkout CMSSW in this directory. This should be a place where you can collect more versions for furture versions of the analysis.
 
+## You want to work on top of CMSSW8 
 ```bash
 wget https://raw.githubusercontent.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/master/scripts/checkout_packages.sh
 source checkout_packages.sh
@@ -11,14 +12,34 @@ source checkout_packages.sh
 
 [This recipe](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/blob/master/scripts/checkout_packages.sh) exits and logs out from the current shell if an error occurs. If this is not wanted, remove [this line](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/blob/master/scripts/checkout_packages.sh#L2).
 
-### this will give you cmssw8 + all the packages set to 8. If you WANT cmssw7 don't just checkout the other branches! use the different checkout script from the different branch as in example below
+this will give you cmssw8 + all the packages set to 8. 
 
-```
+## You want to work on top of CMSSW7
+If you WANT cmssw7 - don't just checkout the other branches! Use the different checkout script from the different **branch from where you get checkout script** as in example below:
+```bash
 wget https://raw.githubusercontent.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/CMSSW_747/scripts/checkout_packages.sh
-source checkout_packages.sh
+source checkout_packages.sh -b CMSSW_747
 ``` 
+You can try to omit option `-b` but it's strongly not recommended: you'll have to check that Artus and Htt are on the same (74X) branch. And that the correct tau spinner version is used in `iggsAnalysis/KITHiggsToTauTau/data/tauspinner.xml`. The example of the correct such a file you can see just below. 
+```xml
+<tool name="tauspinner" version="1.1.5">
+  <lib name="TauolaCxxInterface"/>
+  <lib name="TauolaFortran"/>
+  <lib name="TauolaTauSpinner"/>
+  <client>
+    <environment name="TAUSPINNER_BASE" default="$CMSSW_RELEASE_BASE/../../../external/tauolapp/1.1.5-cms2"/>
+    <environment name="LIBDIR" default="$TAUSPINNER_BASE/lib"/>
+    <environment name="INCLUDE" default="$TAUSPINNER_BASE/include"/>
+  </client>
+  <use name="hepmc"/>
+  <use name="f77compiler"/>
+  <use name="pythia8"/>
+  <use name="lhapdf"/>
+</tool>
+```
+If yours is different copy this one instead, do `source $CMSSW_BASE/src/HiggsAnalysis/KITHiggsToTauTau/scripts/ini_KITHiggsToTauTauAnalysis.sh; scram clean; scramb` 
 
-###don't forget the scripts do not handle the same names - rename or remove the `checkout_packages.sh` after using it! (TODO: automatize it with giving the time stamp)
+### Don't forget the scripts do Not handle the same names - before trying everything from scratch - rename or remove the `checkout_packages.sh`! (TODO: automatize it with giving the time stamp to the name for example)
 
 
 
