@@ -11,6 +11,16 @@ source checkout_packages.sh
 
 [This recipe](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/blob/master/scripts/checkout_packages.sh) exits and logs out from the current shell if an error occurs. If this is not wanted, remove [this line](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/blob/master/scripts/checkout_packages.sh#L2).
 
+### this will give you cmssw8 + all the packages set to 8. If you WANT cmssw7 don't just checkout the other branches! use the different checkout script from the different branch as in example below
+
+```
+wget https://raw.githubusercontent.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/CMSSW_747/scripts/checkout_packages.sh
+source checkout_packages.sh
+``` 
+
+###don't forget the scripts do not handle the same names - rename or remove the `checkout_packages.sh` after using it! (TODO: automatize it with giving the time stamp)
+
+
 
 # Regular Analysis Setups
 
