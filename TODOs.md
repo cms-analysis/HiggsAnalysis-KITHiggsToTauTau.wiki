@@ -58,6 +58,7 @@ This is a list of known issues in our framework, things that could be improved a
     * the default root plot module only supports one subplot canvas and Thomas is not sure, whether we should add more canvases here (because this duplicates many settings). He would propose to start with a new plotting modules to be run after the current one
 * fix the automatic width adjustion for the option --function-display-result in FunctionPlot module. Example: 
 ```
+* fix in the webplot.py the creation of a index.html, if no plot is in the directory 
 higgsplot.py -f "demo/once_tree" \
 -x v_v0_Ks_inv_m_pi \
 --live -i out_mc_full_finer_binning_new.root \
