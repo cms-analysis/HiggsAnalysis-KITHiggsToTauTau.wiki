@@ -24,6 +24,8 @@
 
 ## Higgs CP (initial state)
 
+1. [Gluon-fusion contributions to Phi+2 jet production](https://journals.aps.org/prd/pdf/10.1103/PhysRevD.84.095025)
+
 1. [Constraining CP-violating Higgs sectors at the LHC using gluon fusion](https://journals.aps.org/prd/pdf/10.1103/PhysRevD.90.073008)
 
 1. [Test of CP Invariance in vector-boson fusion production of the Higgs boson using the Optimal Observable method in the ditau decay channel with the ATLAS detector](https://arxiv.org/pdf/1602.04516.pdf)
