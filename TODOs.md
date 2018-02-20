@@ -57,8 +57,7 @@ This is a list of known issues in our framework, things that could be improved a
 * make the creation of [these](https://indico.cern.ch/event/651842/contributions/2680702/attachments/1502368/2340212/mssm_unblinding_step3_010817.pdf) plots possible
     * the default root plot module only supports one subplot canvas and Thomas is not sure, whether we should add more canvases here (because this duplicates many settings). He would propose to start with a new plotting modules to be run after the current one
 * fix the automatic width adjustion for the option --function-display-result in FunctionPlot module. Example: 
-```
-* fix in the webplot.py the creation of a index.html, if no plot is in the directory 
+``` 
 higgsplot.py -f "demo/once_tree" \
 -x v_v0_Ks_inv_m_pi \
 --live -i out_mc_full_finer_binning_new.root \
@@ -74,7 +73,7 @@ higgsplot.py -f "demo/once_tree" \
 --function-display-result \
 --function-fit-parameter-names "a" "b" "c" "d" "e"
 ``` 
-
+* fix in webplot.py the creation of a index.html, if no plot is in the directory
 * Fix the ignoring of bin susing log-scale for 3D histograms. Example:
 ```
 higgsplot.py -f "demo/kaon_tree" \
