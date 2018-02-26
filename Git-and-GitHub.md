@@ -23,6 +23,8 @@ Now we want to set up the ssh keys, therefore we have to generate a new key.
 note that if you see the message: `  Hi username! You've successfully authenticated, but GitHub does not
 provide shell access.` the key is working
 
+Now we can checkout the packages as decribed over here: https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/wiki/Analysis-checkout-scripts
+
 # Basics
 
 Replace `<...>` according to your needs. `[...]` indicates optional arguments.
