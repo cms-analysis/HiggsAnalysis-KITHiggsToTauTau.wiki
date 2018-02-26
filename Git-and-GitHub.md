@@ -10,7 +10,12 @@
 - [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 - [Markdown Live Preview](http://markdownlivepreview.com/)
 
-# ssh Key
+# Basics
+
+Replace `<...>` according to your needs. `[...]` indicates optional arguments.
+
+
+## ssh Key
 
 - After you created your github account first set your global username, follow the steps overhere: https://help.github.com/articles/setting-your-username-in-git/
 - Then set your global email, https://help.github.com/articles/setting-your-commit-email-address-in-git/
@@ -24,10 +29,6 @@ note that if you see the message: `  Hi username! You've successfully authentica
 provide shell access.` the key is working
 
 Now we can checkout the packages as decribed over here: https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/wiki/Analysis-checkout-scripts
-
-# Basics
-
-Replace `<...>` according to your needs. `[...]` indicates optional arguments.
 
 ## Clone (check out) an existing repository
 ```bash
