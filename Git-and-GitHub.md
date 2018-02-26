@@ -10,6 +10,22 @@
 - [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 - [Markdown Live Preview](http://markdownlivepreview.com/)
 
+# ssh Key
+
+- After you created your github account first set your global username, follow the steps overhere: https://help.github.com/articles/setting-your-username-in-git/
+- Then set your global email, https://help.github.com/articles/setting-your-commit-email-address-in-git/
+
+Now we want to set up the ssh keys, therefore we have to generate a new key.
+follow the commands over here:
+https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/
+use ~/.ssh/ as your directory where to put the file.
+next add this to your github account, by following the steps overhere: https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/ 
+DONT DO THE FIRST STEP WHERE SUDO IS USED, instead open your created public ssh file, ~/.ssh/id_rsa.pub, with an editor and copy everything in there. and paste this to the key field in step 6. 
+
+to verify the key follow the steps overhere: https://help.github.com/articles/testing-your-ssh-connection/
+note that if you see the message: `  Hi username! You've successfully authenticated, but GitHub does not
+provide shell access.` the key is working
+
 # Basics
 
 Replace `<...>` according to your needs. `[...]` indicates optional arguments.
