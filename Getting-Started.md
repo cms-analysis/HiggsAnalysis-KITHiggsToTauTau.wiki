@@ -16,7 +16,7 @@ It makes life easier if you try/insist on getting the same username everywhere.
 
 Further accounts needed:
 
-- [GitHub account](https://github.com/). Try to get a [Student Developer Pack](https://education.github.com/) with additional features for free.
+- [GitHub account](https://github.com/). Try to get a [Student Developer Pack](https://education.github.com/) with additional features for free. see https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/wiki/Git-and-GitHub on how to use ssh instead of https.
 - You might need a [Skype](http://www.skype.com) account.
 
 #### EKP account 
