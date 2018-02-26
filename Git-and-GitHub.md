@@ -15,7 +15,7 @@
 - After you created your github account first set your global username, follow the steps overhere: https://help.github.com/articles/setting-your-username-in-git/
 - Then set your global email, https://help.github.com/articles/setting-your-commit-email-address-in-git/
 
-Now we want to set up the ssh keys, therefore we have to generate a new key.
+Now we want to set up the ssh keys, therefore we have to generate a new key. If there should occur any questions you can as always ask one of your colleagues
 - First follow the commands over here: https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/.      use ~/.ssh/ as your directory where to put id_rsa file.
 - next add this to your github account, by following the steps overhere: https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/. DONT DO THE FIRST STEP WHERE SUDO IS USED, instead open your created public ssh file, ~/.ssh/id_rsa.pub, with an editor and copy everything in there. and paste this to the key field in step 6. 
 
