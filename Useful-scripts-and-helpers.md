@@ -25,3 +25,8 @@ Manipulation of all sorts of JSON configurations can be done using the Artus wra
 
 - Print JSON configs: [`jsonTools.py <JSON configs>`](https://github.com/artus-analysis/Artus/blob/master/Utility/scripts/jsonTools.py)
 - Compare JSON configs: [`artusConfigDiff.py -h`](https://github.com/artus-analysis/Artus/blob/master/Configuration/scripts/artusConfigDiff.py)
+
+
+
+### Keeping your home clean
+call `k4dirstat` in terminal to study your Aachen PCs. You can always use a certain PC's hard drive instead of backupped afs home directory :  `mkdir /user/<your name>`
