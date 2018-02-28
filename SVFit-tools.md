@@ -70,7 +70,7 @@ This script creates for each Sample an executable that is sent with the jobs. Th
 
 Once the jobs are all done, you can merge the outputs for each sample and upload them again to dCache by e.g.
 ```bash
-python HiggsAnalysis/KITHiggsToTauTau/scripts/svfitCacheTreeMerge.py --dcache True --input /pnfs/desy.de/cms/tier2/store/user/$USER/higgs-kit/Svfit/2016-04-12/Svfit/ -o /pnfs/desy.de/cms/tier2/store/user/$USER/higgs-kit/MergedCaches/
+./HiggsAnalysis/KITHiggsToTauTau/scripts/svfitCacheTreeMerge.py -i <crab directories of previous step> -d srm://grid-srm.physik.rwth-aachen.de:8443/srm/managerv2?SFN=/pnfs/physik.rwth-aachen.de/cms/store/user/$USER/higgs-kit/Svfit/MergedCaches/<date, name, ...> -n 20 --log-file svfitCacheTreeMerge.txt --log-stream stdout
 ```
 
 Make sure not to miss the '\*' in the path or specify a single directory by hand. The macro prints out the new configuration settings you can copy&paste to settingsSvfit.json.
