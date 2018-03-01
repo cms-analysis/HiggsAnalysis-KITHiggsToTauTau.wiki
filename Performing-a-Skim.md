@@ -761,14 +761,12 @@ Depending on the amount of files this may take a while.
 
 When using NLO samples, the proper normalization has to be applied. This can be done with [getGeneratorWeight.py](https://github.com/artus-analysis/Artus/blob/master/KappaAnalysis/scripts/getGeneratorWeight.py). Do e.g.
 
-```bash
-for folder in /pnfs/desy.de/cms/tier2/store/user/$USER/higgs-kit/skimming/<date>/*; \
-do \
-	getGeneratorWeight.py $folder/*/*/*/*.root; \
-done
+```
+getGeneratorWeight.py <path-to-the-collection-filelist>
 ```
 to update all entries in the Kappa database. Remember to commit your changes afterwards.
-
+Note: You should give the collection filelist, not the sample filelist. Collection list that includes filelists of the samples!
+ 
 ## Jet Energy Correction Paramters
 
 JEC parameters can be downloaded using [getJecParameters.py](https://github.com/artus-analysis/Artus/blob/master/KappaAnalysis/scripts/getJecParameters.py):
