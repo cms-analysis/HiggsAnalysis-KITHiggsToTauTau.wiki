@@ -759,7 +759,7 @@ Depending on the amount of files this may take a while.
 
 ## NLO Generator Weights
 
-When using NLO samples, the proper normalization has to be applied. This can be done with [getGeneratorWeight.py](https://github.com/artus-analysis/Artus/blob/Kappa_2_1/KappaAnalysis/scripts/getGeneratorWeight.py). Do e.g.
+When using NLO samples, the proper normalization has to be applied. This can be done with [getGeneratorWeight.py](https://github.com/artus-analysis/Artus/blob/master/KappaAnalysis/scripts/getGeneratorWeight.py). Do e.g.
 
 ```bash
 for folder in /pnfs/desy.de/cms/tier2/store/user/$USER/higgs-kit/skimming/<date>/*; \
