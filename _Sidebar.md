@@ -27,6 +27,7 @@
 - [CMSSW](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/wiki/CMSSW)
 - [Batch Systems and the Grid](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/wiki/Batch-Systems-and-the-Grid)
 - [Combine](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/wiki/Combine)
+- [Arrangements for the new sample set](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/wiki/Arrangements-for-the-new-sample-set)
 # Analyses
 
 - [Papers](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/wiki/Papers)
