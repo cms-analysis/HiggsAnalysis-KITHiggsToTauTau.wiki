@@ -23,6 +23,7 @@ The way how it is implemented in the framework is summarised as follows:
 * The provided root files include the efficiencies of both MC and Data histograms separately. For artus input, you need one root file that includes the efficiency fir data and one for MC. This can be done using the following script
 ```
 convertEfficienciesToArtusRootInput.py -i <input-dir-to-LeptonEfficiency-RootFiles>
-e.g. convertEfficienciesToArtusRootInput.py -i $CMSSW_BASE/src/LeptonEfficiencies/LepEffInterface/data/2017/ (where there is a folder with name "Electron" or "Muon" before the root files, since the binning is arranged depending on the name of the directory.)
+e.g. convertEfficienciesToArtusRootInput.py -i $CMSSW_BASE/src/LeptonEfficiencies/LepEffInterface/data/2017/ 
 ```
 which is placed under script directory of the HiggsAnalysis repository.
+**Note:** Under the input-dir, there should be folders for the corresponding SF with name "Electron" or "Muon", because the binning is arranged depending on the name of the directory.
