@@ -17,3 +17,12 @@ The way how it is implemented in the framework is summarised as follows:
 * getGeneratorWeight.py is used to calculate an effective weight to take into account the negative and positive weights
 * GeneratorWeightProducer.cc is used to to get the weight of a single event and normalise it to the effective weight
 * Number of generated event weight, which is 1/Nevents, should be applied to finalise the generator weight calculation.
+
+### Application of Scaling Factors
+* Lepton ID or trigger scale factors are provided in this github page (https://github.com/CMS-HTT/LeptonEfficiencies). The explanation of how they are calculated is given in the HiggsToTauTauWorking Twiki (https://twiki.cern.ch/twiki/bin/viewauth/CMS/HiggsToTauTauWorking2016#Muon_efficiencies). 
+* The provided root files include the efficiencies of both MC and Data histograms separately. For artus input, you need one root file that includes the efficiency fir data and one for MC. This can be done using the following script
+```
+convertEfficienciesToArtusRootInput.py -i <input-dir-to-LeptonEfficiency-RootFiles>
+e.g. convertEfficienciesToArtusRootInput.py -i $CMSSW_BASE/src/LeptonEfficiencies/LepEffInterface/data/2017/ (where there is a folder with name "Electron" or "Muon" before the root files, since the binning is arranged depending on the name of the directory.)
+```
+which is placed under script directory of the HiggsAnalysis repository.
