@@ -1,3 +1,7 @@
+## General
+
+How to analyse LHC data - Using a physics analysis as an example: [presentation by Alex Nehrkorn](https://indico.cern.ch/event/712230/contributions/2925289/attachments/1612559/2563874/how_to_analyse_lhc_data.pdf)
+
 ## Theses
 
 1. Internal [PhD](http://www.institut3b.physik.rwth-aachen.de/go/id/hbtg?#aaaaaaaaaaagvsf), [master](http://www.institut3b.physik.rwth-aachen.de/go/id/hbtg?#aaaaaaaaaaagrpi) and [bachelor](http://www.institut3b.physik.rwth-aachen.de/go/id/hbtg?#aaaaaaaaaaagrph) theses
