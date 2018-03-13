@@ -24,6 +24,10 @@ Ctrl-a p # change to previous window
 Ctrl-a d # detach session, which continues running in the background
 ```
 
+## screen and NAF:
+
+For logging in at the NAF you need an afs token which is created while you log in and which is valid only 24h (without other tricks). Shells become invalid/unuseable after this time. Another issue is, that this token is destroyed after logging out. So if you create a screen session on the NAF, detach ich and log out, the screen session becomes invalid. **Solution: Start the screen session on another machine (e.g. desktop in Aachen) and log in to the NAF inside this session.** This login will still be valid only 24h.
+
 # sed
 
 Replace all strings matching `search` in file `file` with `replace`:
