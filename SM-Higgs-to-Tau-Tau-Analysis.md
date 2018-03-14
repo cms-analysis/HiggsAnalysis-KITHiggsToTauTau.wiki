@@ -49,4 +49,4 @@ TODO
 ## Miscellaneous
 
 - Sources for JEC uncertainties: https://twiki.cern.ch/twiki/bin/viewauth/CMS/JECUncertaintySources 
-  (With Hypernews correspondence: https://hypernews.cern.ch/HyperNews/CMS/get/higgstautau/1057/1/1.html)
+- Hypernews correspondences: https://hypernews.cern.ch/HyperNews/CMS/get/higgstautau/1057/1/1.html
