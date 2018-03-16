@@ -175,3 +175,7 @@ LO: madgraph, NLO: amcatnlo. Currently only NLO samples exist.
 ### DAS
 ### dasgoclient
 ### DatasetManager.py
+
+## Miscellaneous
+- Embedded samples: https://twiki.cern.ch/twiki/bin/viewauth/CMS/TauTauEmbeddingSamples2016
+
