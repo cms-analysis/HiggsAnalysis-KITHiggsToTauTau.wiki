@@ -171,6 +171,10 @@ LO: madgraph, NLO: amcatnlo. Currently only NLO samples exist.
 
 ## JHU
 
+## Background Samples
+# Embedded samples for Z->tautau: 
+* ```dasgoclient -query "dataset=/EmbeddingRun2016*/*FinalState*/USER"```
+* ```DatasetManager.py --nicks .*Embedding2016.*FinalState.*  --print --printkeys dbs```
 ### McM
 ### DAS
 ### dasgoclient
