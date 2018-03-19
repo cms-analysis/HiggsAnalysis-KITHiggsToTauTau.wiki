@@ -122,8 +122,8 @@ cmsRun kSkimming_run2_cfg.py [<argument1>=<value1> <argument2>=<value2> ...]
 > nickname=DYJetsToLLM50_PhaseISpring17MiniAOD_FlatPU28to62_13TeV_MINIAOD_madgraph-pythia8_ext1 \
 > globalTag=90X_upgrade2017_realistic_v20
 > ```
-
-## Example: skimming of one file of an embedding ElMu sample
+>
+>## Example: skimming of one file of an embedding ElMu sample
 >```bash 
 >cd $CMSSW_BASE/src/Kappa/Skimming/higgsTauTau/ ;\
 >cmsRun kSkimming_run2_cfg.py testfile=root://cms-xrd->global.cern.ch//store/user/jbechtel/gc_storage/ElMu_data_2016_CMSSW826_freiburg/PromptReco/TauEmbedding_ElMu_data_2016_CMSSW826_Run2016H/8/merged_7307.root >nickname=Embedding2016H_ElMuFinalState_imputPromptDoubleMumirrorminiAODv4_13TeV_USER  >globalTag=80X_dataRun2_Prompt_v16
