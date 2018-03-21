@@ -766,8 +766,10 @@ Depending on the amount of files this may take a while.
 
 When using NLO samples, the proper normalization has to be applied. This can be done with [getGeneratorWeight.py](https://github.com/artus-analysis/Artus/blob/master/KappaAnalysis/scripts/getGeneratorWeight.py). Do e.g.
 
-```
-getGeneratorWeight.py <path-to-the-collection-filelist>
+```bash
+getGeneratorWeight.py `cat <$CMSSW_BASE/src/HiggsAnalysis/KITHiggsToTauTau/data/Samples/XROOTD_sample_..._recent.txt>`
+for $filelist in <$CMSSW_BASE/src/HiggsAnalysis/KITHiggsToTauTau/data/Samples/XROOTD_sample_..._recent.txt>; do getGeneratorWeight.py $filelist; done
+getGeneratorWeight.py </pnfs/.../*.root> 
 ```
 to update all entries in the Kappa database. Remember to commit your changes afterwards.
 Note: You should give the collection filelist, not the sample filelist. Collection list that includes filelists of the samples!
