@@ -21,10 +21,16 @@ wget https://raw.githubusercontent.com/KappaAnalysis/Kappa/master/Skimming/scrip
 source checkoutCmssw80xPackagesForSkimming.sh
 ```
 
-## CMSSW_9_X_Y
+## CMSSW_9_2_X
 ```bash
 wget https://raw.githubusercontent.com/KappaAnalysis/Kappa/master/Skimming/scripts/checkoutCmssw92xPackagesForSkimming.sh
 source checkoutCmssw92xPackagesForSkimming.sh
+```
+
+## CMSSW_9_4_X
+```
+wget https://raw.githubusercontent.com/KappaAnalysis/Kappa/e82cfe2effc29862eec6769eccf740edb463a06f/Skimming/scripts/checkoutCmssw94xPackagesForSkimming.sh
+source checkoutCmssw94xPackagesForSkimming.sh
 ```
 
 # ATTENTION!
