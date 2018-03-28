@@ -30,7 +30,7 @@ source checkoutCmssw92xPackagesForSkimming.sh -b dictchanges
 ## CMSSW_9_4_X
 ```
 wget https://raw.githubusercontent.com/KappaAnalysis/Kappa/dictchanges_CMSSW94X/Skimming/scripts/checkoutCmssw94xPackagesForSkimming.sh
-source checkoutCmssw94xPackagesForSkimming.sh  -b dictchanges_CMSSW94X
+source checkoutCmssw94xPackagesForSkimming.sh -b dictchanges_CMSSW94X
 ```
 
 # ATTENTION!
