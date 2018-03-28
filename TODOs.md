@@ -24,7 +24,7 @@ This is a list of known issues in our framework, things that could be improved a
 
 
 ### General
-
+* find a way to fasten scram b, it checks the whole repository after 1 change
 #### Documentation
 * Add more documentation to important scripts in our framework.
 * Fill the tutorial page about the combine tool with links and a small tutorial how combine is used in general.
