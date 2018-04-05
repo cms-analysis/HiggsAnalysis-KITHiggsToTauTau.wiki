@@ -44,8 +44,7 @@ HiggsToTauTauAnalysis.py @HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfig
 > The 2015 synchonisation analysis is performed using the following command:
 > ```bash
 >
-> HiggsToTauTauAnalysis.py @HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfigs/Sync13TeV.cfg -i HiggsAnalysis/KITHiggsToTauTau/data/Samples/XROOTD_sample_GluGluHToTauTauM125
-_RunIISummer16MiniAODv2_PUMoriond17_13TeV_MINIAOD_powheg-pythia8_recent.txt [-f 1]
+>HiggsToTauTauAnalysis.py @HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfigs/Run2CPStudies_Nominal.cfg -i HiggsAnalysis/KITHiggsToTauTau/data/Samples/XROOTD_sample_GluGluHToTauTauM125_RunIISummer16MiniAODv2_PUMoriond17_13TeV_MINIAOD_powheg-pythia8_recent.txt -f 1 -e 1000
 > ```
 >
 > When you specify `-f 1`, Artus processes only one file from the file list.
