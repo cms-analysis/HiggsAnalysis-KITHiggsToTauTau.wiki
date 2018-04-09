@@ -50,3 +50,6 @@ TODO
 
 - Sources for JEC uncertainties: https://twiki.cern.ch/twiki/bin/viewauth/CMS/JECUncertaintySources 
 - Hypernews correspondences: https://hypernews.cern.ch/HyperNews/CMS/get/higgstautau/1057/1/1.html
+
+## MVA for HTT
+The traces of an attempt to include MVA results are removed in [this](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/commit/dc1a51762183e4b9d4867b3f10f00bbf0e6ca4d2) commit.
