@@ -78,6 +78,11 @@
 makePlots_controlPlots.py -i /net/scratch_cms3b/tmuller/artus//2017-12-08_23-24_Run2CPStudies_Nominal_Summer16_plusHToTauTauM110-140/merged/ -c tt -x "jdphi" -s ztt zll ttj vv wj qcd qqh gghjhusm gghjhups --categories Vbf3D_CP -a " --filename CP_initialstate_controlplot"
 ```
 
+## Background estimation
+
+### QCD SS/OS determination
+
+
 ## Running the datacards script
 
 ```
