@@ -80,7 +80,7 @@ makePlots_controlPlots.py -i /net/scratch_cms3b/tmuller/artus//2017-12-08_23-24_
 
 ## Background estimation
 
-### QCD SS/OS determination
+### QCD SS/OS-factor determination
 
 
 ## Running the datacards script
