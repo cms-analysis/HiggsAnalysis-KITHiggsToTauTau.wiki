@@ -18,18 +18,6 @@ The way how it is implemented in the framework is summarised as follows:
 * GeneratorWeightProducer.cc is used to to get the weight of a single event and normalise it to the effective weight
 * Number of generated event weight, which is 1/Nevents, should be applied to finalise the generator weight calculation.
 
-### Application of Scaling Factors
-* Lepton ID or trigger scale factors are provided in this github page (https://github.com/CMS-HTT/LeptonEfficiencies). The explanation of how they are calculated is given in the HiggsToTauTauWorking Twiki (https://twiki.cern.ch/twiki/bin/viewauth/CMS/HiggsToTauTauWorking2016#Muon_efficiencies). 
-* The provided root files include the efficiencies of both MC and Data histograms separately. For artus input, you need one root file that includes the efficiency for data and one for MC. This can be done using the following script
-```
-convertEfficienciesToArtusRootInput.py -i <input-dir-to-LeptonEfficiency-RootFiles>
-e.g. convertEfficienciesToArtusRootInput.py -i $CMSSW_BASE/src/LeptonEfficiencies/LepEffInterface/data/2017/ 
-```
-which is placed under script directory of the HiggsAnalysis repository.
-**Note:** Under the input-dir, there should be folders for the corresponding SF with name "Electron" or "Muon", because the binning is arranged depending on the name of the directory.
-* Those input files are used in TriggerWeightProducer and IdentificationWeightProducer based on DataMcScaleFactorProducers, and the weights are calculated.
-* However, if you have an input for the RooWorkSpace, then you could use the RooWorkSpaceWeightProducer which also calculates the weights for identification and trigger. **Note**: This is provided by Andrew Gilbert for 2016 sample.
-
 **Pileup Weights:**
 In 2017 samples, it is suggested that the MC templates will be obtained from the MC samples itself by using "getTrueNumInteractions" function instead of using the numbers given here [pu1] for example. The true number of interactions are already stored in Kappa[pu2]. The next step would be to create weight files for each sample individually by comparing the data template and MC samples templates. Pileup weights can be calculated by "puWeightCalc.py" [pu4], placed under Artus/KappaAnalysis/scripts/ .
 
@@ -42,3 +30,17 @@ Note: In Kappa, the number of interactions is obtained by using both "getTrueNum
 [pu3] https://twiki.cern.ch/twiki/bin/view/CMSPubli/WorkBookExercisesHATS_Pileup_2013#Calculating_Pileup_Distributions
 
 [pu4] https://github.com/artus-analysis/Artus/blob/master/KappaAnalysis/scripts/puWeightCalc.py
+
+
+### Application of Scaling Factors
+* Lepton ID or trigger scale factors are provided in this github page (https://github.com/CMS-HTT/LeptonEfficiencies). The explanation of how they are calculated is given in the HiggsToTauTauWorking Twiki (https://twiki.cern.ch/twiki/bin/viewauth/CMS/HiggsToTauTauWorking2016#Muon_efficiencies). 
+* The provided root files include the efficiencies of both MC and Data histograms separately. For artus input, you need one root file that includes the efficiency for data and one for MC. This can be done using the following script
+```
+convertEfficienciesToArtusRootInput.py -i <input-dir-to-LeptonEfficiency-RootFiles>
+e.g. convertEfficienciesToArtusRootInput.py -i $CMSSW_BASE/src/LeptonEfficiencies/LepEffInterface/data/2017/ 
+```
+which is placed under script directory of the HiggsAnalysis repository.
+**Note:** Under the input-dir, there should be folders for the corresponding SF with name "Electron" or "Muon", because the binning is arranged depending on the name of the directory.
+* Those input files are used in TriggerWeightProducer and IdentificationWeightProducer based on DataMcScaleFactorProducers, and the weights are calculated.
+* However, if you have an input for the RooWorkSpace, then you could use the RooWorkSpaceWeightProducer which also calculates the weights for identification and trigger. **Note**: This is provided by Andrew Gilbert for 2016 sample.
+
