@@ -14,24 +14,18 @@ Weights: Stitching weights, Pileup weights, generator weights
 
 **Generator Weight**: In the normal cases the weight that needs to be applied is the weight_per_event/sum_of_weight, where sum_of_weights = N_pos - N_neg. 
 The way how it is implemented in the framework is summarised as follows: 
-* getGeneratorWeight.py is used to calculate an effective weight to take into account the negative and positive weights, placed under Artus/KappaAnalysis/scripts: https://github.com/artus-analysis/Artus/blob/master/KappaAnalysis/scripts/getGeneratorWeight.py
+* [getGeneratorWeight.py](https://github.com/artus-analysis/Artus/blob/master/KappaAnalysis/scripts/getGeneratorWeight.py)is used to calculate an effective weight to take into account the negative and positive weights, placed under Artus/KappaAnalysis/scripts
 * GeneratorWeightProducer.cc is used to to get the weight of a single event and normalise it to the effective weight
 * Number of generated event weight, which is 1/Nevents, should be applied to finalise the generator weight calculation.
 
-The information how to use the "getGeneratorWeight.py" to calculate the weights to be added to the dataset.json file is explained here:https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/wiki/Performing-a-Skim#nlo-generator-weights
+The information how to use the "getGeneratorWeight.py" to calculate the weights to be added to the dataset.json file is explained here: https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/wiki/Performing-a-Skim#nlo-generator-weights
 
 **Pileup Weights:**
-In 2017 samples, it is suggested that the MC templates will be obtained from the MC samples itself by using "getTrueNumInteractions" function instead of using the numbers given here [pu1] for example. The true number of interactions are already stored in Kappa[pu2]. The next step would be to create weight files for each sample individually by comparing the data template and MC samples templates. Pileup weights can be calculated by "puWeightCalc.py" [pu4], placed under Artus/KappaAnalysis/scripts/ .
+In 2017 samples, it is suggested that the MC templates will be obtained from the MC samples itself by using "getTrueNumInteractions" function instead of using the numbers given here [pu1] for example. The true number of interactions are already stored in [Kappa](https://github.com/KappaAnalysis/Kappa/blob/master/Producers/interface/KGenInfoProducer.h#L173-L209). The next step would be to create weight files for each sample individually by comparing the data template and MC samples templates. Pileup weights can be calculated by "[puWeightCalc.py](https://github.com/artus-analysis/Artus/blob/master/KappaAnalysis/scripts/puWeightCalc.py)" [pu4], placed under Artus/KappaAnalysis/scripts/.
 
-Note: In Kappa, the number of interactions is obtained by using both "getTrueNumInteractions" and "getPU_NumInteractions". The differences are explained in this twiki [pu3].
+Note: In Kappa, the number of interactions is obtained by using both "getTrueNumInteractions" and "getPU_NumInteractions". The differences are explained in this [twiki](https://twiki.cern.ch/twiki/bin/view/CMSPubli/WorkBookExercisesHATS_Pileup_2013#Calculating_Pileup_Distributions).
 
 [pu1] https://github.com/cms-sw/cmssw/blob/CMSSW_9_4_X/SimGeneral/MixingModule/python/mix_2017_25ns_WinterMC_PUScenarioV1_PoissonOOTPU_cfi.py
-
-[pu2] https://github.com/KappaAnalysis/Kappa/blob/master/Producers/interface/KGenInfoProducer.h#L173-L209
-
-[pu3] https://twiki.cern.ch/twiki/bin/view/CMSPubli/WorkBookExercisesHATS_Pileup_2013#Calculating_Pileup_Distributions
-
-[pu4] https://github.com/artus-analysis/Artus/blob/master/KappaAnalysis/scripts/puWeightCalc.py
 
 
 ### Application of Scaling Factors
