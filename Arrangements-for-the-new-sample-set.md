@@ -21,7 +21,12 @@ The way how it is implemented in the framework is summarised as follows:
 The information how to use the "getGeneratorWeight.py" to calculate the weights to be added to the dataset.json file is explained here: https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/wiki/Performing-a-Skim#nlo-generator-weights
 
 **Pileup Weights:**
-In 2017 samples, it is suggested that the MC templates will be obtained from the MC samples itself by using "getTrueNumInteractions" function instead of using the numbers given here [pu1] for example. The true number of interactions are already stored in [Kappa](https://github.com/KappaAnalysis/Kappa/blob/master/Producers/interface/KGenInfoProducer.h#L173-L209). The next step would be to create weight files for each sample individually by comparing the data template and MC samples templates. Pileup weights can be calculated by "[puWeightCalc.py](https://github.com/artus-analysis/Artus/blob/master/KappaAnalysis/scripts/puWeightCalc.py)" [pu4], placed under Artus/KappaAnalysis/scripts/.
+In 2017 samples, it is suggested that the MC templates will be obtained from the MC samples itself by using "getTrueNumInteractions" function instead of using the numbers given here [pu1] for example. The true number of interactions are already stored in [Kappa](https://github.com/KappaAnalysis/Kappa/blob/master/Producers/interface/KGenInfoProducer.h#L173-L209). The next step would be to create weight files for each sample individually by comparing the data template and MC samples templates. Pileup weights can be calculated by "[puWeightCalc.py](https://github.com/artus-analysis/Artus/blob/master/KappaAnalysis/scripts/puWeightCalc.py)" [pu4], placed under Artus/KappaAnalysis/scripts/. This script contains various functions such as "getDataFromPileupCalc" to calculate the PU template from data, and "getDistributionFromSkim" and "getDistributionFromFile" to calculate/get the PU template for MC samples. For 2017 samples, you should use the skimmed samples to calculate the weight per sample by giving the filelist as following:
+
+```
+puWeightCalc.py Cert_JSON.txt /mc/skim/*.root -i pileup_JSON.txt [options]
+puWeightCalc.py Cert_JSON.txt `cat <$CMSSW_BASE/src/HiggsAnalysis/KITHiggsToTauTau/data/Samples/XROOTD_sample_..._recent.txt>` -i pileup_JSON.txt 
+``` 
 
 Note: In Kappa, the number of interactions is obtained by using both "getTrueNumInteractions" and "getPU_NumInteractions". The differences are explained in this [twiki](https://twiki.cern.ch/twiki/bin/view/CMSPubli/WorkBookExercisesHATS_Pileup_2013#Calculating_Pileup_Distributions).
 
