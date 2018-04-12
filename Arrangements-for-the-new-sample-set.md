@@ -21,7 +21,7 @@ The way how it is implemented in the framework is summarised as follows:
 The information how to use the "getGeneratorWeight.py" to calculate the weights to be added to the dataset.json file is explained here: https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/wiki/Performing-a-Skim#nlo-generator-weights
 
 **Pileup Weights:**
-In 2017 samples, it is suggested that the MC templates will be obtained from the MC samples itself by using "getTrueNumInteractions" function instead of using the numbers given here [pu1] for example. The true number of interactions are already stored in [Kappa](https://github.com/KappaAnalysis/Kappa/blob/master/Producers/interface/KGenInfoProducer.h#L173-L209). The next step would be to create weight files for each sample individually by comparing the data template and MC samples templates. Pileup weights can be calculated by "[puWeightCalc.py](https://github.com/artus-analysis/Artus/blob/master/KappaAnalysis/scripts/puWeightCalc.py)" [pu4], placed under Artus/KappaAnalysis/scripts/. This script contains various functions such as "getDataFromPileupCalc" to calculate the PU template from data, and "getDistributionFromSkim" and "getDistributionFromFile" to calculate/get the PU template for MC samples. For 2017 samples, you should use the skimmed samples to calculate the weight per sample by giving the filelist as following:
+In 2017 samples, it is suggested that the MC templates will be obtained from the MC samples itself by using "getTrueNumInteractions" function instead of using the numbers given [here]( https://github.com/cms-sw/cmssw/blob/CMSSW_9_4_X/SimGeneral/MixingModule/python/mix_2017_25ns_WinterMC_PUScenarioV1_PoissonOOTPU_cfi.py) for example. The true number of interactions are already stored in [Kappa](https://github.com/KappaAnalysis/Kappa/blob/master/Producers/interface/KGenInfoProducer.h#L173-L209). The next step would be to create weight files for each sample individually by comparing the data template and MC samples templates. Pileup weights can be calculated by "[puWeightCalc.py](https://github.com/artus-analysis/Artus/blob/master/KappaAnalysis/scripts/puWeightCalc.py)", placed under Artus/KappaAnalysis/scripts/. This script contains various functions such as "getDataFromPileupCalc" to calculate the PU template from data, and "getDistributionFromSkim" and "getDistributionFromFile" to calculate/get the PU template for MC samples. For 2017 samples, you should use the skimmed samples to calculate the weight per sample by giving the filelist as following:
 
 ```
 puWeightCalc.py Cert_JSON.txt /mc/skim/*.root -i pileup_JSON.txt [options]
@@ -30,8 +30,11 @@ puWeightCalc.py Cert_JSON.txt `cat <$CMSSW_BASE/src/HiggsAnalysis/KITHiggsToTauT
 
 Note: In Kappa, the number of interactions is obtained by using both "getTrueNumInteractions" and "getPU_NumInteractions". The differences are explained in this [twiki](https://twiki.cern.ch/twiki/bin/view/CMSPubli/WorkBookExercisesHATS_Pileup_2013#Calculating_Pileup_Distributions).
 
-[pu1] https://github.com/cms-sw/cmssw/blob/CMSSW_9_4_X/SimGeneral/MixingModule/python/mix_2017_25ns_WinterMC_PUScenarioV1_PoissonOOTPU_cfi.py
 
+**Pile Data_Template Calculation:** One needs to use pileupCalc.py script of CMSSW, an example usage is:
+```
+pileupCalc.py -i Cert_JSON.txt --inputLumiJSON pileup_JSON.txt --calcmode true --minBiasXsec <69200> --maxPileupBin <80> --numPileupBins <1600> outputfile.root
+```
 
 ### Application of Scaling Factors
 * Lepton ID or trigger scale factors are provided in this github page (https://github.com/CMS-HTT/LeptonEfficiencies). The explanation of how they are calculated is given in the HiggsToTauTauWorking Twiki (https://twiki.cern.ch/twiki/bin/viewauth/CMS/HiggsToTauTauWorking2016#Muon_efficiencies). 
