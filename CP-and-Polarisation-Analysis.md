@@ -79,7 +79,7 @@ makePlots_controlPlots.py -i /net/scratch_cms3b/tmuller/artus//2017-12-08_23-24_
 ## Background estimation
 
 ### W OS/SS factors
-W OS/SS factor are determined from Monte Carlo according to `R_W^{OS/SS} = \frac{N_{W,MC}^{OS}}{N_{W,MC}^{SS}}`.
+W OS/SS factor are determined from Monte Carlo according to ```latex R_W^{OS/SS} = \frac{N_{W,MC}^{OS}}{N_{W,MC}^{SS}}```.
 
 ### QCD SS/OS-factor determination
 
