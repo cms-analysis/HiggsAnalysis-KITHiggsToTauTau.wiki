@@ -81,6 +81,10 @@ makePlots_controlPlots.py -i /net/scratch_cms3b/tmuller/artus//2017-12-08_23-24_
 ### W OS/SS factors
 W OS/SS factor are determined from Monte Carlo according to ```R_W^{OS/SS} = \frac{N_{W,MC}^{OS}}{N_{W,MC}^{SS}}```.
 
+```
+HiggsAnalysis/KITHiggsToTauTau/scripts/makePlots_controlPlots.py -i /nfs/dust/cms/user/dwolfsch/artus/outputs_march/ -c mt -s wj_mc_os wj_mc_ss -x "mt_1"   -a " --live --colors vega_cat1_01 vega_cat1_02 --labels \"W+jets OS\"  \"W+jets SS\"  -m EHIST EHIST --analysis-modules CalculateWJetsOSSSFactor --wjets-from-mc-os-nicks wj_mc_os --wjets-from-mc-ss-nicks wj_mc_ss    " --smhtt  --log-level debug  --www background_studies/W_OSSS_factor/  --categories ZeroJet2D Boosted2D dijet2D_lowboost dijet2D_boosted
+```
+
 ### QCD SS/OS-factor determination
 
 # Statistical Analysis
