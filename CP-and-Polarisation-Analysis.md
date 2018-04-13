@@ -66,22 +66,27 @@
 	-b rwthtier2 @Artus/Configuration/data/ArtusWrapperConfigs/rwth_dcache.cfg --files-per-job 2 --copy-remote-files
 	
 	```
-
-# Statistical Analysis
-
-- https://github.com/cms-analysis/CombineHarvester/tree/SMCP2016-dev/HTTSMCP2016
-
 # Testing the CP initial state analysis
 
 ## Producing control plots
+Outdated.
 ``` 
 makePlots_controlPlots.py -i /net/scratch_cms3b/tmuller/artus//2017-12-08_23-24_Run2CPStudies_Nominal_Summer16_plusHToTauTauM110-140/merged/ -c tt -x "jdphi" -s ztt zll ttj vv wj qcd qqh gghjhusm gghjhups --categories Vbf3D_CP -a " --filename CP_initialstate_controlplot"
 ```
+## Signal selection
+
 
 ## Background estimation
 
+### W OS/SS factors
+W OS/SS factor are determined from Monte Carlo according to R_W^{OS/SS} = \frac{N_{W,MC}^{OS}}{N_{W,MC}^{SS}}.
+
 ### QCD SS/OS-factor determination
 
+# Statistical Analysis
+The general setup for the datacards is determined here. 
+- https://github.com/cms-analysis/CombineHarvester/tree/SMCP2016-dev/HTTSMCP2016
+Empty datacards are produced interfacing and executing the Morphing Code of the CH branch.
 
 ## Running the datacards script
 
