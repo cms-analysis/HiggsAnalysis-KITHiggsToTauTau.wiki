@@ -1,6 +1,7 @@
 # Coding Style Summary
 
 This page is written to summarize the coding style that the developers of the analysis framework have agreed on.
+[Code style for python or Pep-8 standart](https://www.python.org/dev/peps/pep-0008/)
 ## Code structure
 * Make use of up-to-date programming paradigms
 * Small and reusable functions
