@@ -51,4 +51,4 @@ which is placed under script directory of the HiggsAnalysis repository.
 ### General Notes
 * If you request a quantity with "weight" in its name to be added to the output ntuple and this weight is not calculated in any producer, there is no warning like for other quantities but it is just put to 1, as seen in
 https://github.com/artus-analysis/Artus/blob/master/KappaAnalysis/interface/Consumers/KappaLambdaNtupleConsumer.h#L120-L133 .
-** Note: if this behaviour is not wanted, one would just have to delete the marked code in the above link and add lambda functions in all weight producers as for other quantities
+**Note**: if this behaviour is not wanted, one would just have to delete the marked code in the above link and add lambda functions in all weight producers as for other quantities
