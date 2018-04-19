@@ -48,3 +48,6 @@ which is placed under script directory of the HiggsAnalysis repository.
 * Those input files are used in TriggerWeightProducer and IdentificationWeightProducer based on DataMcScaleFactorProducers, and the weights are calculated.
 * However, if you have an input for the RooWorkSpace, then you could use the RooWorkSpaceWeightProducer which also calculates the weights for identification and trigger. **Note**: This is provided by Andrew Gilbert for 2016 sample.
 
+**General Notes**
+* If you request a quantity with "weight" in its name to be added to the output ntuple and this weight is not caculated in any producer, there is no warning like for other quantities but it is just put to 1, as seen in
+https://github.com/artus-analysis/Artus/blob/master/KappaAnalysis/interface/Consumers/KappaLambdaNtupleConsumer.h#L120-L133 .
