@@ -196,4 +196,6 @@ LO: madgraph, NLO: amcatnlo. Currently only NLO samples exist.
 
 ## Miscellaneous
 - Embedded samples: https://twiki.cern.ch/twiki/bin/viewauth/CMS/TauTauEmbeddingSamples2016
-- Cross section uncertainties 2016: https://twiki.cern.ch/twiki/bin/viewauth/CMS/StandardModelCrossSectionsat13TeV
+- Cross section uncertainties 2016:  
+https://twiki.cern.ch/twiki/bin/viewauth/CMS/StandardModelCrossSectionsat13TeV
+https://indico.cern.ch/event/515350/contributions/1194776/attachments/1257261/1856581/HttNuisanceParamUpdate_2016Apr13.pdf
