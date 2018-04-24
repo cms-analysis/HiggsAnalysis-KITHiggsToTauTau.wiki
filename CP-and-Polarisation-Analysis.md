@@ -15,7 +15,7 @@
 
 	```bash
 	HiggsToTauTauAnalysis.py \
-	@HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfigs/Run2CPStudies_EleES_TauES.cfg \
+	@HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfigs/python_configs_CP/Run2CPStudies_EleES_TauES.cfg \
 	-i HiggsAnalysis/KITHiggsToTauTau/data/Samples/XROOTD_collection_SM_Run2Analysis_Summer16_backgrounds_plusHToTauTauM110-140.txt \
 	-n Run2CPStudies_EleES_TauES_Summer16_MConly_plusHToTauTauM110-140 \
 	-b rwthtier2 @Artus/Configuration/data/ArtusWrapperConfigs/rwth_dcache.cfg --files-per-job 2 --copy-remote-files
@@ -26,7 +26,7 @@
 
 	```bash
 	HiggsToTauTauAnalysis.py \
-	@HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfigs/Run2CPStudies_JECunc.cfg \
+	@HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfigs/python_configs_CP/Run2CPStudies_JECunc.cfg \
 	-i HiggsAnalysis/KITHiggsToTauTau/data/Samples/XROOTD_collection_SM_Run2Analysis_Summer16_backgrounds_plusHToTauTauM110-140.txt \
 	-n Run2CPStudies_JECunc_Summer16_MConly_plusHToTauTauM110-140 \
 	-b rwthtier2 @Artus/Configuration/data/ArtusWrapperConfigs/rwth_dcache.cfg --files-per-job 2 --copy-remote-files
@@ -37,7 +37,7 @@
 
 	```bash
 	HiggsToTauTauAnalysis.py \
-	@HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfigs/Run2CPStudies_METunc.cfg \
+	@HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfigs/python_configs_CP/Run2CPStudies_METunc.cfg \
 	-i HiggsAnalysis/KITHiggsToTauTau/data/Samples/XROOTD_collection_SM_Run2Analysis_Summer16_backgrounds_plusHToTauTauM110-140.txt \
 	-n Run2CPStudies_METunc_Summer16_MConly_plusHToTauTauM110-140 \
 	-b rwthtier2 @Artus/Configuration/data/ArtusWrapperConfigs/rwth_dcache.cfg --files-per-job 2 --copy-remote-files
@@ -48,7 +48,7 @@
 
 	```bash
 	HiggsToTauTauAnalysis.py \
-	@HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfigs/Run2CPStudies_tauJetFakeES.cfg \
+	@HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfigs/python_configs_CP/Run2CPStudies_tauJetFakeES.cfg \
 	-i HiggsAnalysis/KITHiggsToTauTau/data/Samples/XROOTD_collection_SM_Run2Analysis_Summer16_backgrounds_plusHToTauTauM110-140.txt \
 	-n Run2CPStudies_tauJetFakeES_Summer16_MConly_plusHToTauTauM110-140 \
 	-b rwthtier2 @Artus/Configuration/data/ArtusWrapperConfigs/rwth_dcache.cfg --files-per-job 2 --copy-remote-files
@@ -60,7 +60,7 @@
 
 	```bash
 	HiggsToTauTauAnalysis.py \
-	@HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfigs/Run2CPStudies_tauEleFakeES_tauMuFakeES.cfg \
+	@HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfigs/python_configs_CP/Run2CPStudies_tauEleFakeES_tauMuFakeES.cfg \
 	-i HiggsAnalysis/KITHiggsToTauTau/data/Samples/XROOTD_collection_SM_Run2Analysis_Summer16_DYandEWKZonly.txt \
 	-n Run2CPStudies_tauEleFakeES_tauMuFakeES_Summer16_DYandEWKZonly \
 	-b rwthtier2 @Artus/Configuration/data/ArtusWrapperConfigs/rwth_dcache.cfg --files-per-job 2 --copy-remote-files
