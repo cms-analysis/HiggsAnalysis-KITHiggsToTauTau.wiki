@@ -794,4 +794,13 @@ puWeightCalc.py -h
 
 ## Cross Sections
 
-TODO
+# Deleting old skims
+
+There is a script which deletes the files not only on dCache but also removes the corresponding filelists:
+```bash
+cd $CMSSW_BASE/src/HiggsAnalysis/KITHiggsToTauTau
+deleteInputFilelists.py data/Samples/XROOTD_sample_<sample>_<date>.txt
+```
+This will `git remove` the filelists and should therefore be called in a folder of the KITHiggsToTauTau repository. Do `git status` afterwards and commit/push the changes the script prepared.
+
+Only skims that are superceeded by a newer version/date should be removed. If the last copy of a skim is to be deleted, make sure that none of your colleagues will need this again (as old skims might be complicated to re-skim). In this case, collection and recent filelist must be deleted by hand.
