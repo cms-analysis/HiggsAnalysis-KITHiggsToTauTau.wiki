@@ -44,7 +44,7 @@ It is possible to run different combinations of channels and systematics by spec
 HiggsToTauTauAnalysis.py --channels em --systematics eleEs --channels et mt tt --systematics tauEsOneProng tauEsOneProngPiZeros tauEsThreeProng -i HiggsAnalysis/KITHiggsToTauTau/data/Samples/<list.txt>
 ```
 
-In practice u will probably use ready config files which let you run Artus for certain pipelines. The config files for the 2016 CP analysis can be found in HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfigs/python_config_CP/
+In practice u will probably use ready ArtusWrapperConfig files which let you run Artus for certain pipelines. The config files for the 2016 CP analysis can be found in HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfigs/python_config_CP/
 
 > **A specific example**
 > 
