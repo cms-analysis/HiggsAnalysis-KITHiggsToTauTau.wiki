@@ -33,21 +33,28 @@ HiggsToTauTauAnalysis.py -c <config.json> -i <input>
 
 Here, `<input>` denotes input ROOT files, file lists to ROOT files or paths to a directory of ROOT files (or a mixture of them).
 
-However, in practice, an analysis configuration is constructed from multiple JSON configuration files. The complete settings for `-c` and `-p` is usually collected in [data/ArtusWrapperConfigs](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/tree/master/data/ArtusWrapperConfigs). Filelists for the inputs are collected in [data/Samples](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/tree/master/data/Samples). Thus, a more realistic call could look like the following one:
+However, in practice, an analysis configuration is constructed using python configuration files. It creates the json config which is needed by the C++ executable. The wrapper has the arguments --channels which let you choose which channels to run: `et, mt, em, tt, mm, gen`, and --systematics which lets you choose the systematic pipelines to be included. wanting to run the nominal pipeline for et and tt is done by the following command: 
 
 ```bash
-HiggsToTauTauAnalysis.py @HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfigs/<config.cfg> -i HiggsAnalysis/KITHiggsToTauTau/data/Samples/<list.txt>
+HiggsToTauTauAnalysis.py --channels et tt --systematics nominal -i HiggsAnalysis/KITHiggsToTauTau/data/Samples/<list.txt>
 ```
+It is possible to run different combinations of channels and systematics by specifying channels and systematics multiple time. The following command will let you run **em** with the **eleEs** uncertainty and **et mt tt** with the  **tauEsOneProng**, **tauEsOneProngPiZeros** and **tauEsThreeProng** uncertainty:
+
+```bash
+HiggsToTauTauAnalysis.py --channels em --systematics eleEs --channels et mt tt --systematics tauEsOneProng tauEsOneProngPiZeros tauEsThreeProng -i HiggsAnalysis/KITHiggsToTauTau/data/Samples/<list.txt>
+```
+
+In practice u will probably use ready config files which let you run Artus for certain pipelines. The config files for the 2016 CP analysis can be found in HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfigs/python_config_CP/
 
 > **A specific example**
 > 
-> The 2015 synchonisation analysis is performed using the following command:
+> The 2016 CP nominal analysis is performed using the following command:
 > ```bash
 >
->HiggsToTauTauAnalysis.py @HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfigs/Run2CPStudies_Nominal.cfg -i HiggsAnalysis/KITHiggsToTauTau/data/Samples/XROOTD_sample_GluGluHToTauTauM125_RunIISummer16MiniAODv2_PUMoriond17_13TeV_MINIAOD_powheg-pythia8_recent.txt -f 1 -e 1000
+>HiggsToTauTauAnalysis.py @HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfigs/python_config_CP/Run2CPStudies_Nominal.cfg -i HiggsAnalysis/KITHiggsToTauTau/data/Samples/XROOTD_collection_SM_Run2Analysis_Summer16_plusHToTauTauM110-140.txt [-f 1 -e 1000]
 > ```
 >
-> When you specify `-f 1`, Artus processes only one file from the file list.
+> When you specify `-f 1`, Artus processes only one file from the file list. with -e 1000 only 1000 events are processed by Artus. 
 
 The printed output contains the following steps:
 
@@ -108,10 +115,9 @@ The directory `<path/to/work directory>/output` contains both the ROOT output fi
 
 > **A specific example**
 > 
-> The 2015 baseline analysis can be run with:
+> The 2016 CP analysis can be run with:
 > ```bash
->
-> HiggsToTauTauAnalysis.py [-b --work <project name>] @HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfigs/Run2Analysis.cfg -i HiggsAnalysis/KITHiggsToTauTau/data/Samples/DCAP_collection_SM_Run2Analysis_Fall15.txt
+> HiggsToTauTauAnalysis.py [-b --work <project name>] -i HiggsAnalysis/KITHiggsToTauTau/data/Samples/XROOTD_collection_SM_Run2Analysis_Summer16_plusHToTauTauM110-140.txt @HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfigs/python_config_CP/Run2CPStudies_Nominal.cfg
 > ```
 > Beware that the above example runs on a (very!) large number of input files and has a complicated structure, which is driven by the complexity of the analysis.
 
