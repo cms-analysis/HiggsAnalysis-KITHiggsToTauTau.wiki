@@ -2,9 +2,9 @@
 
 - Nominal Pipelines
 
-	```bash
+	```bash                          
 	HiggsToTauTauAnalysis.py \
-	@HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfigs/Run2CPStudies_Nominal.cfg \
+	@HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfigs/python_configs_CP/Run2CPStudies_Nominal.cfg \
 	-i HiggsAnalysis/KITHiggsToTauTau/data/Samples/XROOTD_collection_SM_Run2Analysis_Summer16_plusHToTauTauM110-140.txt \
 	-n Run2CPStudies_Nominal_Summer16_plusHToTauTauM110-140 \
 	-b rwthtier2 @Artus/Configuration/data/ArtusWrapperConfigs/rwth_dcache.cfg --files-per-job 2 --copy-remote-files
