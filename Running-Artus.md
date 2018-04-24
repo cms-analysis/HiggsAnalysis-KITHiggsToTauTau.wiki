@@ -44,14 +44,14 @@ It is possible to run different combinations of channels and systematics by spec
 HiggsToTauTauAnalysis.py --channels em --systematics eleEs --channels et mt tt --systematics tauEsOneProng tauEsOneProngPiZeros tauEsThreeProng -i HiggsAnalysis/KITHiggsToTauTau/data/Samples/<list.txt>
 ```
 
-In practice u will probably use ready ArtusWrapperConfig files which let you run Artus for certain pipelines. The config files for the 2016 CP analysis can be found in HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfigs/python_config_CP/
+In practice u will probably use ready ArtusWrapperConfig files which let you run Artus for certain pipelines. The config files for the 2016 CP analysis can be found in HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfigs/python_configs_CP/
 
 > **A specific example**
 > 
 > The 2016 CP nominal analysis is performed using the following command:
 > ```bash
 >
->HiggsToTauTauAnalysis.py @HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfigs/python_config_CP/Run2CPStudies_Nominal.cfg -i HiggsAnalysis/KITHiggsToTauTau/data/Samples/XROOTD_collection_SM_Run2Analysis_Summer16_plusHToTauTauM110-140.txt [-f 1 -e 1000]
+>HiggsToTauTauAnalysis.py @HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfigs/python_configs_CP/Run2CPStudies_Nominal.cfg -i HiggsAnalysis/KITHiggsToTauTau/data/Samples/XROOTD_collection_SM_Run2Analysis_Summer16_plusHToTauTauM110-140.txt [-f 1 -e 1000]
 > ```
 >
 > When you specify `-f 1`, Artus processes only one file from the file list. with -e 1000 only 1000 events are processed by Artus. 
@@ -117,7 +117,7 @@ The directory `<path/to/work directory>/output` contains both the ROOT output fi
 > 
 > The 2016 CP analysis can be run with:
 > ```bash
-> HiggsToTauTauAnalysis.py [-b --work <project name>] -i HiggsAnalysis/KITHiggsToTauTau/data/Samples/XROOTD_collection_SM_Run2Analysis_Summer16_plusHToTauTauM110-140.txt @HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfigs/python_config_CP/Run2CPStudies_Nominal.cfg
+> HiggsToTauTauAnalysis.py [-b --work <project name>] -i HiggsAnalysis/KITHiggsToTauTau/data/Samples/XROOTD_collection_SM_Run2Analysis_Summer16_plusHToTauTauM110-140.txt @HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfigs/python_configs_CP/Run2CPStudies_Nominal.cfg
 > ```
 > Beware that the above example runs on a (very!) large number of input files and has a complicated structure, which is driven by the complexity of the analysis.
 
