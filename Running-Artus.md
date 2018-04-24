@@ -33,7 +33,7 @@ HiggsToTauTauAnalysis.py -c <config.json> -i <input>
 
 Here, `<input>` denotes input ROOT files, file lists to ROOT files or paths to a directory of ROOT files (or a mixture of them).
 
-However, in practice, an analysis configuration is constructed using python configuration files. It creates the json config which is needed by the C++ executable. The wrapper has the arguments --channels which let you choose which channels to run: `et, mt, em, tt, mm, gen`, and --systematics which lets you choose the systematic pipelines to be included. wanting to run the nominal pipeline for et and tt is done by the following command: 
+However, in practice, an analysis configuration is constructed using python configuration files. It creates the json config which is needed by the C++ executable. The wrapper has the arguments `--channels` which let you choose which channels to run: `et, mt, em, tt, mm, gen`, and `--systematics` which lets you choose the systematic pipelines to be included. wanting to run the nominal pipeline for et and tt is done by the following command: 
 
 ```bash
 HiggsToTauTauAnalysis.py --channels et tt --systematics nominal -i HiggsAnalysis/KITHiggsToTauTau/data/Samples/<list.txt>
