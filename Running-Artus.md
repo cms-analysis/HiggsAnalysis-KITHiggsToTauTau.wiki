@@ -244,7 +244,9 @@ artusRepositoryDiff.py <config 1> <config 2>
 # Using json files as configuration
 
 The old way to create config files is using json config files.
+
 **This is no longer supported but for comparison it can be useful** 
+
 you can run with json files with the following command:
 > ```bash
 > HiggsToTauTauAnalysis.py [-b --work <project name>] -i HiggsAnalysis/KITHiggsToTauTau/data/Samples/XROOTD_<input_files> @HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfigs/Run2CPStudies_Nominal.cfg --use-json
