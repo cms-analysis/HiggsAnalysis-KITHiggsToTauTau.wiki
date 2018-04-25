@@ -2,6 +2,7 @@
 
 ## General
 
+* [Code style for python or Pep-8 standart](https://www.python.org/dev/peps/pep-0008/)
 * Indentation with tabs (everybody can display them as he likes)
 
 ## C++
