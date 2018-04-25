@@ -2,7 +2,7 @@
 
 ## General
 
-* [Code style for python or Pep-8 standart](https://www.python.org/dev/peps/pep-0008/)
+* [Code style for python or Pep-8 standart](https://www.python.org/dev/peps/pep-0008/). Comments below overwrite the rules of PEP8 in case of conflicts
 * Indentation with tabs (everybody can display them as he likes)
 
 ## C++
