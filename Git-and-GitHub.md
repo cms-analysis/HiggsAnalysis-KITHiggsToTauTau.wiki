@@ -4,6 +4,7 @@
 - [octocat introduction](https://try.github.io/)
 - https://egghead.io/courses/how-to-contribute-to-an-open-source-project-on-github
 - http://cms-sw.github.io/faq.html
+- [GitFixUm](http://sethrobertson.github.io/GitFixUm/fixup.html)
 
 # Useful GitHub documentation
 
