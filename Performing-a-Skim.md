@@ -396,7 +396,11 @@ After the initialization step started with the command above the skim manager ch
 If you want to start a skim for a newly added dataset in the main database within the same skim campaign, make first sure, that the dataset fulfils your skim query (in the example above: `--tag "Moriond17" --tagvalues "MC_Summer16"`) and simply rerun the full command above. The grid-control configs of grid-control tasks in status `"INIT"` will be recreated again. If a grid-control working directory is still found for these tasks, you will be asked, whether you want to remove this directory.
 
 ## Automatic splitting of jobs
-when the automatic splitting of jobs option is used, there are three stages. More information about the 3 states and resubmission in https://hypernews.cern.ch/HyperNews/CMS/get/computing-tools/3774/1.html
+when the automatic splitting of jobs option is used, there are three stages. More information about the 3 states and resubmission in https://hypernews.cern.ch/HyperNews/CMS/get/computing-tools/3774/1.html. Do not blindly trust the dashboard but check with --summary and via crab status:
+```
+crab status <skim_dir>/<crab_dir> --verboseErrors --long
+```
+the state rescheduled means it is resubmitted in a tail job 
 
 ## Examples for currently supported analyses
 
