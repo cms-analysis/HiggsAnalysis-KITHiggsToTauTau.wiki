@@ -91,11 +91,17 @@ After that a likelihood fit is performed to data treating QCD as signal. Thus, t
 All necessary settings for the combine tool and all systematics (mainly normalization and energy scale) used in this measurement are configured in qcdfactorsdatacards.py and the makePlots_datacardsQCDfactors.py scripts. 
 
 In order to produce the plots and all fits for the QCD factor determination run:
-```
+```bash
 makePlots_datacardsQCDfactors.py -i /nfs/dust/cms/user/dwolfsch/artus/outputs_march/ -c et -c mt --categories ZeroJet2D_SB_antiiso Boosted2D_SB_antiiso dijet2D_lowboost_SB_antiiso dijet2D_boosted_SB_antiiso --www background_estimation
 ```
 
 #### Background estimation
+
+The estimatewjetsandqcdsimeuqationmethod.py module calculates all extrapolation factors needed for W+jets from Monte Carlo and perform the full background estimation. The previously determined extrapolation factors are needed as an input and must be added at to the module in ```samples_run2_2016.py```. To produce coontrolplots using this backgroudn estimation method call:
+```bash
+makePlots_controlPlots.py -i /nfs/dust/cms/user/dwolfsch/artus/outputs_march/ -s ztt zll ttj vv wj qcd data  -c em et mt tt -x eta_1 phi_1 mt_1 pt_1  --categories ZeroJetCP BoostedCP dijet2D_lowboost diejt2D_boosted -a " --live --log-level debug "   --background-method simeqn  --cpggh --www background_estimation/control_plots/simeqn -r
+```
+
 
 ```
 makePlots_controlPlots.py -i /nfs/dust/cms/user/dwolfsch/artus/outputs_march/ -s wj wj_mc_ss -a " --live --nicks wj_os wj_ss --colors vega_cat1_01 vega_cat1_02 --labels \"OS W+jets\" \" SS W+jets\" -m EHIST EHIST --wjets-from-mc-os-nicks wj_os --wjets-from-mc-ss-nicks wj_ss "  -c et -x mt_1 --smhtt --background-method mc --categories ZeroJet2D Boosted2D dijet2D_lowboost dijet2D_boosted --www background_studies/w_os_ss_factors --analysis-modules CalculateWJetsOSSSFactor
