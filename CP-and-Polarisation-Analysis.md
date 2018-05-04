@@ -102,12 +102,6 @@ The estimatewjetsandqcdsimeuqationmethod.py module calculates all extrapolation 
 makePlots_controlPlots.py -i /nfs/dust/cms/user/dwolfsch/artus/outputs_march/ -s ztt zll ttj vv wj qcd data  -c em et mt tt -x eta_1 phi_1 mt_1 pt_1  --categories ZeroJetCP BoostedCP dijet2D_lowboost diejt2D_boosted -a " --live --log-level debug "   --background-method simeqn  --cpggh --www background_estimation/control_plots/simeqn -r
 ```
 
-
-```
-makePlots_controlPlots.py -i /nfs/dust/cms/user/dwolfsch/artus/outputs_march/ -s wj wj_mc_ss -a " --live --nicks wj_os wj_ss --colors vega_cat1_01 vega_cat1_02 --labels \"OS W+jets\" \" SS W+jets\" -m EHIST EHIST --wjets-from-mc-os-nicks wj_os --wjets-from-mc-ss-nicks wj_ss "  -c et -x mt_1 --smhtt --background-method mc --categories ZeroJet2D Boosted2D dijet2D_lowboost dijet2D_boosted --www background_studies/w_os_ss_factors --analysis-modules CalculateWJetsOSSSFactor
-```
-
-
 # Statistical Analysis
 The general setup for the datacards is determined here. 
 - https://github.com/cms-analysis/CombineHarvester/tree/SMCP2016-dev/HTTSMCP2016
