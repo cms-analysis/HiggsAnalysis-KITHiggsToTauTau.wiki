@@ -194,6 +194,12 @@ LO: madgraph, NLO: amcatnlo. Currently only NLO samples exist.
 ### dasgoclient
 ### DatasetManager.py
 
+
+## Talks and Updates
+
+### May 2018
+https://indico.cern.ch/event/719571/contributions/2992880/attachments/1643267/2625300/search_for_cp_violation_in_Higgs_boson_fermionic_couplings_update.pdf
+
 ## Miscellaneous
 - Embedded samples: https://twiki.cern.ch/twiki/bin/viewauth/CMS/TauTauEmbeddingSamples2016
 - Cross section uncertainties 2016:  
