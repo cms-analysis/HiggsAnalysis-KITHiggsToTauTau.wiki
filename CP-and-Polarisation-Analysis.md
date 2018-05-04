@@ -77,15 +77,30 @@ makePlots_controlPlots.py -i /net/scratch_cms3b/tmuller/artus//2017-12-08_23-24_
 
 
 ## Background estimation
+### et/mt channels
+In the et/mt channels we use the so-called simultaneous equation method to estimate W+jets and QCD in a data-driven way. The procedure is described in the analysis note AN2017/071 ``` http://cms.cern.ch/iCMS/analysisadmin/cadilines?line=HIG-17-020&tp=an&id=1921&ancode=HIG-17-020 ```.
+The background estimation constists of two steps that need to be performed for each category that is used in the analysis. 
 
-### W OS/SS factors
-W OS/SS factor are determined from Monte Carlo according to ```R_W^{OS/SS} = \frac{N_{W,MC}^{OS}}{N_{W,MC}^{SS}}```.
+#### QCD OS/SS extrapolation factor determination
+Since there are no QCD Monte Carlo samples, we need to determine the QCD OS/SS factor also from data. 
+Therefore an anti-isolated sideband is used here. QCD is estimated from SS data subtracting all possible backgrounds using a Monte Carlo estimate. This part is done by calling the ```qcd_prefit``` sample defined in ```samples_run2_2016.py```exclusively for the purpose of this step of the background estimation. The process of estimation the prefit QCD histogram is performed automatically by the ```estimateqcdprefit.py```module.
+
+This same-sign estimate is then subsequently used as a first guess in the opposite sign region. 
+
+After that a likelihood fit is performed to data treating QCD as signal. Thus, the resulting signal strength will be the measurement of the QCD OS/SS factor. 
+All necessary settings for the combine tool and all systematics (mainly normalization and energy scale) used in this measurement are configured in qcdfactorsdatacards.py and the makePlots_datacardsQCDfactors.py scripts. 
+
+In order to produce the plots and all fits for the QCD factor determination run:
+```
+makePlots_datacardsQCDfactors.py -i /nfs/dust/cms/user/dwolfsch/artus/outputs_march/ -c et -c mt --categories ZeroJet2D_SB_antiiso Boosted2D_SB_antiiso dijet2D_lowboost_SB_antiiso dijet2D_boosted_SB_antiiso --www background_estimation
+```
+
+#### Background estimation
 
 ```
- HiggsAnalysis/KITHiggsToTauTau/scripts/makePlots_controlPlots.py -i /nfs/dust/cms/user/dwolfsch/artus/outputs_march/ -s wj wj_mc_ss -a " --live --nicks wj_os wj_ss --colors vega_cat1_01 vega_cat1_02 --labels \"OS W+jets\" \" SS W+jets\" -m EHIST EHIST --wjets-from-mc-os-nicks wj_os --wjets-from-mc-ss-nicks wj_ss "  -c et -x mt_1 --smhtt --background-method mc --categories ZeroJet2D Boosted2D dijet2D_lowboost dijet2D_boosted --www background_studies/w_os_ss_factors --analysis-modules CalculateWJetsOSSSFactor
+makePlots_controlPlots.py -i /nfs/dust/cms/user/dwolfsch/artus/outputs_march/ -s wj wj_mc_ss -a " --live --nicks wj_os wj_ss --colors vega_cat1_01 vega_cat1_02 --labels \"OS W+jets\" \" SS W+jets\" -m EHIST EHIST --wjets-from-mc-os-nicks wj_os --wjets-from-mc-ss-nicks wj_ss "  -c et -x mt_1 --smhtt --background-method mc --categories ZeroJet2D Boosted2D dijet2D_lowboost dijet2D_boosted --www background_studies/w_os_ss_factors --analysis-modules CalculateWJetsOSSSFactor
 ```
 
-### QCD SS/OS-factor determination
 
 # Statistical Analysis
 The general setup for the datacards is determined here. 
