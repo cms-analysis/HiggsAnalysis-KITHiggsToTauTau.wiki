@@ -36,6 +36,7 @@ Note: In Kappa, the number of interactions is obtained by using both "getTrueNum
 pileupCalc.py -i <Cert_JSON.txt> --inputLumiJSON <pileup_JSON.txt> --calcmode true --minBiasXsec <69200> --maxPileupBin <80> --numPileupBins <1600> <outputfile.root>
 ```
 
+
 ### Application of Scaling Factors
 * Lepton ID or trigger scale factors are provided in this github page (https://github.com/CMS-HTT/LeptonEfficiencies). The explanation of how they are calculated is given in the HiggsToTauTauWorking Twiki (https://twiki.cern.ch/twiki/bin/viewauth/CMS/HiggsToTauTauWorking2016#Muon_efficiencies). 
 * The provided root files include the efficiencies of both MC and Data histograms separately. For artus input, you need one root file that includes the efficiency for data and one for MC. This can be done using the following script
