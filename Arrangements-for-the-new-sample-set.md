@@ -51,7 +51,8 @@ which is placed under script directory of the HiggsAnalysis repository.
 
 **Tau ID Scale Factor:** It is implemented in the cut strings script as an extra weight, 
 ```
-TauIso*((gen_match_2 == 5)*SF(WPs) + (gen_match_2 != 5))```.
+TauIso*((gen_match_2 == 5)*SF(WPs) + (gen_match_2 != 5)).
+```
 
 ### General Notes
 * If you request a quantity with "weight" in its name to be added to the output ntuple and this weight is not calculated in any producer, there is no warning like for other quantities but it is just put to 1, as seen in
