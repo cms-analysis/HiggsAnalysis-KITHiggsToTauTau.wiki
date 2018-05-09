@@ -48,6 +48,7 @@ which is placed under script directory of the HiggsAnalysis repository.
 **Note:** Under the input-dir, there should be folders for the corresponding SF with name "Electron" or "Muon", because the binning is arranged depending on the name of the directory.
 * Those input files are used in TriggerWeightProducer and IdentificationWeightProducer based on DataMcScaleFactorProducers, and the weights are calculated.
 * However, if you have an input for the RooWorkSpace, then you could use the RooWorkSpaceWeightProducer which also calculates the weights for identification and trigger. **Note**: This is provided by Andrew Gilbert for 2016 sample.
+
 **Tau ID Scale Factor:** It is implemented in the cut strings script as an extra weight, ```TauIso*((gen_match_2 == 5)*SF(WPs) + (gen_match_2 != 5))```.
 
 ### General Notes
