@@ -32,6 +32,7 @@ tdr  --style=an b AN-YY-NNN
 ## use the following flag for to compile into a final document (w/o draft)
 tdr --nodraft --style=an b AN-YY-NNN
 ```
+It might be that this also works on your personal PC directly.
 
 Instructions taken from [KITHiggsAnalysisTWiki#AnalysisNotes](https://twiki.cern.ch/twiki/bin/view/CMS/KITHiggsAnalysisTWiki#AnalysisNotes)
 
