@@ -33,7 +33,7 @@ tdr  --style=an b AN-YY-NNN
 tdr --nodraft --style=an b AN-YY-NNN
 ```
 
-(Instructions taken from [KITHiggsAnalysisTWiki#AnalysisNotes](https://twiki.cern.ch/twiki/bin/view/CMS/KITHiggsAnalysisTWiki#AnalysisNotes))
+Instructions taken from [KITHiggsAnalysisTWiki#AnalysisNotes](https://twiki.cern.ch/twiki/bin/view/CMS/KITHiggsAnalysisTWiki#AnalysisNotes)
 
 ## General
 
