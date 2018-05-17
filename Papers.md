@@ -1,3 +1,40 @@
+## Analysis Notes
+
+Analysis notes (ANs) can be surveyed and uploaded on the [iCMS server](http://cms.cern.ch/iCMS/jsp/iCMS.jsp?mode=single&block=publications). To survey ANs check the left box `View CMS notes`. To upload a new AN do the following:
+- click the link under Submission/New Note.
+- fill in the fields to your best knowledge.
+- you only can create a new note if you upload something. Adding an empty white page or the pdf set of slides is enough to initiate the process.
+- you will get a notification via mail that contains the Id of the note (usually in form AN-YY-NNN).
+- from that point on you are the only person allowed to upload new versions of this document.
+
+To request an entry in the CMS svn server for CMS documents write an email to [George Alverson](george.alverson@cern.ch) containing the following information:
+- the ID of the AN.
+- the information you get from lxplus5 phonebook -A for each person that should have upload rights for the svn.
+Usually you get feedback within the next minutes that this repository has been created.
+
+To download ANs from the CMS svn server for CMs documents to the following (for first download):
+```
+## login to lxplus, cd in a directory with enough disc space
+svn co -N svn+ssh://svn.cern.ch/reps/tdr2 Notes
+cd Notes
+svn update utils
+svn update -N notes
+svn update notes/AN-YY-NNN
+```
+
+After the first download do the following:
+```bash
+## login to lxplus, cd in the directory Notes
+eval `./notes/tdr runtime -sh` # for tcsh. use -csh for cshell
+cd notes/AN-YY-NNN/trunk
+## edit the template, then to build the document
+tdr  --style=an b AN-YY-NNN
+## use the following flag for to compile into a final document (w/o draft)
+tdr --nodraft --style=an b AN-YY-NNN
+```
+
+(Instructions taken from [KITHiggsAnalysisTWiki#AnalysisNotes](https://twiki.cern.ch/twiki/bin/view/CMS/KITHiggsAnalysisTWiki#AnalysisNotes))
+
 ## General
 
 How to analyse LHC data - Using a physics analysis as an example: [presentation by Alex Nehrkorn](https://indico.cern.ch/event/712230/contributions/2925289/attachments/1612559/2563874/how_to_analyse_lhc_data.pdf)
