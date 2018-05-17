@@ -13,7 +13,7 @@ To request an entry in the CMS svn server for CMS documents write an email to [G
 Usually you get feedback within the next minutes that this repository has been created.
 
 To download ANs from the CMS svn server for CMs documents to the following (for first download):
-```
+```bash
 ## login to lxplus, cd in a directory with enough disc space
 svn co -N svn+ssh://svn.cern.ch/reps/tdr2 Notes
 cd Notes
