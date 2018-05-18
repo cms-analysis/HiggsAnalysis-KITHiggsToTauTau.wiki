@@ -54,7 +54,7 @@ which is placed under script directory of the HiggsAnalysis repository.
 TauIso*((gen_match_2 == 5)*SF(WPs) + (gen_match_2 != 5)).
 ```
 
-** Tau Trigger Scale Factor**
+**Tau Trigger Scale Factor**
 Tau Trigger scale factor can be found under the github page linked here (https://github.com/truggles/TauTriggerSFs2017/tree/tauTriggers2017_MCv2_PreReMiniaod). The explanation if given in this presentation (https://github.com/truggles/TauTriggerSFs2017/tree/tauTriggers2017_MCv2_PreReMiniaod)
 
 ### General Notes
