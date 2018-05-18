@@ -54,6 +54,9 @@ which is placed under script directory of the HiggsAnalysis repository.
 TauIso*((gen_match_2 == 5)*SF(WPs) + (gen_match_2 != 5)).
 ```
 
+** Tau Trigger Scale Factor**
+Tau Trigger scale factor can be found under the github page linked here (https://github.com/truggles/TauTriggerSFs2017/tree/tauTriggers2017_MCv2_PreReMiniaod). The explanation if given in this presentation (https://github.com/truggles/TauTriggerSFs2017/tree/tauTriggers2017_MCv2_PreReMiniaod)
+
 ### General Notes
 * If you request a quantity with "weight" in its name to be added to the output ntuple and this weight is not calculated in any producer, there is no warning like for other quantities but it is just put to 1, as seen in
 https://github.com/artus-analysis/Artus/blob/master/KappaAnalysis/interface/Consumers/KappaLambdaNtupleConsumer.h#L120-L133 .
