@@ -209,3 +209,8 @@ Find your remote drive in the Finder and add it to the sidebar.
 sudo umount /Volumes/lx3b
 ```
 in your script at the beginning. This will unmount and mount your drive each time you call the script.
+
+- ## Working with a local copy and automized synchronization
+
+
+
