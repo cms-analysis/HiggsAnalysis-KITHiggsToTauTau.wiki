@@ -212,5 +212,28 @@ in your script at the beginning. This will unmount and mount your drive each tim
 
 - ## Working with a local copy and automized synchronization
 
+For Mac Users it is quite easy to work with a local copy of your favorite repositories and automize them triggering changes to be pushed to naf/lx3b each time you save local changes. 
+Clone the repositories you want to work on to one place on your local pc. 
+Watching your repositories for changes can be done with **fswatch** (https://github.com/emcrisostomo/fswatch). In case you use **homebrew** as your package manager, you can install it by simply executing ```bash brew install fswatch``` in your terminal. 
+To push the changes to the remote we will use **[rsync](https://wiki.ubuntuusers.de/rsync/)**.  
+The following functions need to be added to your *bash* profile and adapted to the path where your code is and where you which location you want to push the changes.  
+```bash
+function vsync_higgs {
+    higgs_repo='HiggsAnalysis/KITHiggsToTauTau'
+    rsync -azvP ~/code/aachen-3b/$higgs_repo <username>h@nafhhcms02.desy.de:~/cms_analysis/CMSSW_8_1_0/src/HiggsAnalysis
+}
+
+function vsync_artus {
+    artus_repo='Artus'
+    rsync -azvP ~/code/aachen-3b/$artus_repo <username>@nafhh-cms02.desy.de:~/cms_analysis/CMSSW_8_1_0/src/
+}
+function autovsync {
+    aachen3b_repo='code/aachen-3b/'
+    echo "Syncing $aachen3b_repo"
+    vsync_higgs && vsync_artus && fswatch -0 -r $aachen3b_repo -e index.lock ".git" | xargs -0 -n 1 -I{} rsync -azvP $aachen3b_repo <username>@nafhh-cms02.desy.de:~/cms_analysis/CMSSW_8_1_0/src/ 
+}
+```
+The function `autovsync` will envoke the filewatching and push the changes every time you save changes in the watched repositories.
+
 
 
