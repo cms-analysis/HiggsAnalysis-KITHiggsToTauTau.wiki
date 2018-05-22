@@ -179,11 +179,11 @@ at first. Both programmes can be downloaded here:
 https://osxfuse.github.io/
 ```
 Create a small script in your ~/bin/ directory on your Mac
-```
+```bash
 vim ~/bin/mount_lx3b
 ```
 And write there something similar to the example below, changing the pathes accordingly
-```
+```bash
 #mount my shared_folder at portal.physik.rwth-aachen.de
 sudo umount -f /Volumes/lx3b
 sudo mkdir /Volumes/lx3b
@@ -191,7 +191,7 @@ sudo mkdir /Volumes/lx3b
 sudo sshfs -o volname=lx3b -o IdentityFile=/Users/greyxray/.ssh/id_rsa -o follow_symlinks -o allow_other,defer_permissions hlushchenko@portal.physik.rwth-aachen.de:/home/home2/institut_3b/hlushchenko/ /Volumes/lx3b/
 ```
 In order to mount the remote drive you now simply have to type:
-```
+```bash
 sudo ~/bin/mount_remote_drive
 ```
 ### Explanations
@@ -214,7 +214,7 @@ in your script at the beginning. This will unmount and mount your drive each tim
 
 For Mac Users it is quite easy to work with a local copy of your favorite repositories and automize them triggering changes to be pushed to naf/lx3b each time you save local changes. 
 Clone the repositories you want to work on to one place on your local pc. 
-Watching your repositories for changes can be done with **fswatch** (https://github.com/emcrisostomo/fswatch). In case you use **homebrew** as your package manager, you can install it by simply executing ```bash brew install fswatch``` in your terminal. 
+Watching your repositories for changes can be done with **fswatch** (https://github.com/emcrisostomo/fswatch). In case you use **homebrew** as your package manager, you can install it by simply executing `bash brew install fswatch` in your terminal. 
 To push the changes to the remote we will use **[rsync](https://wiki.ubuntuusers.de/rsync/)**.  
 The following functions need to be added to your *bash* profile and adapted to the path where your code is and where you which location you want to push the changes.  
 ```bash
