@@ -216,7 +216,7 @@ For Mac Users it is quite easy to work with a local copy of your favorite reposi
 Clone the repositories you want to work on to one place on your local pc. 
 Watching your repositories for changes can be done with **fswatch** (https://github.com/emcrisostomo/fswatch). In case you use **homebrew** as your package manager, you can install it by simply executing `bash brew install fswatch` in your terminal. 
 To push the changes to the remote we will use **[rsync](https://wiki.ubuntuusers.de/rsync/)**.  
-The following functions need to be added to your *bash* profile and adapted to the path where your code is and where you which location you want to push the changes.  
+The following functions need to be added to your *bash* profile and adapted to the path where your code is and where to which location you want to push the changes.  
 ```bash
 function vsync_higgs {
     higgs_repo='HiggsAnalysis/KITHiggsToTauTau'
