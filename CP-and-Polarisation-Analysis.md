@@ -213,7 +213,10 @@ LO: madgraph, NLO: amcatnlo. Currently only NLO samples exist.
 ## Talks and Updates
 
 ### May 2018
-https://indico.cern.ch/event/719571/contributions/2992880/attachments/1643267/2625300/search_for_cp_violation_in_Higgs_boson_fermionic_couplings_update.pdf
+- [CMS Meeting update on Higgs CP analysis](
+https://indico.cern.ch/event/719571/contributions/2992880/attachments/1643267/2625300/search_for_cp_violation_in_Higgs_boson_fermionic_couplings_update.pdf)
+- [Htt meeting update on background estimation](https://indico.cern.ch/event/718604/contributions/3009439/attachments/1651729/2646056/background_estimation_studies_20180522.pdf)
+
 
 ## Miscellaneous
 - Embedded samples: https://twiki.cern.ch/twiki/bin/viewauth/CMS/TauTauEmbeddingSamples2016
