@@ -126,30 +126,6 @@ If not already existing you create a text file in `~/.ssh/config`. In this file 
 	```
 
 - ## RWTH Aachen
-
-	```
-	Host lx3b*
-		Hostname = %h.physik.rwth-aachen.de
-		Compression = yes
-		User = <user>
-		ForwardX11 = yes
-		ForwardX11Trusted yes
-		ProxyCommand = ssh -l <user> portal.physik.rwth-aachen.de "nc %h 22"
-
-	Host rwthportal
-		Hostname = portal.physik.rwth-aachen.de
-		Compression = yes
-		User = <user>
-		ForwardX11 = yes
-
-	Host rwthtunnel
-		Hostname = portal.physik.rwth-aachen.de
-		Compression = yes
-		User = <user>
-		ForwardX11 = yes
-	```
-
-- ## RWTH Aachen **[NEW/IMPROVED]**
         
         Host *.physik.rwth-aachen.de
                 User <user>
