@@ -174,6 +174,14 @@ python HiggsAnalysis/KITHiggsToTauTau/scripts/makePlots_controlPlots.py -i /nfs/
 
 ```
 
+# Systematic uncertainties
+
+## JEC uncertainty groupings
+During the SM Htt analysis it was observed that the Total JEC uncertaintiy was constrained very tightly by the fit. Therefore, it was decided to split them into
+the 27 individual sources. 
+Here, we group them into sets of contextually similar uncertainties in barrel,
+endcap and the whole eta region of the detector.  
+https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/blob/7c9c56342bf03265c9770ca569a25a583fd50c4e/python/ArtusConfigs/Run2Analysis/Includes/settingsJECUncertaintySplit.py#L54
 
 # Statistical Analysis
 The general setup for the datacards is determined here. 
@@ -183,10 +191,12 @@ Empty datacards are produced interfacing and executing the Morphing Code of the 
 ## Running the datacards script
 
 ```
-makePlots_datacardsCPInitialState.py -i /net/scratch_cms3b/tmuller/artus/2017-12-08_23-24_Run2CPStudies_Nominal_Summer16_plusHToTauTauM110-140/merged/ -n 3 -c tt --categories Vbf3D_CP -x "jdphi" --no-shape-uncs --use-asimov-dataset --use-shape-only --cp-study ggh -o "plots/htt_datacards/testing_CP_initialstate_datacardsscript/" --steps inputs likelihoodScan prefitpostfitplots
+makePlots_datacardsCPInitialState.py -i /net/scratch_cms3b/tmuller/artus/2017-12-08_23-24_Run2CPStudies_Nominal_Summer16_plusHToTauTauM110-140/merged/ -n 3 -c tt --categories Vbf3D_CP -x "jdphi" --no-shape-uncs --use-asimov-dataset --use-shape-only --cp-study ggh -o "plots/htt_datacards/testing_CP_initialstate_datacardsscript/" --steps inputs t2w likelihoodScan prefitpostfitplots
 ```
 
+
 # MadGraph reweighting
+Not used anymore.
 Necessary to produce madGraphWeights needed for Initial state CP studies:
 
 - Clone the GeneratorTools in a folder called "CMSAachen3B" in the "$CMSSW_BASE/src" folder.
@@ -195,15 +205,6 @@ Necessary to produce madGraphWeights needed for Initial state CP studies:
 - Uncomment the necessary producers in "data/ArtusConfigs/Run2CPStudies/<channel>.json"
 
 - Uncomment "$CMSSW_BASE/src/HiggsAnalysis/KITHiggsToTauTau/data/ArtusConfigs/Run2CPStudies/Includes/weightQuantitiesHiggs.json" in "data/ArtusConfigs/Run2CPStudies/<channel>.json" to fill the madGraphWeights.
-
-# Include SV Fit
-
-Necessary to generate m_sv used as discriminating variable in the categorisation for Initial state CP Studies:
-
-- Include the svfit Quantities in each channel in the ArtusConfigs in the section for the samples you want to use:
-"$CMSSW_BASE/src/HiggsAnalysis/KITHiggsToTauTau/data/ArtusConfigs/Run2Analysis/Includes/svfitSyncQuantities.json".
-
-- Activate "SvfitProducer".
 
 # Signal Samples
 
@@ -271,16 +272,11 @@ LO: madgraph, NLO: amcatnlo. Currently only NLO samples exist.
 
 - `DatasetManager.py --nicks ".*HToTauTau.*125.*RunIISummer16MiniAODv2.*13TeV.*powheg-pythia" --print --printkeys all`
 
-## JHU
-
 ## Background Samples
 # Embedded samples for Z->tautau: 
 * ```dasgoclient -query "dataset=/EmbeddingRun2016*/*FinalState*/USER"```
 * ```DatasetManager.py --nicks .*Embedding2016.*FinalState.*  --print --printkeys dbs```
-### McM
-### DAS
-### dasgoclient
-### DatasetManager.py
+
 
 
 ## Talks and Updates
