@@ -134,6 +134,10 @@ makePlots_controlPlots.py -i /net/scratch_cms3b/tmuller/artus//2017-12-08_23-24_
 
 
 ## Background estimation
+### em channel
+All backgrounds are taken from simulation except for QCD. QCD is estimated from same-sign events by applying scale factors in bins of the number of jets, the lepton pt and the angular separation of the lectron and the muon. The scale factors are retrieved from the `htt_scalefactors_v16_5_1` file. The method was adapted from 
+the MSSM analysis. Threo systematics are necessary to cover extrapolation and statistical uncertainties. 
+
 ### et/mt channels
 In the et/mt channels we use the so-called simultaneous equation method to estimate W+jets and QCD in a data-driven way. The procedure is described in the analysis note AN2017/071 ``` http://cms.cern.ch/iCMS/analysisadmin/cadilines?line=HIG-17-020&tp=an&id=1921&ancode=HIG-17-020 ```.
 The background estimation constists of two steps that need to be performed for each category that is used in the analysis. 
