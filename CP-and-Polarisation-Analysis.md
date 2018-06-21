@@ -1,6 +1,7 @@
 # Running Artus
 
 - Nominal Pipelines
+	- RWTH
 
 	```bash                          
 	HiggsToTauTauAnalysis.py \
@@ -10,8 +11,19 @@
 	-b rwthtier2 @Artus/Configuration/data/ArtusWrapperConfigs/rwth_dcache.cfg --files-per-job 2 --copy-remote-files
 	
 	```
-
+	- NAF
+	
+	```bash                          
+	HiggsToTauTauAnalysis.py \
+	@HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfigs/python_configs_CP/Run2CPStudies_Nominal.cfg 
+	-i HiggsAnalysis/KITHiggsToTauTau/data/Samples/XROOTD_collection_SM_Run2Analysis_Summer16_plusHToTauTauM110-140.txt 
+	-n Run2CPStudies_Nominal_Summer16_plusHToTauTauM110-140 
+	-b naf
+	
+	```	
+	
 - Electron/Tau Energy Scale Variations (MC only)
+	- RWTH
 
 	```bash
 	HiggsToTauTauAnalysis.py \
@@ -21,8 +33,18 @@
 	-b rwthtier2 @Artus/Configuration/data/ArtusWrapperConfigs/rwth_dcache.cfg --files-per-job 2 --copy-remote-files
 	
 	```
-
+	- NAF
+	
+	```bash
+	HiggsToTauTauAnalysis.py 
+	@HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfigs/python_configs_CP/Run2CPStudies_EleES_TauES.cfg 
+	-i HiggsAnalysis/KITHiggsToTauTau/data/Samples/XROOTD_collection_SM_Run2Analysis_Summer16_backgrounds_plusHToTauTauM110-140.txt 
+	-n Run2CPStudies_EleES_TauES_Summer16_MConly_plusHToTauTauM110-140 
+	-b naf
+	
+	```
 - Jet Energy Correction Variations (MC only)
+	- RWTH
 
 	```bash
 	HiggsToTauTauAnalysis.py \
@@ -32,8 +54,18 @@
 	-b rwthtier2 @Artus/Configuration/data/ArtusWrapperConfigs/rwth_dcache.cfg --files-per-job 2 --copy-remote-files
 	
 	```
+	- NAF
+	```bash
+	HiggsToTauTauAnalysis.py 
+	@HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfigs/python_configs_CP/Run2CPStudies_JECunc.cfg 
+	-i HiggsAnalysis/KITHiggsToTauTau/data/Samples/XROOTD_collection_SM_Run2Analysis_Summer16_backgrounds_plusHToTauTauM110-140.txt 
+	-n Run2CPStudies_JECunc_Summer16_MConly_plusHToTauTauM110-140 
+	-b naf
+	
+	```	
 
 - MET Uncertainty Variations (MC only)
+	- RWTH
 
 	```bash
 	HiggsToTauTauAnalysis.py \
@@ -43,9 +75,19 @@
 	-b rwthtier2 @Artus/Configuration/data/ArtusWrapperConfigs/rwth_dcache.cfg --files-per-job 2 --copy-remote-files
 	
 	```
+	- NAF
+	
+	```bash
+	HiggsToTauTauAnalysis.py 
+	@HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfigs/python_configs_CP/Run2CPStudies_METunc.cfg 
+	-i HiggsAnalysis/KITHiggsToTauTau/data/Samples/XROOTD_collection_SM_Run2Analysis_Summer16_backgrounds_plusHToTauTauM110-140.txt 
+	-n Run2CPStudies_METunc_Summer16_MConly_plusHToTauTauM110-140 
+	-b naf
+	
+	```	
 
 - Jet->Tau Fake Rate Variations (MC only)
-
+	- RWTH
 	```bash
 	HiggsToTauTauAnalysis.py \
 	@HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfigs/python_configs_CP/Run2CPStudies_tauJetFakeES.cfg \
@@ -54,18 +96,33 @@
 	-b rwthtier2 @Artus/Configuration/data/ArtusWrapperConfigs/rwth_dcache.cfg --files-per-job 2 --copy-remote-files
 	
 	```
-
+	- NAF
+	```bash
+	HiggsToTauTauAnalysis.py 
+	@HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfigs/python_configs_CP/Run2CPStudies_tauJetFakeES.cfg 
+	-i HiggsAnalysis/KITHiggsToTauTau/data/Samples/XROOTD_collection_SM_Run2Analysis_Summer16_backgrounds_plusHToTauTauM110-140.txt 
+	-n Run2CPStudies_tauJetFakeES_Summer16_MConly_plusHToTauTauM110-140 
+	-b naf
+	
+	```	
 
 - Electron/Muon->Tau Fake Rate Variations (DY/EWK Z only)
-
+	- RWTH
 	```bash
 	HiggsToTauTauAnalysis.py \
 	@HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfigs/python_configs_CP/Run2CPStudies_tauEleFakeES_tauMuFakeES.cfg \
 	-i HiggsAnalysis/KITHiggsToTauTau/data/Samples/XROOTD_collection_SM_Run2Analysis_Summer16_DYandEWKZonly.txt \
 	-n Run2CPStudies_tauEleFakeES_tauMuFakeES_Summer16_DYandEWKZonly \
-	-b rwthtier2 @Artus/Configuration/data/ArtusWrapperConfigs/rwth_dcache.cfg --files-per-job 2 --copy-remote-files
-	
+	-b rwthtier2 @Artus/Configuration/data/ArtusWrapperConfigs/rwth_dcache.cfg --files-per-job 2 --copy-remote-files	
 	```
+	- NAF
+	```bash
+	HiggsToTauTauAnalysis.py 
+	@HiggsAnalysis/KITHiggsToTauTau/data/ArtusWrapperConfigs/python_configs_CP/Run2CPStudies_tauEleFakeES_tauMuFakeES.cfg 
+	-i HiggsAnalysis/KITHiggsToTauTau/data/Samples/XROOTD_collection_SM_Run2Analysis_Summer16_DYandEWKZonly.txt 
+	-n Run2CPStudies_tauEleFakeES_tauMuFakeES_Summer16_DYandEWKZonly 
+	-b naf	
+	```	 	
 # Testing the CP initial state analysis
 
 ## Producing control plots
@@ -97,10 +154,22 @@ makePlots_datacardsQCDfactors.py -i /nfs/dust/cms/user/dwolfsch/artus/outputs_ma
 
 #### Background estimation
 
-The estimatewjetsandqcdsimeuqationmethod.py module calculates all extrapolation factors needed for W+jets from Monte Carlo and perform the full background estimation. The previously determined extrapolation factors are needed as an input and must be added at to the module in ```samples_run2_2016.py```. To produce coontrolplots using this backgroudn estimation method call:
+The estimatewjetsandqcdsimeuqationmethod.py module calculates all extrapolation factors needed for W+jets from Monte Carlo and perform the full background estimation. The previously determined extrapolation factors are needed as an input and must be added at to the module in ```samples_run2_2016.py```. To produce coontrolplots using this background estimation method call:
 ```bash
 makePlots_controlPlots.py -i /nfs/dust/cms/user/dwolfsch/artus/outputs_march/ -s ztt zll ttj vv wj qcd data  -c em et mt tt -x eta_1 phi_1 mt_1 pt_1  --categories ZeroJetCP BoostedCP dijet2D_lowboost diejt2D_boosted -a " --live --log-level debug "   --background-method simeqn  --cpggh --www background_estimation/control_plots/simeqn -r
 ```
+
+Controlregions to constrain the QCD and W+jets background are added to the fit. The controlregion are choosen 
+* QCD control region for each channel and category (Total 8) in events with equally charged tau-lepton pair:
+```bash
+python HiggsAnalysis/KITHiggsToTauTau/scripts/makePlots_controlPlots.py -i /nfs/dust/cms/user/dwolfsch/artus/outputs_march/ -s ztt zll ttj vv wj qcd data  -c et mt -x m_sv --categories ZeroJetCP_qcd_cr BoostedCP_qcd_cr dijet2D_lowboost_qcd_cr dijet2D_boosted_qcd_cr -a " --x-bins "1,0,250" "   --background-method simeqn  --cpggh --www controlregions/qcd_cr/ -r -e os 
+```
+
+* Two W+jets control regions per channel and category for same-sign and opposite-sign events. 
+```bash
+
+```
+
 
 # Statistical Analysis
 The general setup for the datacards is determined here. 
