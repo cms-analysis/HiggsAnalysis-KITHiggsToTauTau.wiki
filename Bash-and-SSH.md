@@ -126,28 +126,43 @@ If not already existing you create a text file in `~/.ssh/config`. In this file 
 	```
 
 - ## RWTH Aachen
+        
+        Host *.physik.rwth-aachen.de
+                User <user>
+                IdentityFile ~/.ssh/keys/physik_rsa
 
-	```
-	Host lx3b*
-		Hostname = %h.physik.rwth-aachen.de
-		Compression = yes
-		User = <user>
-		ForwardX11 = yes
-		ForwardX11Trusted yes
-		ProxyCommand = ssh -l <user> portal.physik.rwth-aachen.de "nc %h 22"
+        Host physik
+                User <user>
+                IdentityFile ~/.ssh/keys/physik_rsa
+                HostName lxportal1.physik.rwth-aachen.de
 
-	Host rwthportal
-		Hostname = portal.physik.rwth-aachen.de
-		Compression = yes
-		User = <user>
-		ForwardX11 = yes
+        Host lx3*
+                User <user>
+                IdentityFile ~/.ssh/keys/physik_rsa
+                ProxyCommand bash -c "if nc -z %h %p &> /dev/null; then exec nc %h %p; else exec ssh tunnel.physik.rwth-aachen.de -W %h:%p 2> /dev/null; fi"
+                ForwardX11 yes
+                ForwardX11Trusted yes
 
-	Host rwthtunnel
-		Hostname = portal.physik.rwth-aachen.de
-		Compression = yes
-		User = <user>
-		ForwardX11 = yes
-	```
+        Host *
+                Port 22
+                StrictHostKeyChecking no
+                Compression no
+                Cipher blowfish-cbc
+   
+Additional steps:
+1. * `cd ~`
+   * `mkdir .ssh/keys`
+   * `cd .ssh/keys`
+   * `ssh-keygen -t rsa`
+   * name the file as in the config: `~/.ssh/keys/physik_rsa`
+2. * _ONLY FOR MAC_: `brew install ssh-copy-id` 
+   * copy public key to ssh target: `ssh-copy-id -i ~/.ssh/keys/physik_rsa physik`
+
+3. * connect to portal: `ssh physik`
+   * connect to machine: e.g.: `ssh lx3b87`
+
+This setup is way waster than the one above and does not require to enter your password all the time! 
+
 
 - ## LXPLUS@CERN
 	```
