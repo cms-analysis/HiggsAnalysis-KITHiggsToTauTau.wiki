@@ -36,6 +36,8 @@ It might be that this also works on your personal PC directly.
 
 Instructions taken from [KITHiggsAnalysisTWiki#AnalysisNotes](https://twiki.cern.ch/twiki/bin/view/CMS/KITHiggsAnalysisTWiki#AnalysisNotes)
 
+In order to upload a draft to iCMS, which is not connected to the SVN server, go to the [iCMS server](http://cms.cern.ch/iCMS/jsp/iCMS.jsp?mode=single&part=publications) and then left to `My Pending` and `Action on Analysis Notes` under `Submission`. Then in the right part select your AN and click on `Edit And Publish file` to upload a PDF file.
+
 ## General
 
 How to analyse LHC data - Using a physics analysis as an example: [presentation by Alex Nehrkorn](https://indico.cern.ch/event/712230/contributions/2925289/attachments/1612559/2563874/how_to_analyse_lhc_data.pdf)
