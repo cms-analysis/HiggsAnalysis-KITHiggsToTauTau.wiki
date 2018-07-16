@@ -73,7 +73,6 @@ higgsplot.py -f "demo/once_tree" \
 --function-display-result \
 --function-fit-parameter-names "a" "b" "c" "d" "e"
 ``` 
-* fix in webplot.py the creation of a index.html, if no plot is in the directory. Also if webplot.py is used stand alone no json configs are uploaded to the webpage. 
 * Fix the ignoring of bin susing log-scale for 3D histograms. Example:
 ```
 higgsplot.py -f "demo/kaon_tree" \
