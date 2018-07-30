@@ -63,6 +63,7 @@ git stash drop # drop changes without applying them locally
 ```bash
 git mergetool --tool meld
 (export PATH=/usr/bin/:$PATH && git mergetool --tool meld) # CMSSW version due to problems with meld
+(export PATH=/usr/bin/:$PATH && export LD_LIBRARY_PATH=/opt/ogs/lib/linux-x64 && git mergetool --tool meld) # In case of a problem of meld (like Seg. Fault.) try this! it has been seen to have this problem in CMSSW_9X releases.
 ```
 If a merge conflict appears during `git stash pop` you need to do
 ```bash
