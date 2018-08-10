@@ -139,9 +139,9 @@ This works without additional settings.
 1. `-b rwthtier2` for running on the Tier2.
 In this case, you need to specify the dcache output path, because the outputs cannot be written to the default argument of the `-w` parameter (which is a local path).
 
-1. If you use the rwthtier2 you have to need an up to date grid-control, what works is the testing branch git hash bb9b2a9.
+2. If you use the rwthtier2 you have to need an up to date grid-control, what works is the testing branch git hash bb9b2a9.
 2. you have to compile inside the singularity where you have setup kithiggs for sl6
-3. you have to submit your jobs outside the singularity on sl7, after setting up your cmssw for sl6 in sl7 with the command above
+2. you have to submit your jobs outside the singularity on sl7, after setting up your cmssw for sl6 in sl7 with the command above
  
  Then, if you want to write on the DESY dCache, you do:
 ```bash
