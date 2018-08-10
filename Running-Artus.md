@@ -139,15 +139,18 @@ This works without additional settings.
 1. `-b rwthtier2` for running on the Tier2.
 In this case, you need to specify the dcache output path, because the outputs cannot be written to the default argument of the `-w` parameter (which is a local path).
 
-If you use the rwthtier2
-1. first you have to need an up to date grid-control, what works is the testing branch git hash bb9b2a9.
-1. you have to compile inside the singularity where you have setup kithiggs for sl6
-1. you have to submit your jobs outside the singularity on sl7, after setting up your cmssw for sl6 in sl7 with the command above
- 
- Then, if you want to write on the DESY dCache, you do:
+Then, if you want to write on the DESY dCache, you do:
 ```bash
 HiggsToTauTauAnalysis.py <your-usual-arguments> -b rwthtier2 @Artus/Configuration/data/ArtusWrapperConfigs/desy_dcache.cfg
 ```
+If you use the rwthtier2 and submit from sl7 pc in aachen:
+1. first you have to need an up to date grid-control, what works is the testing branch git hash bb9b2a9.
+1. you have to compile inside the singularity where you have setup kithiggs for sl6
+1. you have to submit your jobs outside the singularity on sl7, after setting up your cmssw for sl6 in sl7 with the command above
+
+if difficulties ask in one of the mattermost chats
+
+
 It is recommended to use the DESY dCache rather than the RWTH dCache, because it works more reliable. For accessing dCache you need a valid grid proxy. Just appending `desy_dcache.cfg` works properly only if your CERN username is the same as your local one because of `$USER` in the path in [`desy_dcache.cfg`](https://github.com/artus-analysis/Artus/blob/master/Configuration/data/ArtusWrapperConfigs/desy_dcache.cfg#L2). If this is not the case, you can either create your special version of this file, or do the following:
 ```bash
 HiggsToTauTauAnalysis.py <your-usual-arguments> -b rwthtier2 -w srm://dcache-se-cms.desy.de:8443/srm/managerv2?SFN=/pnfs/desy.de/cms/tier2/store/user/<your-cern-user>/artus
