@@ -54,6 +54,9 @@ How to analyse LHC data - Using a physics analysis as an example: [presentation 
 
 1. [Tau ID Performance at CMS in Run II with the 2016 pp Dataset](http://cms.cern.ch/iCMS/analysisadmin/cadilines?line=TAU-16-003)
 
+## Higgs Combination / Combine Tool
+1. [Procedure for the LHC Higgs boson search combination in Summer 2011]
+(http://cdsweb.cern.ch/record/1379837/files/NOTE2011_005.pdf)
 ## SM H->tautau
 
 1. [Reconstruction of the Higgs mass in H→ττ Events by Dynamical Likelihood techniques](http://iopscience.iop.org/article/10.1088/1742-6596/513/2/022035/pdf) (Svfit)
