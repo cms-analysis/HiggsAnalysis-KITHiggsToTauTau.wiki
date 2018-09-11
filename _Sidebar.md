@@ -36,5 +36,6 @@
 - [Tau ES measurement](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/wiki/Tau-ES-measurement)
 - [SM Higgs to Tau Tau Analysis](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/wiki/SM-Higgs-to-Tau-Tau-Analysis)
 - [MSSM Higgs to Tau Tau Analysis](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/wiki/MSSM-Higgs-to-Tau-Tau-Analysis)
+- [CP and Polarisation Analysis](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/wiki/CP-and-Polarisation-Analysis)
 - [Lepton Flavour Violation](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/wiki/Lepton-Flavour-Violation)
 - [TODOs (cleaning up and more](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/wiki/TODOs))
