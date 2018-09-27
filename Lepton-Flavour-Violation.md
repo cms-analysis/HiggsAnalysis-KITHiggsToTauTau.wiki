@@ -5,7 +5,7 @@
 
 **Analysis Details**
 
-##Plotting
+## Plotting
 Example of plotting script execution
 
 `python HiggsAnalysis/KITHiggsToTauTau/scripts/FlavioPlots.py --channel em --parameter m_vis --data Blinded --weight "pt_1>50"`
