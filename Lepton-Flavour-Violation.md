@@ -5,6 +5,8 @@
 
 **Analysis Details**
 
-My favourite flavour for ice cream is lepton flavour.
+Example of plotting script execution
+
+`python HiggsAnalysis/KITHiggsToTauTau/scripts/FlavioPlots.py --channel em --parameter m_vis --data Blinded --weight "pt_1>50"`
 
 
