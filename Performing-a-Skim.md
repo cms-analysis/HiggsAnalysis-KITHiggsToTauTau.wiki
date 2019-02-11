@@ -297,7 +297,7 @@ You are warned, that the globalTag already exists and will be overwritten and th
 
 ## Example 2
 ```bash
-python Kappa/Skimming/scripts/DatasetManager.py -i datasets.json --query '{"scenario" : "PUMoriond17", "process" : "WJetsToLNu"}' --print --printkeys "dbs,globalTag,xsec"
+python Kappa/Skimming/scripts/DatasetManager.py -i datasets.json --query '{"scenario" : "PUMoriond17", "process" : "WJetsToLNu"}' --print --printkeys "dbs" "globalTag" "xsec"
 ```
 In this example the inclusive W + Jets datasets with the Moriond17 pile-up scenario are queried and for these datasets, the DAS name, the global Tag and the cross-section are printed out. The output reads similarly to:
 
