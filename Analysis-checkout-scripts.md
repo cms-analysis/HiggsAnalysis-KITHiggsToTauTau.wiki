@@ -4,9 +4,15 @@ Checkout the recommended version of CMSSW and all packages that are needed for c
 
 It is recommended to first create a suitable directory and change to this directory before you checkout CMSSW in this directory. This should be a place where you can collect more versions for future versions of the analysis.
 
-## Get the checkout script and source it 
+## Get the checkout script and source it
+For 2016
 ```bash
 wget https://raw.githubusercontent.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/master/scripts/checkout_packages.sh
+source checkout_packages.sh
+```
+For 2017
+```bash
+wget https://raw.githubusercontent.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/dictchanges_CMSSW94/scripts/checkout_packages.sh
 source checkout_packages.sh
 ```
 [This recipe](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/blob/master/scripts/checkout_packages.sh) exits and logs out from the current shell if an error occurs. If this is not wanted, remove [this line](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/blob/master/scripts/checkout_packages.sh#L2).
