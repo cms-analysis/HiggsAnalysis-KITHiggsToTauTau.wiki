@@ -1,4 +1,6 @@
-# Running Artus
+# Running Artus 
+<details><summary>2016: click me!</summary>
+<p>
 
 - Nominal Pipelines
 	- RWTH
@@ -122,7 +124,17 @@
 	-i HiggsAnalysis/KITHiggsToTauTau/data/Samples/XROOTD_collection_SM_Run2Analysis_Summer16_DYandEWKZonly.txt \
 	-n Run2CPStudies_tauEleFakeES_tauMuFakeES_Summer16_DYandEWKZonly  \
 	-b naf	--files-per-job 2 --copy-remote-files
-	```	 	
+	```
+
+</p>
+</details>
+
+<details><summary>2017: click me!</summary>
+<p>
+
+</p>
+</details>
+
 # Testing the CP initial state analysis
 
 ## Producing control plots
