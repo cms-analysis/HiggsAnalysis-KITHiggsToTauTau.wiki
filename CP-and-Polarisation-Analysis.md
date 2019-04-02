@@ -276,7 +276,7 @@ LO: madgraph, NLO: amcatnlo. Currently only NLO samples exist.
 # Embedded samples for Z->tautau: 
 * ```dasgoclient -query "dataset=/EmbeddingRun2016*/*FinalState*/USER"```
 * ```DatasetManager.py --nicks .*Embedding2016.*FinalState.*  --print --printkeys dbs```
-
+* ```DatasetManager.py --nicks .*Embedding2017.*FinalState.*v2.*  --print --printkeys dbs```
 
 
 ## Talks and Updates
@@ -288,7 +288,7 @@ https://indico.cern.ch/event/719571/contributions/2992880/attachments/1643267/26
 
 
 ## Miscellaneous
-- Embedded samples: https://twiki.cern.ch/twiki/bin/viewauth/CMS/TauTauEmbeddingSamples2016
+- Tau tau embedding twikis: [2016](https://twiki.cern.ch/twiki/bin/viewauth/CMS/TauTauEmbeddingSamples2016), [2017](https://twiki.cern.ch/twiki/bin/viewauth/CMS/TauTauEmbeddingSamples2017)
 - Cross section uncertainties 2016:  
 https://twiki.cern.ch/twiki/bin/viewauth/CMS/StandardModelCrossSectionsat13TeV
 https://indico.cern.ch/event/515350/contributions/1194776/attachments/1257261/1856581/HttNuisanceParamUpdate_2016Apr13.pdf
