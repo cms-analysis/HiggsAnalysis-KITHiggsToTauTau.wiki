@@ -65,9 +65,15 @@ makePlots_syncPlots.py [--event-matching] [-h]
 		[--event-matching]; \
 	done
 	```
-## Extraction of N-tuple for comparison with outher groups
+## Extraction of N-tuple for comparison with other groups
 e.g. using [shrink](https://github.com/artus-analysis/Artus/blob/master/Utility/bin/shrink.C), producing always an output called "slimmed.root"
 ```bash
 shrink output.root "1" mt/ntuple
 ```
 rename slimmed.root to the required name.
+
+## Finding Run/Lumi/Event numbers of events in eventmatching.root
+
+```
+higgsplot.py -i plots/sync_plots/eventmatching.root -f common1 --friend-files plots/sync_plots/eventmatching.root --friend-folders common2 --friend-aliases common2 --scan run:lumi:event:common2.run:common2.lumi:common2.event:gen_match_1:common2.gen_match_1:gen_match_2:common2.gen_match_2 -w "gen_match_1!=common2.gen_match_1"
+```
