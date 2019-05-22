@@ -1,3 +1,5 @@
 # Variable Definitions:
 
-- Reference point: 
+- Primary vertex:
+- Reference point:
+- Helix parameters:
