@@ -181,22 +181,22 @@ It is recommended, that everybody uses the same directory structure in order to 
 #### Singularity need to submit jobs from SL7 desktops to SL6 nodes.
 
 1. In SL7 do
-```bash
-cd $CMSSW_BASE/src
-scram b clean
-```
+    ```bash
+    cd $CMSSW_BASE/src
+    scram b clean
+    ```
 
 1. Start Singularity
-```bash
-singularity shell /cvmfs/singularity.opensciencegrid.org/bbockelm/cms\:rhel6
-```
+    ```bash
+    singularity shell /cvmfs/singularity.opensciencegrid.org/bbockelm/cms\:rhel6
+    ```
 
 1. In Singularity do
-```bash
-cd $CMSSW_BASE/src
-scram b clean # to increase your luck
-scram b [-j 8]
-```
+    ```bash
+    cd $CMSSW_BASE/src
+    scram b clean # to increase your luck
+    scram b [-j 8]
+    ```
 
 1. Make sure a small interactive test run of Artus works in Singularity.
 
