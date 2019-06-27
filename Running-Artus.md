@@ -178,6 +178,30 @@ setfacl -m g:inst3b:rx /net/scratch_cms3b/<your user name>
 Do not forget to set access rights also in the folder above your $ARTUS_WORK_BASE if it is a personal folder, too.
 It is recommended, that everybody uses the same directory structure in order to ease sharing of Artus outputs.
 
+#### Singularity need to submit jobs from SL7 desktops to SL6 nodes.
+
+1. In SL7 do
+```bash
+cd $CMSSW_BASE/src
+scram b clean
+```
+
+1. Start Singularity
+```bash
+singularity shell /cvmfs/singularity.opensciencegrid.org/bbockelm/cms\:rhel6
+```
+
+1. In Singularity do
+```bash
+cd $CMSSW_BASE/src
+scram b clean # to increase your luck
+scram b [-j 8]
+```
+
+1. Make sure a small interactive test run of Artus works in Singularity.
+
+1. Leave Singularity and submit jobs with GC on SL7
+
 # Trouble-shooting
 
 ## General hints
