@@ -7,6 +7,8 @@
 - *Avoid "lyric" or "bloomy" language*. You write a clear scientific document and not a novel. Avoid every formulation, that only blows up the text but does not support its clearness.
 - *Introduce and explain every symbol in formulae* and do not vary symbols for the same things throughout the thesis.
 - *Avoid CMS slang* (e.g. "statistics" when you talk about statistical precision or sizes of datasets)
+- *Prefer passive forms* instead of e.g. "I/we do ..." or "a figure/table shows ..."
+- *Get causalities right* (also in the right order). E.g. in "thing A is like that because of reason B" the reason for A must really be B and not vice versa (or without clear dependency). You can avoid troubles with that by writing less sentences containing "because", "since" or "therefore".
 - [CMS Guidelines for Authors](https://twiki.cern.ch/twiki/bin/viewauth/CMS/Internal/PubGuidelines)
 
 ### Physics
