@@ -1,3 +1,7 @@
+## Writing Theses -- some easy rules to improve the quality of the text
+
+
+
 ## Analysis Notes
 
 Analysis notes (ANs) can be surveyed and uploaded on the [iCMS server](http://cms.cern.ch/iCMS/jsp/iCMS.jsp?mode=single&block=publications). To survey ANs check the left box `View CMS notes`. To upload a new AN do the following:
