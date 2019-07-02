@@ -1,5 +1,13 @@
-## Writing Theses -- some easy rules to improve the quality of the text
+## Writing Theses - some easy rules to improve the quality of the text
 
+### Language
+
+- **Introduce every** technical/physics/statistical/scientific/... **term once** and stick to this meaning throughout the entire thesis
+- **Avoid synonyms**: Use one, introduced term for once certain thing and repeat this term everywhere you want to talk about the same thing. Synonyms just confuse the reader, who might expect a subtle detail to be changed if the term is varied. 
+
+### Physics
+
+### Technical aspects
 
 
 ## Analysis Notes
