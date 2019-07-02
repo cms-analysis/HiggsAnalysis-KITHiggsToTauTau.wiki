@@ -10,10 +10,12 @@
 
 - **Describe and evaluate your results**. Do not leave the interpretation of results (formulae, figures, tables, ...) to the reader but show your understanding and expertise.
 - **Describe and evaluate figures** (and tables with results) **in their captions** to simplify a quick look over a large text (even professors do not read theses completely).
+- Get inspiration from previous theses in the same field regarding introductory chapters.
 
 ### Technical aspects
 
 - **Do not re-invent the wheel.** Use common styles for citations, references, ... 
+- Ask the colleague of choice for a Latex template.
 
 
 ## Analysis Notes
