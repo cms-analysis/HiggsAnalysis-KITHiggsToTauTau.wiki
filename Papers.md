@@ -12,7 +12,8 @@
 ### Physics
 
 - *Write understandable for colleagues that are on the level you where at the beginning of the time working on your thesis.*
-- It helps to start with inserting the result plots and their captions in order to structure the result of the text to support the message you want to transfer with your results. 
+- It helps to **start with inserting the result plots and their captions** in order to structure the result of the text to support the message you want to transfer with your results.
+- *Write intruction and conclusion chapters at last*, when it is absolutely clear, what you want to communicate. Put the most efforts in these chapters, which are always read. 
 - *Describe and evaluate your results*. Do not leave the interpretation of results (formulae, figures, tables, ...) to the reader but show your understanding and expertise.
 - *Describe and evaluate figures* (and tables with results) *in their captions* to simplify a quick look over a large text (even professors do not read theses completely).
 - Get inspiration from previous theses in the same field regarding introductory chapters.
