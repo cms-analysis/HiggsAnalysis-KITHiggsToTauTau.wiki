@@ -2,19 +2,23 @@
 
 ### Language
 
-- **Introduce every** technical/physics/statistical/scientific/... **term once** and stick to this meaning throughout the entire thesis
-- **Avoid synonyms**: Use one, introduced term for once certain thing and repeat this term everywhere you want to talk about the same thing. Synonyms just confuse the reader, who might expect a subtle detail to be changed if the term is varied.
-- **Introduce and explain every symbol in formulae** and do not vary symbols for the same things throughout the thesis.
+- *Introduce every* technical/physics/statistical/scientific/... *term once* and stick to this meaning throughout the entire thesis
+- *Avoid synonyms*: Use one, introduced term for once certain thing and repeat this term everywhere you want to talk about the same thing. Synonyms just confuse the reader, who might expect a subtle detail to be changed if the term is varied.
+- *Avoid "lyric" or "bloomy" language*. You write a clear scientific document and not a novel. Avoid every formulation, that only blows up the text but does not support its clearness.
+- *Introduce and explain every symbol in formulae* and do not vary symbols for the same things throughout the thesis.
+- *Avoid CMS slang* (e.g. "statistics" when you talk about statistical precision or sizes of datasets)
+- [CMS Guidelines for Authors](https://twiki.cern.ch/twiki/bin/viewauth/CMS/Internal/PubGuidelines)
 
 ### Physics
 
-- **Describe and evaluate your results**. Do not leave the interpretation of results (formulae, figures, tables, ...) to the reader but show your understanding and expertise.
-- **Describe and evaluate figures** (and tables with results) **in their captions** to simplify a quick look over a large text (even professors do not read theses completely).
+- *Write understandable for colleagues that are on the level you where at the beginning of the time working on your thesis.*
+- *Describe and evaluate your results*. Do not leave the interpretation of results (formulae, figures, tables, ...) to the reader but show your understanding and expertise.
+- *Describe and evaluate figures* (and tables with results) *in their captions* to simplify a quick look over a large text (even professors do not read theses completely).
 - Get inspiration from previous theses in the same field regarding introductory chapters.
 
 ### Technical aspects
 
-- **Do not re-invent the wheel.** Use common styles for citations, references, ... 
+- *Do not re-invent the wheel.* Use common styles for citations, references, ... 
 - Ask the colleague of choice for a Latex template.
 
 
