@@ -9,7 +9,7 @@
 - *Avoid CMS slang* (e.g. "statistics" when you talk about statistical precision or sizes of datasets)
 - *Prefer passive forms* instead of e.g. "I/we do ..." or "a figure/table shows ..."
 - *Get causalities right* (also in the right order). E.g. in "thing A is like that because of reason B" the reason for A must really be B and not vice versa (or without clear dependency). You can avoid troubles with that by writing less sentences containing "because", "since" or "therefore".
-- *Prefer positive over negative formulations.* E.g. write "multiple approaches leading to the same results prove the robustness of the results" instead of "... show that the results are not wrong."
+- *Everything can be formulated positively.* E.g. write "multiple approaches leading to the same results prove the robustness of the results" instead of "... show that the results are not wrong."
 - [CMS Guidelines for Authors](https://twiki.cern.ch/twiki/bin/viewauth/CMS/Internal/PubGuidelines)
 
 ### Physics
