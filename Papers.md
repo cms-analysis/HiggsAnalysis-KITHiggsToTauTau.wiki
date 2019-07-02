@@ -3,11 +3,17 @@
 ### Language
 
 - **Introduce every** technical/physics/statistical/scientific/... **term once** and stick to this meaning throughout the entire thesis
-- **Avoid synonyms**: Use one, introduced term for once certain thing and repeat this term everywhere you want to talk about the same thing. Synonyms just confuse the reader, who might expect a subtle detail to be changed if the term is varied. 
+- **Avoid synonyms**: Use one, introduced term for once certain thing and repeat this term everywhere you want to talk about the same thing. Synonyms just confuse the reader, who might expect a subtle detail to be changed if the term is varied.
+- **Introduce and explain every symbol in formulae** and do not vary symbols for the same things throughout the thesis.
 
 ### Physics
 
+- **Describe and evaluate your results**. Do not leave the interpretation of results (formulae, figures, tables, ...) to the reader but show your understanding and expertise.
+- **Describe and evaluate figures** (and tables with results) **in their captions** to simplify a quick look over a large text (even professors do not read theses completely).
+
 ### Technical aspects
+
+- **Do not re-invent the wheel.** Use common styles for citations, references, ... 
 
 
 ## Analysis Notes
