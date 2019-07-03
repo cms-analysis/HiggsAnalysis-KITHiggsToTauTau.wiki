@@ -25,6 +25,7 @@
 
 - *Do not re-invent the wheel.* Use common styles for citations, references, ... 
 - Ask the colleague of choice for a Latex template.
+- Use latex commands for frequently used words like Standard Model, such that it is persistent. It is the easiest way to have standard model always with capital.
 
 
 ## Analysis Notes
