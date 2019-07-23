@@ -1,4 +1,4 @@
-**This tutorial/documentation is superseded by [https://github.com/artus-analysis/Artus/wiki/HarryPlotter-Overview](Artus/wiki/HarryPlotter-Overview).**
+**This tutorial/documentation is superseded by (https://github.com/artus-analysis/Artus/wiki/HarryPlotter-Overview)[Artus/wiki/HarryPlotter-Overview].**
 
 This tutorial uses the outputs of the synchonisation analysis as described in [Running Artus](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/wiki/Running-Artus). The ROOT output file is denoted by `output.root`. It can be the output of an individual run, the one of an individual job or the merged output file.
 
