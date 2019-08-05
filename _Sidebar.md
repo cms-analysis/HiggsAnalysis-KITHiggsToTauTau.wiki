@@ -27,7 +27,7 @@
 - [Python](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/wiki/Python)
 - [CMSSW](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/wiki/CMSSW)
 - [Batch Systems and the Grid](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/wiki/Batch-Systems-and-the-Grid)
-- [Combine](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/wiki/Combine)
+- [Combine and Statistics](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/wiki/Combine-and-Statistics)
 - [Arrangements for the new sample set](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/wiki/Arrangements-for-the-new-sample-set)
 # Analyses
 
