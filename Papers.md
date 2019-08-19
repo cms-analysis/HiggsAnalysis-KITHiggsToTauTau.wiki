@@ -33,7 +33,7 @@
 - *Every result, text, number, plot, sketch, work, ... must be clearly cited, that is taken over from others.*
 - Citations for theoretical/statistical introductions: common text books
 - Citations for CMS chapters: technical design reports
-- Try to put only personal results (plots, numbers) in your main analysis chapters. Re-do plots (adapted to your needs) from group members/colleagues if necessary
+- Try to put only personal results (plots, numbers) in your main analysis chapters. Re-do plots (adapted to your needs) from group members/colleagues if necessary.
 
 ## Analysis Notes
 
