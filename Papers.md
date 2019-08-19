@@ -28,6 +28,13 @@
 - Use latex commands for frequently used words like Standard Model, such that it is persistent. It is the easiest way to have standard model always with capital.
 
 
+### Good scientific practice
+
+- *Every result, text, number, plot, sketch, work, ... must be clearly cited, that is taken over from others*
+- Citations for theoretical/statistical introductions: common text books
+- Citations for CMS chapters: technical design reports
+- Try to put only personal results (plots, numbers) in your main analysis chapters (re-do plots from group members/colleagues if necessary)
+
 ## Analysis Notes
 
 Analysis notes (ANs) can be surveyed and uploaded on the [iCMS server](http://cms.cern.ch/iCMS/jsp/iCMS.jsp?mode=single&block=publications). To survey ANs check the left box `View CMS notes`. To upload a new AN do the following:
