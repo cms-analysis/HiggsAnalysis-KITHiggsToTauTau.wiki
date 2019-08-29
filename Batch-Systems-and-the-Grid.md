@@ -11,9 +11,12 @@ Then you run it just by calling the executable `go.py`.
 
 You can check that `go.py` is in the `$PATH` with `which go.py`.
 
-
-
 - [Error Codes](https://ekptrac.physik.uni-karlsruhe.de/trac/grid-control/wiki/ErrorCodes)
+
+# CRAB
+
+- Twiki: [CRAB3ConfigurationFile](https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3ConfigurationFile)
+- Twiki: [CRAB3FAQ](https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3FAQ)
 
 # GFAL Tools
 Since data on dcache is at most mounted read-only, one needs special tools to do so. Available are srm-tools, lcg tools and gfal-tools. Only the latter one support recursive commands
