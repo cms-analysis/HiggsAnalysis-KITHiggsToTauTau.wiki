@@ -2,6 +2,7 @@
 
 - http://cms-analysis.github.io/CombineHarvester
 - https://cms-hcomb.gitbooks.io/combine/content
+- https://cms-analysis.github.io/HiggsAnalysis-CombinedLimit/
 
 ### Code
 
