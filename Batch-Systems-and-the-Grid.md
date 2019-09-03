@@ -15,8 +15,9 @@ You can check that `go.py` is in the `$PATH` with `which go.py`.
 
 # CRAB
 
-- Twiki: [CRAB3ConfigurationFile](https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3ConfigurationFile)
-- Twiki: [CRAB3FAQ](https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3FAQ)
+- [CRAB3ConfigurationFile](https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3ConfigurationFile)
+- [CRAB3FAQ](https://twiki.cern.ch/twiki/bin/view/CMSPublic/CRAB3FAQ)
+- [JobExitCodes](https://twiki.cern.ch/twiki/bin/view/CMSPublic/JobExitCodes)
 
 # GFAL Tools
 Since data on dcache is at most mounted read-only, one needs special tools to do so. Available are srm-tools, lcg tools and gfal-tools. Only the latter one support recursive commands
