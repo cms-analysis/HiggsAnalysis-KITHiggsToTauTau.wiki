@@ -10,7 +10,7 @@ The following code fragments are meant as examples. All scripts offer meaningful
 - Find Kappa skim containing certain events: [`findKappaFiles.py -h`](https://github.com/artus-analysis/Artus/blob/master/KappaAnalysis/scripts/findKappaFiles.py)
 - Remove empty fileslists: [deleteEmptyFilelists.sh](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/blob/Kappa_2_1/scripts/deleteEmptyFilelists.sh)
 
-- Inspect triggers in Kappa files: `HiggsToTauTauAnalysis.py --use-json -c HiggsAnalysis/KITHiggsToTauTau/data/ArtusConfigs/HltFilterCheck.json -i ... [-f ... -e ...]`
+- Inspect triggers in Kappa files: ```HiggsToTauTauAnalysis.py --use-json -c HiggsAnalysis/KITHiggsToTauTau/data/ArtusConfigs/HltFilterCheck.json -i ... [-f ... -e ...]```
 
 ### General ROOT file helpers
 
