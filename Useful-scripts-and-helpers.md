@@ -11,9 +11,9 @@ The following code fragments are meant as examples. All scripts offer meaningful
 - Remove empty fileslists: [deleteEmptyFilelists.sh](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/blob/Kappa_2_1/scripts/deleteEmptyFilelists.sh)
 
 - Inspect triggers in Kappa files:
-```bash
-HiggsToTauTauAnalysis.py --use-json -c HiggsAnalysis/KITHiggsToTauTau/data/ArtusConfigs/HltFilterCheck.json -i ... [-f ... -e ...]
-```
+    ```bash
+    HiggsToTauTauAnalysis.py --use-json -c HiggsAnalysis/KITHiggsToTauTau/data/ArtusConfigs/HltFilterCheck.json -i ... [-f ... -e ...]
+    ```
 
 ### General ROOT file helpers
 
