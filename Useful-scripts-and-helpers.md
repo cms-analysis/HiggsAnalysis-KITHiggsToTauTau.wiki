@@ -12,7 +12,7 @@ The following code fragments are meant as examples. All scripts offer meaningful
 
 - Inspect triggers in Kappa files:
     ```bash
-    HiggsToTauTauAnalysis.py --use-json -c HiggsAnalysis/KITHiggsToTauTau/data/ArtusConfigs/HltFilterCheck.json -i ... [-f ... -e ...]
+    HiggsToTauTauAnalysis.py --use-json -c [HiggsAnalysis/KITHiggsToTauTau/data/ArtusConfigs/HltFilterCheck.json](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/blob/master/data/ArtusConfigs/HltFilterCheck.json#L34-L36) -i ... [-f ... -e ...]
     ```
 
 ### General ROOT file helpers
