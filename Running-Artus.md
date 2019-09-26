@@ -144,7 +144,6 @@ Then, if you want to write on the DESY dCache, you do:
 HiggsToTauTauAnalysis.py <your-usual-arguments> -b rwthtier2 @Artus/Configuration/data/ArtusWrapperConfigs/desy_dcache.cfg
 ```
 If you use the rwthtier2 and submit from sl7 pc in aachen:
-1. first you have to need an up to date grid-control, what works is the testing branch git hash bb9b2a9.
 1. you have to compile inside the singularity where you have setup kithiggs for sl6
 1. you have to submit your jobs outside the singularity on sl7, after setting up your cmssw for sl6 in sl7 with the command above
 
