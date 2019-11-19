@@ -6,25 +6,10 @@ It is recommended to first create a suitable directory and change to this direct
 
 In some cases the checkout script fails, when it is called for the first time. Then just call it once again. Choose the defauls provided when you are asked for input.
 
-## CMSSW_7_6_3
-
-```bash
-wget https://raw.githubusercontent.com/KappaAnalysis/Kappa/master/Skimming/scripts/checkoutCmssw76xPackagesForSkimming.sh
-source checkoutCmssw76xPackagesForSkimming.sh
+## CMSSW_10_2_X
 ```
-
-
-## CMSSW_8_X_Y
-
-```bash
-wget https://raw.githubusercontent.com/KappaAnalysis/Kappa/master/Skimming/scripts/checkoutCmssw80xPackagesForSkimming.sh
-source checkoutCmssw80xPackagesForSkimming.sh
-```
-
-## CMSSW_9_2_X
-```bash
-wget https://raw.githubusercontent.com/KappaAnalysis/Kappa/master/Skimming/scripts/checkoutCmssw92xPackagesForSkimming.sh
-source checkoutCmssw92xPackagesForSkimming.sh -b dictchanges
+wget https://raw.githubusercontent.com/KappaAnalysis/Kappa/dictchanges_CMSSW102X/Skimming/scripts/checkoutCmssw102xPackagesForSkimming.sh
+source checkoutCmssw102xPackagesForSkimming.sh -b dictchanges_CMSSW102X
 ```
 
 ## CMSSW_9_4_X
@@ -33,10 +18,24 @@ wget https://raw.githubusercontent.com/KappaAnalysis/Kappa/dictchanges_CMSSW94X/
 source checkoutCmssw94xPackagesForSkimming.sh -b dictchanges_CMSSW94X
 ```
 
-## CMSSW_10_2_X
+## CMSSW_9_2_X
+```bash
+wget https://raw.githubusercontent.com/KappaAnalysis/Kappa/master/Skimming/scripts/checkoutCmssw92xPackagesForSkimming.sh
+source checkoutCmssw92xPackagesForSkimming.sh -b dictchanges
 ```
-wget https://raw.githubusercontent.com/KappaAnalysis/Kappa/dictchanges_CMSSW102X/Skimming/scripts/checkoutCmssw102xPackagesForSkimming.sh
-source checkoutCmssw102xPackagesForSkimming.sh -b dictchanges_CMSSW102X
+
+## CMSSW_8_X_Y
+
+```bash
+wget https://raw.githubusercontent.com/KappaAnalysis/Kappa/master/Skimming/scripts/checkoutCmssw80xPackagesForSkimming.sh
+source checkoutCmssw80xPackagesForSkimming.sh
+```
+
+## CMSSW_7_6_3
+
+```bash
+wget https://raw.githubusercontent.com/KappaAnalysis/Kappa/master/Skimming/scripts/checkoutCmssw76xPackagesForSkimming.sh
+source checkoutCmssw76xPackagesForSkimming.sh
 ```
 
 # ATTENTION!
