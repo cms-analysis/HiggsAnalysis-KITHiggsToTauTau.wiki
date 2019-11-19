@@ -7,18 +7,21 @@ It is recommended to first create a suitable directory and change to this direct
 In some cases the checkout script fails, when it is called for the first time. Then just call it once again. Choose the defauls provided when you are asked for input.
 
 ## CMSSW_10_2_X
-```
+
+```bash
 wget https://raw.githubusercontent.com/KappaAnalysis/Kappa/dictchanges_CMSSW102X/Skimming/scripts/checkoutCmssw102xPackagesForSkimming.sh
 source checkoutCmssw102xPackagesForSkimming.sh -b dictchanges_CMSSW102X
 ```
 
 ## CMSSW_9_4_X
-```
+
+```bash
 wget https://raw.githubusercontent.com/KappaAnalysis/Kappa/dictchanges_CMSSW94X/Skimming/scripts/checkoutCmssw94xPackagesForSkimming.sh
 source checkoutCmssw94xPackagesForSkimming.sh -b dictchanges_CMSSW94X
 ```
 
 ## CMSSW_9_2_X
+
 ```bash
 wget https://raw.githubusercontent.com/KappaAnalysis/Kappa/master/Skimming/scripts/checkoutCmssw92xPackagesForSkimming.sh
 source checkoutCmssw92xPackagesForSkimming.sh -b dictchanges
