@@ -33,6 +33,12 @@ wget https://raw.githubusercontent.com/KappaAnalysis/Kappa/dictchanges_CMSSW94X/
 source checkoutCmssw94xPackagesForSkimming.sh -b dictchanges_CMSSW94X
 ```
 
+## CMSSW_10_2_X
+```
+wget https://raw.githubusercontent.com/KappaAnalysis/Kappa/dictchanges_CMSSW102X/Skimming/scripts/checkoutCmssw102xPackagesForSkimming.sh
+source checkoutCmssw102xPackagesForSkimming.sh -b dictchanges_CMSSW102X
+```
+
 # ATTENTION!
 if one would like to checkout not the master but any other branch of Kappa one has to add the -b option. Plain replacement of master->\<branchname\> in the link will not work.
 ### Example
