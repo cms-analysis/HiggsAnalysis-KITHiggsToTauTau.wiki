@@ -5,9 +5,11 @@ Checkout the recommended version of CMSSW and all packages that are needed for c
 It is recommended to first create a suitable directory and change to this directory before you checkout CMSSW in this directory. This should be a place where you can collect more versions for future versions of the analysis.
 
 ## Get the checkout script and source it
+Since switching CMSSW 102X, the analysis set up has to checked out inside a singularity shell, otherwise it will not work on our T2 (this might change with the upgrade of the T2 nodes from SLC 6 to 7).
 For 2017 (+ 2016 and 2018 in the future) (on the `dictchanges_CMSSW102` branch):
 ```bash
 wget https://raw.githubusercontent.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/dictchanges_CMSSW102/scripts/checkout_packages.sh
+singularity shell /cvmfs/singularity.opensciencegrid.org/bbockelm/cms\:rhel6
 source checkout_packages.sh
 ```
 For 2016:
