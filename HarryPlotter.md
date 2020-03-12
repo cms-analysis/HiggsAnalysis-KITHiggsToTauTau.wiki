@@ -7,7 +7,7 @@ This tutorial uses the outputs of the synchonisation analysis as described in [R
 HarryPlotter is part of the Artus repository. To only check out HarryPlotter, do the following:
 
 ```bash
-git clone git@github.com:artus-analysis/Artus.git -n
+git clone --branch dictchanges_CMSSW102 git@github.com:artus-analysis/Artus.git -n
 cd Artus
 git remote add -f Artus git@github.com:artus-analysis/Artus.git
 git config core.sparsecheckout true
