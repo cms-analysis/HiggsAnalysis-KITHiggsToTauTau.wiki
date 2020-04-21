@@ -1,4 +1,5 @@
-# Running Artus 
+# Running Artus
+Outdated.
 <details><summary>2016: click me!</summary>
 <p>
 
@@ -134,6 +135,11 @@
 
 </p>
 </details>
+
+# Testing the CP final state analysis
+## Running combine and producing likelihood scans
+
+
 
 # Testing the CP initial state analysis
 
