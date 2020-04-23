@@ -138,7 +138,10 @@ Outdated.
 
 # Testing the CP final state analysis
 ## Running combine and producing likelihood scans
-
+Run the datacard script and produce datacards, workspace and a likelihoodscan without shape uncertainties (current inputs do not include all shape uncertainties yet).
+```
+./HiggsAnalysis/KITHiggsToTauTau/scripts/makePlots_datacardsCPFinalState.py -i /net/scratch_cms3b/zotz/artus/2020-02-25_LEGACY_2017_ET_TT_NOMINAL_NOPUJETID_NewEmbTriggerSFs_COMB/merged/ -c mt --use-asimov-dataset --use-shape-only --no-shape-uncs --cp-study final --era 2017 --emb --get-official-dc -x recoPhiStarCPCombMergedHelrPVBS --output-suffix CPTestNew2 -n 6 -a " --y-log" --steps inputs datacards t2w likelihoodscan
+```
 
 
 # Testing the CP initial state analysis
