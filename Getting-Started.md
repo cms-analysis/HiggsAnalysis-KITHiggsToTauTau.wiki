@@ -3,8 +3,7 @@
 Ask for/request/create account in the following order:
 
 1. EKP account: ask EKP admins. The [EKP Twiki](http://www-ekp.physik.uni-karlsruhe.de/twiki/bin/view/Main/WebHome) provides useful information about many many topics new students are confronted with in their first days at the EKP (ask colleagues for common username/password).  
-1. [CERN registration](http://www-ekp.physik.uni-karlsruhe.de/twiki/bin/view/EkpCms/FirstCERNVisit) or
-   CERN official [webpage](http://usersoffice.web.cern.ch/new-registration)  
+1. CERN registration official [webpage](http://usersoffice.web.cern.ch/new-registration). Alternatively, check [CMS twiki](https://twiki.cern.ch/twiki/bin/view/CMSPublic/WorkBookGetAccount)
 1. [Grid certificate](http://www-ekp.physik.uni-karlsruhe.de/twiki/bin/view/EkpCms/GridCert) or 
    GridKa [webpage](https://gridka-ca.kit.edu/)  
 1. [NAF@DESY account](http://www-ekp.physik.uni-karlsruhe.de/twiki/bin/view/EkpCms/NAFatDESY) or 
