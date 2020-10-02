@@ -139,6 +139,9 @@ This works without additional settings.
 1. `-b rwthtier2` for running on the Tier2.
 In this case, you need to specify the dcache output path, because the outputs cannot be written to the default argument of the `-w` parameter (which is a local path).
 
+1. `-b rwthtier2condor` for running on the upgraded Tier2 SL7 machines using HTCondor setup (since Sep 2020).
+In this case, you need to specify the dcache output path, because the outputs cannot be written to the default argument of the `-w` parameter (which is a local path). For RWTH dCache, please use [`@Artus/Configuration/data/ArtusWrapperConfigs/rwth_dcache.cfg`](https://github.com/artus-analysis/Artus/blob/dictchanges_CMSSW102/Configuration/data/ArtusWrapperConfigs/rwth_dcache.cfg).
+
 Then, if you want to write on the DESY dCache, you do:
 ```bash
 HiggsToTauTauAnalysis.py <your-usual-arguments> -b rwthtier2 @Artus/Configuration/data/ArtusWrapperConfigs/desy_dcache.cfg
