@@ -2,9 +2,9 @@
 
 Checkout the recommended version of CMSSW and all packages that are needed for compiling and executing the skim.
 
-It is recommended to first create a suitable directory and change to this directory before you checkout CMSSW in this directory. This should be a place where you can collect more versions for furture skims.
+It is recommended to first create a suitable directory and change to this directory before you checkout CMSSW in this directory. This should be a place where you can collect more versions for future skims.
 
-In some cases the checkout script fails, when it is called for the first time. Then just call it once again. Choose the defauls provided when you are asked for input.
+In some cases the checkout script fails, when it is called for the first time. Then just call it once again. Choose the defaults provided when you are asked for input.
 
 ## CMSSW_10_2_X
 
