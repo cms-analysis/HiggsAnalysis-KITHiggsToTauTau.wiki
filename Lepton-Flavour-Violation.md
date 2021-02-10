@@ -45,3 +45,11 @@ Plot pre/post fit plots
 
 `python HiggsAnalysis/KITHiggsToTauTau/scripts/FlavioPrePostPlots.py --channel em`
 
+# DNN Analysis
+
+To be explained here.
+
+
+Statistical analysis analogous to statistical analysis with BDT. Caution: DNN Analysis for now only implemented for the mt-channel. Any other channel will raise errors in the statistical analysis.
+
+
