@@ -46,10 +46,30 @@ Plot pre/post fit plots
 `python HiggsAnalysis/KITHiggsToTauTau/scripts/FlavioPrePostPlots.py --channel em`
 
 # DNN Analysis
+Disclaimer: The current setup used montecarlo samples from 2017 including the deeptauID. The signal samples were locally produced. For now, the analysis is only implemented for the Z -> mu tau channel.
 
-To be explained here.
+For this analysis the signal and background ntuples already need to have been created. Also a json file from the `makePlots_controlPlots.py` needs to be created in order to use the weights and cuts from this file.
 
+1.: Preprocessing (reading sensitive variables and calculating additional variables. Transforming to csv data in order to feed the data to the DNN)
 
-Statistical analysis analogous to statistical analysis with BDT. Caution: DNN Analysis for now only implemented for the mt-channel. Any other channel will raise errors in the statistical analysis.
+`python HiggsAnalysis/KITHiggsToTauTau/scripts/Flavio_DNN.py --csv`
 
+2.: training (Training two models on the preprocessed dataset and saving the trained model)
 
+`python HiggsAnalysis/KITHiggsToTauTau/scripts/Flavio_DNN.py --training`
+
+3.: obtaining DNN results (optional step: the accuracy and confusion matrix are produced)
+
+`python HiggsAnalysis/KITHiggsToTauTau/scripts/Flavio_DNN.py --results`
+
+4.: application of trained model (given datasets are fed to the trained model and a DNNscore variable is appended to the rootfile)
+
+`python HiggsAnalysis/KITHiggsToTauTau/scripts/Flavio_DNN.py --attach`
+
+## Statistical analysis
+
+The statistical analysis uses the code from the BDT analysis. It requires a DNNscore! In order to apply the statistical analysis, just follow the steps above with 2 modifications:
+1.: change filename of the script from `FlavioLimits.py` to `Flavio_DNN_limits.py`
+2.: change the method to DNN
+
+NOTE: The channel needs to be clarified for the statistical analysis. However, since the analysis is only implemented for the mt channel, any other input will fail at this point.
