@@ -69,7 +69,9 @@ For this analysis the signal and background ntuples already need to have been cr
 ## Statistical analysis
 
 The statistical analysis uses the code from the BDT analysis. It requires a DNNscore! In order to apply the statistical analysis, just follow the steps above with 2 modifications:
+
 1.: change filename of the script from `FlavioLimits.py` to `Flavio_DNN_limits.py`
+
 2.: change the method to DNN
 
 NOTE: The channel needs to be clarified for the statistical analysis. However, since the analysis is only implemented for the mt channel, any other input will fail at this point.
