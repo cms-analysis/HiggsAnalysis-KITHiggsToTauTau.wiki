@@ -46,7 +46,7 @@ Plot pre/post fit plots
 `python HiggsAnalysis/KITHiggsToTauTau/scripts/FlavioPrePostPlots.py --channel em`
 
 # DNN Analysis
-Disclaimer: The current setup used montecarlo samples from 2017 including the deeptauID. The signal samples were locally produced. For now, the analysis is only implemented for the Z -> mu tau channel.
+Disclaimer: The current setup used montecarlo samples from 2017. The signal samples were locally produced (`HiggsAnalysis/KITHiggsToTauTau/data/Samples/XROOTD_sample_LFV_whajahma_RunIIFall17_13TeV_USER_madgraph-pythia8_recent.txt`). For now, the analysis is only implemented for the Z -> mu tau channel.
 
 For this analysis the signal and background ntuples already need to have been created. Also a json file from the `makePlots_controlPlots.py` needs to be created in order to use the weights and cuts from this file.
 
