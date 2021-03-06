@@ -10,7 +10,6 @@ Since switching CMSSW 102X, the analysis set up has to checked out inside a sing
 For 2017 (+ 2016 and 2018 in the future) (on the `dictchanges_CMSSW102` branch):
 ```bash
 wget https://raw.githubusercontent.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/dictchanges_CMSSW102/scripts/checkout_packages.sh
-singularity shell /cvmfs/singularity.opensciencegrid.org/bbockelm/cms\:rhel6 -c 'bash'
 source checkout_packages.sh
 ```
 For 2016:
