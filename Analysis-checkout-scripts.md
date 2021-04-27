@@ -4,20 +4,26 @@ Checkout the recommended version of CMSSW and all packages that are needed for c
 
 It is recommended to first create a suitable directory and change to this directory before you checkout CMSSW in this directory. This should be a place where you can collect more versions for future versions of the analysis.
 
+Before starting the checkout you might want to start a ssh-agent, so you do not have to type in your private key password repeatedly:
+
+```bash
+eval `ssh-agent -s` && ssh-add
+```
+
 ## Get the checkout script and source it
 ~~Since switching CMSSW 102X, the analysis set up has to checked out inside a singularity shell, otherwise it will not work on our T2 (this might change with the upgrade of the T2 nodes from SLC 6 to 7).~~
 
-For 2016, 2017 and 2018 "legacy" setups (on the `dictchanges_CMSSW102` branch):
+### For 2016, 2017 and 2018 "legacy" setups (on the `dictchanges_CMSSW102` branch):
 ```bash
 wget https://raw.githubusercontent.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/dictchanges_CMSSW102/scripts/checkout_packages.sh
 source checkout_packages.sh
 ```
-For 2016:
+### For 2016:
 ```bash
 wget https://raw.githubusercontent.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/master/scripts/checkout_packages.sh
 source checkout_packages.sh
 ```
-For 2017 (on the `dictchanges_CMSSW94` branch as long as it is not merged into the `master`):
+### For 2017 (on the `dictchanges_CMSSW94` branch as long as it is not merged into the `master`):
 ```bash
 wget https://raw.githubusercontent.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/dictchanges_CMSSW94/scripts/checkout_packages.sh
 source checkout_packages.sh
@@ -25,11 +31,11 @@ source checkout_packages.sh
 [This recipe](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/blob/master/scripts/checkout_packages.sh) exits and logs out from the current shell if an error occurs. If this is not wanted, remove [this line](https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/blob/master/scripts/checkout_packages.sh#L2).
 
 The script requires some user input to facilitate the checkout of different CMSSW versions.
-First of all, you need to enter which CMSSW release you want to use. Currently we build our analysis on top of 747 and 810. Enter the corresponding number accroding to your needs.
+First of all, you need to enter which CMSSW release you want to use. Currently we build our analysis on top of 10220 (and previously 747, 810 and 942). Enter the corresponding number according to your needs.
 After that you will be asked to enter the CombineHarvester developing branch you will be working on. If your analysis is based on the
  
 - SM Htt analysis -> enter 'SM2016-dev'
-- CP Htt analysis -> enter 'SMCP2016-dev'
+- CP initial state Htt analysis -> enter 'SMCP2016-dev'
 - in any other case -> enter 'master'. 
 
 The script takes care that a working combination of CMSSW and CH is checked out so if you receive an error message you enter a not supported combination. Please check your settings again and do the source the checkout script again. 
