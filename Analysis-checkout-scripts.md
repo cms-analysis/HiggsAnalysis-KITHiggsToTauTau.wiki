@@ -36,6 +36,7 @@ After that you will be asked to enter the CombineHarvester developing branch you
  
 - SM Htt analysis -> enter 'SM2016-dev'
 - CP initial state Htt analysis -> enter 'SMCP2016-dev'
+- CP final state Htt analysis -> enter 'HTTCPDecays18-dev'
 - in any other case -> enter 'master'. 
 
 The script takes care that a working combination of CMSSW and CH is checked out so if you receive an error message you enter a not supported combination. Please check your settings again and do the source the checkout script again. 
