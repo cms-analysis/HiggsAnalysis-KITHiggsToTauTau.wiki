@@ -89,12 +89,8 @@ For more information, see [CMS TWiki Page](https://twiki.cern.ch/twiki/bin/viewa
 
 Request to be subscribed to the following mailing lists:
 
-- artus@lists.kit.edu: ask PhD students. Forum for general/technical discussions about the Kappa and Artus frameworks.
-- kit-higgs@lists.kit.edu: ask PhD students. Forum for discussions related to the Higgs analysis.
 - cms-htautau-work@cern.ch: ask Roger. H->tautau working group at CERN
 - cms-tau-desy-kit@desy.de: ask Roger. German H->tautau working group
-- ekp-hh-l@lists.kit.edu/ekp-hh@lists.kit.edu: ask PhD students if not automatically subscribed. General EKP discussions
-- ekp-quastis@lists.kit.edu: ask PhD students. Read by group of Prof. Quast.
 - cms-tau-AC3B@cern.ch (for Aachen people): go to https://e-groups.cern.ch/e-groups/EgroupsSearchForm.do, search for "cms-tau-AC3B" and subscribe for it.
 
 To get subscribed to the mailing lists hosted at KIT send a mail with the subject `subscribe LISTNAME YOUR NAME` to sympa@lists.kit.edu. The listname in always the first part of the corresponding email address (before the `@`). Sending these emails will notify the list-admins of your request and they will act accordingly. You will get a confirmation of you subscription as soon as it is accepted.
