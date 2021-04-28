@@ -2,35 +2,31 @@
 
 Ask for/request/create account in the following order:
 
-1. EKP account: ask EKP admins. The [EKP Twiki](http://www-ekp.physik.uni-karlsruhe.de/twiki/bin/view/Main/WebHome) provides useful information about many many topics new students are confronted with in their first days at the EKP (ask colleagues for common username/password).  
-1. CERN registration official [webpage](http://usersoffice.web.cern.ch/new-registration). Alternatively, check [CMS twiki](https://twiki.cern.ch/twiki/bin/view/CMSPublic/WorkBookGetAccount)
+1. Linux cluster account: ask Physics IT support. The [Inst. 3 IT Twiki](https://wiki-3ab.physik.rwth-aachen.de/twiki/do/view/Inst3IT) provides useful information about many many topics new students are confronted with in their first days at the institute 3 (ask colleagues for common username/password).
+1. CERN registration check below or [CMS twiki](https://twiki.cern.ch/twiki/bin/view/CMSPublic/WorkBookGetAccount)
 1. [Grid certificate](http://www-ekp.physik.uni-karlsruhe.de/twiki/bin/view/EkpCms/GridCert) or 
-   GridKa [webpage](https://gridka-ca.kit.edu/)  
-1. [NAF@DESY account](http://www-ekp.physik.uni-karlsruhe.de/twiki/bin/view/EkpCms/NAFatDESY) or 
+   GridKa [webpage](https://gridka-ca.kit.edu/) - **Master or PhD students only**
+1. _Optional_ [NAF@DESY account](http://www-ekp.physik.uni-karlsruhe.de/twiki/bin/view/EkpCms/NAFatDESY) or 
    NAF official [webpage](https://naf-wiki.desy.de/GettingANafAccount)  
 
 It makes life easier if you try/insist on getting the same username everywhere.
-
-**Note**: In case you cannot access the KIT twiki (e.g. RWTH Aachen newcomers), see below for instructions.
 
 Further accounts needed:
 
 - [GitHub account](https://github.com/). Try to get a [Student Developer Pack](https://education.github.com/) with additional features for free. See https://github.com/cms-analysis/HiggsAnalysis-KITHiggsToTauTau/wiki/Git-and-GitHub on how to use ssh instead of https.
 - You might need a [Skype](http://www.skype.com) account.
 
-#### EKP account 
-
-Follow the instructions at [EKP Trac server](https://ekptrac.physik.uni-karlsruhe.de/) under the section _Requesting user accounts_.
-
-#### CERN account
+### CERN account
 
 * Ask an authorized person to initiate the registration process for you and wait until you get a response via mail.
+* Fill out the [Home Institute Declaration (HID)](https://usersoffice.web.cern.ch/sites/usersoffice.web.cern.ch/files/pdf/Formalities/HomeInstitutionDeclarationforUO.pdf)
+* Send HID and a copy of your passport/ID to an authorized representative of our institution.
 * Contact the IT-Service Desk via e-mail (it.servicedesk@cern.ch) and ask for a login-name and a temporary password (you might have to send a copy of your passport or personal ID again).
 * Change password immediately and pass the [Computer Security Course](http://www.cern.ch/account).
 * (For this step you need a CMS account.) Contact CMS Computing via e-mail (cms.computing@cern.ch) and ask them to add your account to the _zh_ group as well as the egroup _cms-web-access_ to be able to access certain TWiki/Indico pages.
 * For Bachelor/Master students, who are no authors in CMS: In order to access all indico events, contact your team leader and set the flag `Physics Exception` for you! This grants access to certain indico events/meetings (e.g. Higgs to Tau Tau end of the year meeting).  
 
-#### CMS registration
+### CMS registration
 
 * IMPORTANT: You can register at CERN only if you have a valid CERN contract
 * Fill out registration form at [iCMS](http://cms.cern.ch/iCMS/jsp/secr/reg/reg.jsp) and send a copy of your passport or personal ID (the link may does not work. See: Next steps.)
@@ -55,7 +51,8 @@ The form will then be forwarded (for acknowledgement) to the team leader of your
 
 * Wait for approval by your team leader or your deputy team leader.
 
-#### Grid certificate
+### Grid certificate
+**Master or PhD students only**
 
 * Apply for a Grid-Ca certificate [here](https://gridka-ca.kit.edu/).
 * As soon as you receive your certificate, look through the following pages for exporting your certificate as well as converting it:
@@ -67,13 +64,13 @@ chmod 400 userkey.pem
 chmod 644 usercert.pem
 ```
 
-#### VO registration
+### VO registration
 
 In order to be able to submit jobs to the grid, you need to become a member of the CMS Virtual Organisation (VO). Following the [TWiki page](https://twiki.cern.ch/twiki/bin/viewauth/CMS/GermanUsersComputingSupportGerman), this should be no problem. For simplicity, you might want to use the same e-mail address you were using for getting your gridka-ca.
 
 If you completed all the steps for converting your certificate, the command `voms-proxy-init -voms cms -debug -verify` should work and you are now able to use the grid.
 
-#### NAF@DESY account
+### NAF@DESY account
 
 If you don't have a DESY account
 * Follow the instruction at [NAF](http://it.desy.de/services/computing_infrastructure/national_analysis_facility___naf/index_eng.html) under the section _Member of another German university or institute?_.
