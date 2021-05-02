@@ -2,7 +2,7 @@
 
 Ask for/request/create account in the following order:
 
-1. Linux cluster account: ask Physics IT support. The [Inst. 3 IT Twiki](https://wiki-3ab.physik.rwth-aachen.de/twiki/do/view/Inst3IT) provides useful information about many many topics new students are confronted with in their first days at the institute 3 (ask colleagues for common username/password).
+1. Linux cluster account: ask Physics IT support. The [Inst. 3 IT Twiki](https://wiki-3ab.physik.rwth-aachen.de/twiki/do/view/Inst3IT) provides useful information about many many topics new students are confronted with in their first days at the institute 3b
 1. CERN registration check below or [CMS twiki](https://twiki.cern.ch/twiki/bin/view/CMSPublic/WorkBookGetAccount)
 1. [Grid certificate](http://www-ekp.physik.uni-karlsruhe.de/twiki/bin/view/EkpCms/GridCert) or 
    GridKa [webpage](https://gridka-ca.kit.edu/) - **Master or PhD students only**
