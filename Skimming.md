@@ -9,8 +9,8 @@ In some cases the checkout script fails, when it is called for the first time. T
 ## CMSSW_10_2_X
 
 ```bash
-wget https://raw.githubusercontent.com/KappaAnalysis/Kappa/dictchanges_CMSSW102X/Skimming/scripts/checkoutCmssw102xPackagesForSkimming.sh
-source checkoutCmssw102xPackagesForSkimming.sh -b dictchanges_CMSSW102X
+wget https://raw.githubusercontent.com/KappaAnalysis/Kappa/dictchanges_CMSSW102X_DEV/Skimming/scripts/checkoutCmssw102xPackagesForSkimming.sh
+source checkoutCmssw102xPackagesForSkimming.sh -b dictchanges_CMSSW102X_DEV
 ```
 
 ## CMSSW_9_4_X
